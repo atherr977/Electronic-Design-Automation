@@ -1,0 +1,32 @@
+---------------------------------------
+Resource Usage Report for tb_top_cdc 
+
+Mapping to part: ac7t1500es0f53c1
+Cell usage:
+
+Resource usage inside Blackboxes:
+Block RAM : 0 use
+Logic RAM : 0 use
+DSP64 : 0 use
+ALU8 : 0 use
+LUT6 : 0 use
+DFF : 0 use
+
+
+RAM/ROM usage summary
+Total BRAM :   0 + 0 = 0 of 2560 (0.00%)
+
+Total LRAM :   0 + 0 = 0 of 2560 (0.00%)
+
+
+DSP usage summary: 
+Total DSP:  0 + 0 = 0 of 2560 (0.00%)
+
+ALU usage summary: 
+Total ALU8:   0 + 0 = 0 of 172800 (0.00%)
+
+Mapping Summary:
+No. of Resources used of Total No. of Resource Available: 
+Total LUT6:   0  + 0 = 0 of 691200 (0.00%) 
+Total DFF :   0 + 0 = 0 of 1382400 (0.00%)
+

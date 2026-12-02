@@ -1,0 +1,11 @@
+@N|Running in 64-bit mode
+@N|Running in 64-bit mode
+@N: CG1349 :	| Running Verilog Compiler in System Verilog mode
+@N: CG1350 :	| Running Verilog Compiler in Multiple File Compilation Unit mode
+@N|stack limit increased to max
+@N: CG364 :"/home/synopsys/Adrish_MunshiETCE27/Assignment_2/priority_arbiter/priority_arbiter_4input.v":22:7:22:29|Synthesizing module priority_arbiter_4input in library work.
+@N: CG364 :"/home/synopsys/Adrish_MunshiETCE27/Assignment_2/priority_arbiter/tb_priority_arbiter_4input.v":14:7:14:32|Synthesizing module tb_priority_arbiter_4input in library work.
+@N|Running in 64-bit mode
+@N: NF107 :"/home/synopsys/Adrish_MunshiETCE27/Assignment_2/priority_arbiter/tb_priority_arbiter_4input.v":14:7:14:32|Selected library: work cell: tb_priority_arbiter_4input view verilog as top level
+@N: NF107 :"/home/synopsys/Adrish_MunshiETCE27/Assignment_2/priority_arbiter/tb_priority_arbiter_4input.v":14:7:14:32|Selected library: work cell: tb_priority_arbiter_4input view verilog as top level
+

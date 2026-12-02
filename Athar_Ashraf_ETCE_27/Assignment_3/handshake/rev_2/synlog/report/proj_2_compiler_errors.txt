@@ -1,0 +1,4 @@
+@E: CG389 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/handshake/top_cdc_handshake.sv":29:18:29:19|Reference to undefined module Bfsm_2_handshake
+@E:Cannot find top netlist, aborting.
+@E::Error while linking, aborting.
+

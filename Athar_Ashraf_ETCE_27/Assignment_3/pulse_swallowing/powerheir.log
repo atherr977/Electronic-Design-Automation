@@ -1,0 +1,49 @@
+Loading db file '/home/synopsis/Adrish_Munshi_ETCE_27/Assignment_3/pulse_swallowing/NangateOpenCellLibrary_fast.db'
+Information: Propagating switching activity (high effort zero delay simulation). (PWR-6)
+Warning: Design has unannotated primary inputs. (PWR-414)
+Warning: Design has unannotated sequential cell outputs. (PWR-415)
+ 
+****************************************
+Report : power
+        -hier
+        -analysis_effort high
+Design : top_cdc
+Version: V-2023.12-SP3
+Date   : Fri Nov 27 17:20:36 2026
+****************************************
+
+
+Library(s) Used:
+
+    NangateOpenCellLibrary (File: /home/synopsis/Adrish_Munshi_ETCE_27/Assignment_3/pulse_swallowing/NangateOpenCellLibrary_fast.db)
+
+
+Operating Conditions: fast   Library: NangateOpenCellLibrary
+Wire Load Model Mode: top
+
+Design        Wire Load Model            Library
+------------------------------------------------
+top_cdc                5K_hvratio_1_1    NangateOpenCellLibrary
+
+
+Global Operating Voltage = 1.25 
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000ff
+    Time Units = 1ns
+    Dynamic Power Units = 1uW    (derived from V,C,T units)
+    Leakage Power Units = 1nW
+
+
+--------------------------------------------------------------------------------
+                                       Switch   Int      Leak     Total
+Hierarchy                              Power    Power    Power    Power    %
+--------------------------------------------------------------------------------
+top_cdc                                   1.593   21.434 1.28e+04   35.788 100.0
+  U3 (fsm_3)                           4.40e-02    8.403 5.09e+03   13.535  37.8
+    add_78 (fsm_3_DW01_inc_0)          1.64e-03 4.27e-03 1.04e+03    1.048   2.9
+  U2 (fsm_2)                              0.102    1.391 1.46e+03    2.950   8.2
+  U1 (fsm_1)                              1.448   11.640 6.21e+03   19.302  53.9
+    add_78 (fsm_1_DW01_inc_0_DW01_inc_1)
+                                       4.84e-02 9.58e-02 1.11e+03    1.250   3.5
+1

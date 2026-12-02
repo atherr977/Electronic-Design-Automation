@@ -1,0 +1,338 @@
+****************************************
+Report : timing
+	-path_type full
+	-delay_type min
+	-nosplit
+	-input_pins
+	-nets
+	-slack_lesser_than 0.00
+	-max_paths 10
+	-sort_by slack
+Design : top_cdc_handshake
+Version: V-2023.12-SP3
+Date   : Fri Nov 27 17:12:06 2026
+****************************************
+
+
+  Startpoint: U3/exec_count_reg[0] (rising edge-triggered flip-flop clocked by clkA)
+  Endpoint: U3/exec_count_reg[0] (rising edge-triggered flip-flop clocked by clkA)
+  Path Group: clkA
+  Path Type: min
+
+  Point                                Fanout       Incr       Path
+  ------------------------------------------------------------------------
+  clock clkA (rise edge)                            0.00       0.00
+  clock network delay (ideal)                       0.00       0.00
+  U3/exec_count_reg[0]/CK (DFFR_X1)                 0.00       0.00 r
+  U3/exec_count_reg[0]/QN (DFFR_X1)                 0.04       0.04 f
+  U3/n18 (net)                            1 
+  U3/U19/A1 (OAI22_X1)                              0.01       0.05 f
+  U3/U19/ZN (OAI22_X1)                              0.01       0.06 r
+  U3/n27 (net)                            1 
+  U3/exec_count_reg[0]/D (DFFR_X1)                  0.01       0.07 r
+  data arrival time                                            0.07
+
+  clock clkA (rise edge)                            0.00       0.00
+  clock network delay (ideal)                       0.00       0.00
+  clock reconvergence pessimism                     0.00       0.00
+  clock uncertainty                                 0.10       0.10
+  U3/exec_count_reg[0]/CK (DFFR_X1)                            0.10 r
+  library hold time                                 0.00       0.10
+  data required time                                           0.10
+  ------------------------------------------------------------------------
+  data required time                                           0.10
+  data arrival time                                           -0.07
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                            -0.03
+
+
+  Startpoint: U3/exec_count_reg[1] (rising edge-triggered flip-flop clocked by clkA)
+  Endpoint: U3/exec_count_reg[1] (rising edge-triggered flip-flop clocked by clkA)
+  Path Group: clkA
+  Path Type: min
+
+  Point                                Fanout       Incr       Path
+  ------------------------------------------------------------------------
+  clock clkA (rise edge)                            0.00       0.00
+  clock network delay (ideal)                       0.00       0.00
+  U3/exec_count_reg[1]/CK (DFFR_X1)                 0.00       0.00 r
+  U3/exec_count_reg[1]/QN (DFFR_X1)                 0.04       0.04 f
+  U3/n17 (net)                            1 
+  U3/U17/A1 (OAI22_X1)                              0.01       0.05 f
+  U3/U17/ZN (OAI22_X1)                              0.01       0.06 r
+  U3/n26 (net)                            1 
+  U3/exec_count_reg[1]/D (DFFR_X1)                  0.01       0.07 r
+  data arrival time                                            0.07
+
+  clock clkA (rise edge)                            0.00       0.00
+  clock network delay (ideal)                       0.00       0.00
+  clock reconvergence pessimism                     0.00       0.00
+  clock uncertainty                                 0.10       0.10
+  U3/exec_count_reg[1]/CK (DFFR_X1)                            0.10 r
+  library hold time                                 0.00       0.10
+  data required time                                           0.10
+  ------------------------------------------------------------------------
+  data required time                                           0.10
+  data arrival time                                           -0.07
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                            -0.03
+
+
+  Startpoint: U3/exec_count_reg[2] (rising edge-triggered flip-flop clocked by clkA)
+  Endpoint: U3/exec_count_reg[2] (rising edge-triggered flip-flop clocked by clkA)
+  Path Group: clkA
+  Path Type: min
+
+  Point                                Fanout       Incr       Path
+  ------------------------------------------------------------------------
+  clock clkA (rise edge)                            0.00       0.00
+  clock network delay (ideal)                       0.00       0.00
+  U3/exec_count_reg[2]/CK (DFFR_X1)                 0.00       0.00 r
+  U3/exec_count_reg[2]/QN (DFFR_X1)                 0.04       0.04 f
+  U3/n16 (net)                            1 
+  U3/U13/A1 (OAI22_X1)                              0.01       0.05 f
+  U3/U13/ZN (OAI22_X1)                              0.01       0.06 r
+  U3/n25 (net)                            1 
+  U3/exec_count_reg[2]/D (DFFR_X1)                  0.01       0.07 r
+  data arrival time                                            0.07
+
+  clock clkA (rise edge)                            0.00       0.00
+  clock network delay (ideal)                       0.00       0.00
+  clock reconvergence pessimism                     0.00       0.00
+  clock uncertainty                                 0.10       0.10
+  U3/exec_count_reg[2]/CK (DFFR_X1)                            0.10 r
+  library hold time                                 0.00       0.10
+  data required time                                           0.10
+  ------------------------------------------------------------------------
+  data required time                                           0.10
+  data arrival time                                           -0.07
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                            -0.03
+
+
+  Startpoint: U3/exec_count_reg[3] (rising edge-triggered flip-flop clocked by clkA)
+  Endpoint: U3/exec_count_reg[3] (rising edge-triggered flip-flop clocked by clkA)
+  Path Group: clkA
+  Path Type: min
+
+  Point                                Fanout       Incr       Path
+  ------------------------------------------------------------------------
+  clock clkA (rise edge)                            0.00       0.00
+  clock network delay (ideal)                       0.00       0.00
+  U3/exec_count_reg[3]/CK (DFFR_X1)                 0.00       0.00 r
+  U3/exec_count_reg[3]/QN (DFFR_X1)                 0.04       0.04 f
+  U3/n15 (net)                            1 
+  U3/U11/A1 (OAI22_X1)                              0.01       0.05 f
+  U3/U11/ZN (OAI22_X1)                              0.01       0.06 r
+  U3/n24 (net)                            1 
+  U3/exec_count_reg[3]/D (DFFR_X1)                  0.01       0.07 r
+  data arrival time                                            0.07
+
+  clock clkA (rise edge)                            0.00       0.00
+  clock network delay (ideal)                       0.00       0.00
+  clock reconvergence pessimism                     0.00       0.00
+  clock uncertainty                                 0.10       0.10
+  U3/exec_count_reg[3]/CK (DFFR_X1)                            0.10 r
+  library hold time                                 0.00       0.10
+  data required time                                           0.10
+  ------------------------------------------------------------------------
+  data required time                                           0.10
+  data arrival time                                           -0.07
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                            -0.03
+
+
+  Startpoint: U3/exec_count_reg[4] (rising edge-triggered flip-flop clocked by clkA)
+  Endpoint: U3/exec_count_reg[4] (rising edge-triggered flip-flop clocked by clkA)
+  Path Group: clkA
+  Path Type: min
+
+  Point                                Fanout       Incr       Path
+  ------------------------------------------------------------------------
+  clock clkA (rise edge)                            0.00       0.00
+  clock network delay (ideal)                       0.00       0.00
+  U3/exec_count_reg[4]/CK (DFFR_X1)                 0.00       0.00 r
+  U3/exec_count_reg[4]/QN (DFFR_X1)                 0.04       0.04 f
+  U3/n14 (net)                            1 
+  U3/U9/A1 (OAI22_X1)                               0.01       0.05 f
+  U3/U9/ZN (OAI22_X1)                               0.01       0.06 r
+  U3/n23 (net)                            1 
+  U3/exec_count_reg[4]/D (DFFR_X1)                  0.01       0.07 r
+  data arrival time                                            0.07
+
+  clock clkA (rise edge)                            0.00       0.00
+  clock network delay (ideal)                       0.00       0.00
+  clock reconvergence pessimism                     0.00       0.00
+  clock uncertainty                                 0.10       0.10
+  U3/exec_count_reg[4]/CK (DFFR_X1)                            0.10 r
+  library hold time                                 0.00       0.10
+  data required time                                           0.10
+  ------------------------------------------------------------------------
+  data required time                                           0.10
+  data arrival time                                           -0.07
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                            -0.03
+
+
+  Startpoint: U3/exec_count_reg[5] (rising edge-triggered flip-flop clocked by clkA)
+  Endpoint: U3/exec_count_reg[5] (rising edge-triggered flip-flop clocked by clkA)
+  Path Group: clkA
+  Path Type: min
+
+  Point                                Fanout       Incr       Path
+  ------------------------------------------------------------------------
+  clock clkA (rise edge)                            0.00       0.00
+  clock network delay (ideal)                       0.00       0.00
+  U3/exec_count_reg[5]/CK (DFFR_X1)                 0.00       0.00 r
+  U3/exec_count_reg[5]/QN (DFFR_X1)                 0.04       0.04 f
+  U3/n13 (net)                            1 
+  U3/U7/A1 (OAI22_X1)                               0.01       0.05 f
+  U3/U7/ZN (OAI22_X1)                               0.01       0.06 r
+  U3/n22 (net)                            1 
+  U3/exec_count_reg[5]/D (DFFR_X1)                  0.01       0.07 r
+  data arrival time                                            0.07
+
+  clock clkA (rise edge)                            0.00       0.00
+  clock network delay (ideal)                       0.00       0.00
+  clock reconvergence pessimism                     0.00       0.00
+  clock uncertainty                                 0.10       0.10
+  U3/exec_count_reg[5]/CK (DFFR_X1)                            0.10 r
+  library hold time                                 0.00       0.10
+  data required time                                           0.10
+  ------------------------------------------------------------------------
+  data required time                                           0.10
+  data arrival time                                           -0.07
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                            -0.03
+
+
+  Startpoint: U3/exec_count_reg[6] (rising edge-triggered flip-flop clocked by clkA)
+  Endpoint: U3/exec_count_reg[6] (rising edge-triggered flip-flop clocked by clkA)
+  Path Group: clkA
+  Path Type: min
+
+  Point                                Fanout       Incr       Path
+  ------------------------------------------------------------------------
+  clock clkA (rise edge)                            0.00       0.00
+  clock network delay (ideal)                       0.00       0.00
+  U3/exec_count_reg[6]/CK (DFFR_X1)                 0.00       0.00 r
+  U3/exec_count_reg[6]/QN (DFFR_X1)                 0.04       0.04 f
+  U3/n12 (net)                            1 
+  U3/U5/A1 (OAI22_X1)                               0.01       0.05 f
+  U3/U5/ZN (OAI22_X1)                               0.01       0.06 r
+  U3/n21 (net)                            1 
+  U3/exec_count_reg[6]/D (DFFR_X1)                  0.01       0.07 r
+  data arrival time                                            0.07
+
+  clock clkA (rise edge)                            0.00       0.00
+  clock network delay (ideal)                       0.00       0.00
+  clock reconvergence pessimism                     0.00       0.00
+  clock uncertainty                                 0.10       0.10
+  U3/exec_count_reg[6]/CK (DFFR_X1)                            0.10 r
+  library hold time                                 0.00       0.10
+  data required time                                           0.10
+  ------------------------------------------------------------------------
+  data required time                                           0.10
+  data arrival time                                           -0.07
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                            -0.03
+
+
+  Startpoint: U3/exec_count_reg[7] (rising edge-triggered flip-flop clocked by clkA)
+  Endpoint: U3/exec_count_reg[7] (rising edge-triggered flip-flop clocked by clkA)
+  Path Group: clkA
+  Path Type: min
+
+  Point                                Fanout       Incr       Path
+  ------------------------------------------------------------------------
+  clock clkA (rise edge)                            0.00       0.00
+  clock network delay (ideal)                       0.00       0.00
+  U3/exec_count_reg[7]/CK (DFFR_X1)                 0.00       0.00 r
+  U3/exec_count_reg[7]/QN (DFFR_X1)                 0.04       0.04 f
+  U3/n11 (net)                            1 
+  U3/U3/A1 (OAI22_X1)                               0.01       0.05 f
+  U3/U3/ZN (OAI22_X1)                               0.01       0.06 r
+  U3/n20 (net)                            1 
+  U3/exec_count_reg[7]/D (DFFR_X1)                  0.01       0.07 r
+  data arrival time                                            0.07
+
+  clock clkA (rise edge)                            0.00       0.00
+  clock network delay (ideal)                       0.00       0.00
+  clock reconvergence pessimism                     0.00       0.00
+  clock uncertainty                                 0.10       0.10
+  U3/exec_count_reg[7]/CK (DFFR_X1)                            0.10 r
+  library hold time                                 0.00       0.10
+  data required time                                           0.10
+  ------------------------------------------------------------------------
+  data required time                                           0.10
+  data arrival time                                           -0.07
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                            -0.03
+
+
+  Startpoint: U1/cmd_req_reg (rising edge-triggered flip-flop clocked by clkA)
+  Endpoint: U1/cmd_req_reg (rising edge-triggered flip-flop clocked by clkA)
+  Path Group: clkA
+  Path Type: min
+
+  Point                              Fanout       Incr       Path
+  ----------------------------------------------------------------------
+  clock clkA (rise edge)                          0.00       0.00
+  clock network delay (ideal)                     0.00       0.00
+  U1/cmd_req_reg/CK (DFFR_X1)                     0.00       0.00 r
+  U1/cmd_req_reg/QN (DFFR_X1)                     0.04       0.04 f
+  U1/n33 (net)                          1 
+  U1/U34/B1 (OAI21_X1)                            0.01       0.05 f
+  U1/U34/ZN (OAI21_X1)                            0.01       0.06 r
+  U1/n52 (net)                          1 
+  U1/cmd_req_reg/D (DFFR_X1)                      0.01       0.07 r
+  data arrival time                                          0.07
+
+  clock clkA (rise edge)                          0.00       0.00
+  clock network delay (ideal)                     0.00       0.00
+  clock reconvergence pessimism                   0.00       0.00
+  clock uncertainty                               0.10       0.10
+  U1/cmd_req_reg/CK (DFFR_X1)                                0.10 r
+  library hold time                               0.00       0.10
+  data required time                                         0.10
+  ----------------------------------------------------------------------
+  data required time                                         0.10
+  data arrival time                                         -0.07
+  ----------------------------------------------------------------------
+  slack (VIOLATED)                                          -0.03
+
+
+  Startpoint: U1/producer_pulse_count_reg[1] (rising edge-triggered flip-flop clocked by clkA)
+  Endpoint: U1/producer_pulse_count_reg[1] (rising edge-triggered flip-flop clocked by clkA)
+  Path Group: clkA
+  Path Type: min
+
+  Point                                          Fanout       Incr       Path
+  ----------------------------------------------------------------------------------
+  clock clkA (rise edge)                                      0.00       0.00
+  clock network delay (ideal)                                 0.00       0.00
+  U1/producer_pulse_count_reg[1]/CK (DFFR_X1)                 0.00       0.00 r
+  U1/producer_pulse_count_reg[1]/QN (DFFR_X1)                 0.04       0.04 r
+  U1/n36 (net)                                      1 
+  U1/U21/A2 (OAI22_X1)                                        0.01       0.05 r
+  U1/U21/ZN (OAI22_X1)                                        0.01       0.06 f
+  U1/n49 (net)                                      1 
+  U1/producer_pulse_count_reg[1]/D (DFFR_X1)                  0.01       0.07 f
+  data arrival time                                                      0.07
+
+  clock clkA (rise edge)                                      0.00       0.00
+  clock network delay (ideal)                                 0.00       0.00
+  clock reconvergence pessimism                               0.00       0.00
+  clock uncertainty                                           0.10       0.10
+  U1/producer_pulse_count_reg[1]/CK (DFFR_X1)                            0.10 r
+  library hold time                                           0.00       0.10
+  data required time                                                     0.10
+  ----------------------------------------------------------------------------------
+  data required time                                                     0.10
+  data arrival time                                                     -0.07
+  ----------------------------------------------------------------------------------
+  slack (VIOLATED)                                                      -0.03
+
+Warning: report_timing has satisfied the max_paths criteria. There are 11 further endpoints which have paths of interest with slack less than     0.00 that were not considered when generating this report. (UITE-502)
+
+1

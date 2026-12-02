@@ -1,0 +1,8 @@
+/home/synopsys/Synopsys/Synplify/fpga/W-2024.09/bin/syn_nfilter  -link  -multisrs  /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/rev_4/synwork/fsm_1_handshake_comp.srs  -osyn  /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/rev_4/synwork/fsm_1_handshake_mult.srs  -log  /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/rev_4/synlog/fsm_1_handshake_multi_srs_gen.srr 
+relcom:../../../../../Synopsys/Synplify/fpga/W-2024.09/bin/syn_nfilter -link -multisrs ../synwork/fsm_1_handshake_comp.srs -osyn ../synwork/fsm_1_handshake_mult.srs -log ../synlog/fsm_1_handshake_multi_srs_gen.srr
+rc:0 success:1 runtime:0
+file:../synwork/fsm_1_handshake_comp.srs|io:i|time:1796109545|size:1382|exec:0|csum:4CB46DA0BE10D4CE01F88C95C7695B00
+file:../synwork/fsm_1_handshake_mult.srs|io:o|time:1796109546|size:1016|exec:0|csum:
+file:../synlog/fsm_1_handshake_multi_srs_gen.srr|io:o|time:1796109546|size:1531|exec:0|csum:
+file:../../../../../Synopsys/Synplify/fpga/W-2024.09/linux_a_64/syn_nfilter|io:i|time:1727210318|size:13520520|exec:1|csum:09A08F7F973909427ED2F0E30EBD5F3D
+file:../../../../../Synopsys/Synplify/fpga/W-2024.09/bin/syn_nfilter|io:i|time:1727209897|size:368|exec:1|csum:004E4455B64BA10AD6A92FB2301610E0

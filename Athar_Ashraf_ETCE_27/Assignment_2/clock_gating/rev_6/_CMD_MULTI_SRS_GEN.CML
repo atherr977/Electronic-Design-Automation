@@ -1,0 +1,1 @@
+ -link  -multisrs  /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/clock_gating/rev_6/synwork/tb_clock_gating_comp.srs  -osyn  /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/clock_gating/rev_6/synwork/tb_clock_gating_mult.srs  -log  /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/clock_gating/rev_6/synlog/tb_clock_gating_multi_srs_gen.srr 

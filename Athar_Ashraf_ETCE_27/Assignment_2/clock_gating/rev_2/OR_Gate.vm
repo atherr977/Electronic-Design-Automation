@@ -1,0 +1,52 @@
+//
+// Written by Synplify Base 
+// Product Version "V-2023.09-SP1"
+// Program "Synplify Base", Mapper "map202309synp2, Build 100R"
+// Tue Oct  6 17:46:08 2026
+// Part : AC7t1500F53C1
+// Project path : /home/synopsys/Adrish_MunshiETCE27/Assignment_2/clock_gating/proj_1.prj
+// Implementation : rev_2
+//
+// Source file index table:
+// Object locations will have the form <file>:<line>
+// file 0 "\/home/synopsys/Synopsys/ToolInstall/Synplify/fpga/V-2023.09-SP1/lib/generic/speedster7t.v "
+// file 1 "\/home/synopsys/Synopsys/ToolInstall/Synplify/fpga/V-2023.09-SP1/lib/vlog/hypermods.v "
+// file 2 "\/home/synopsys/Synopsys/ToolInstall/Synplify/fpga/V-2023.09-SP1/lib/vlog/umr_capim.v "
+// file 3 "\/home/synopsys/Synopsys/ToolInstall/Synplify/fpga/V-2023.09-SP1/lib/synip/umrbus3/netlist/umr3_him_async_fifo_2048x258_xcvu440_stub.v "
+// file 4 "\/home/synopsys/Synopsys/ToolInstall/Synplify/fpga/V-2023.09-SP1/lib/synip/umrbus3/netlist/umr3_pcie_gen2_x4_haps80_xcvu440_mgb1_stub.v "
+// file 5 "\/home/synopsys/Synopsys/ToolInstall/Synplify/fpga/V-2023.09-SP1/lib/synip/umrbus3/netlist/umr3_pcie_gen2_x4_haps80d_xcvu440_mgb1_stub.v "
+// file 6 "\/home/synopsys/Synopsys/ToolInstall/Synplify/fpga/V-2023.09-SP1/lib/synip/umrbus3/umrbus3.v "
+// file 7 "\/home/synopsys/Synopsys/ToolInstall/Synplify/fpga/V-2023.09-SP1/lib/synip/hcei/zceistubs.v "
+// file 8 "\/home/synopsys/Synopsys/ToolInstall/Synplify/fpga/V-2023.09-SP1/lib/vlog/scemi_objects.v "
+// file 9 "\/home/synopsys/Synopsys/ToolInstall/Synplify/fpga/V-2023.09-SP1/lib/vlog/scemi_pipes.svh "
+// file 10 "\/home/synopsys/avi_Som/OR_Gate.v "
+// file 11 "\/home/synopsys/Synopsys/ToolInstall/Synplify/fpga/V-2023.09-SP1/lib/nlconst.dat "
+
+`timescale 100 ps/100 ps
+module OR (
+  A,
+  B,
+  out
+)
+;
+input A ;
+input B ;
+output out ;
+wire A ;
+wire B ;
+wire out ;
+wire GND ;
+wire VCC ;
+  assign GND = 1'b0;
+  assign VCC = 1'b1;
+// @10:2
+  LUT4 out_2 (
+	.din0(A),
+	.din1(B),
+	.din2(GND),
+	.din3(GND),
+	.dout(out)
+);
+defparam out_2.lut_function=16'h6666;
+endmodule /* OR */
+

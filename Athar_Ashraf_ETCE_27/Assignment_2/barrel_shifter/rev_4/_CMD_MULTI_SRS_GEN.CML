@@ -1,0 +1,1 @@
+ -link  -multisrs  /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/barrel_shifter/rev_4/synwork/tb_barrel_shifter_4bit_comp.srs  -osyn  /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/barrel_shifter/rev_4/synwork/tb_barrel_shifter_4bit_mult.srs  -log  /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/barrel_shifter/rev_4/synlog/tb_barrel_shifter_4bit_multi_srs_gen.srr 

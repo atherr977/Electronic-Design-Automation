@@ -1,0 +1,458 @@
+#Build: Synplify (R) Base W-2024.09, Build 37R, Sep 24 2024
+#install: /home/synopsys/Synopsys/Synplify/fpga/W-2024.09
+#OS: Linux 
+#Hostname: iccenter.jadavpuruniversity.in
+
+# Fri Nov 20 12:58:33 2026
+
+#Implementation: rev_1
+
+
+Copyright (C) 1994-2024 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify (R) Base
+Build: W-2024.09
+Install: /home/synopsys/Synopsys/Synplify/fpga/W-2024.09
+OS: AlmaLinux 8.10 (Cerulean Leopard)
+Hostname: iccenter.jadavpuruniversity.in
+max virtual memory: unlimited (bytes)
+max user processes: 30182
+max stack size: 8388608 (bytes)
+
+
+Implementation : rev_1
+Synopsys HDL Compiler, Version comp202409synp1, Build 37R, Built Sep 24 2024 10:18:29, @5650708
+
+@N|Running in 64-bit mode
+###########################################################[
+
+Copyright (C) 1994-2024 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify (R) Base
+Build: W-2024.09
+Install: /home/synopsys/Synopsys/Synplify/fpga/W-2024.09
+OS: AlmaLinux 8.10 (Cerulean Leopard)
+Hostname: iccenter.jadavpuruniversity.in
+max virtual memory: unlimited (bytes)
+max user processes: 30182
+max stack size: 8388608 (bytes)
+
+
+Implementation : rev_1
+Synopsys Verilog Compiler, Version comp202409synp1, Build 37R, Built Sep 24 2024 10:18:29, @5650708
+
+@N|Running in 64-bit mode
+@N: CG1349 :	| Running Verilog Compiler in System Verilog mode
+
+@N: CG1350 :	| Running Verilog Compiler in Multiple File Compilation Unit mode
+
+@I::"/home/synopsys/Synopsys/Synplify/fpga/W-2024.09/lib/generic/speedster7t.v" (library work)
+@I::"/home/synopsys/Synopsys/Synplify/fpga/W-2024.09/lib/vlog/hypermods.v" (library __hyper__lib__)
+@I::"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/fsm_1.sv" (library work)
+@I::"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/fsm_2.sv" (library work)
+@I::"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/fsm_3.sv" (library work)
+@I::"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/tb_top_cdc.sv" (library work)
+@I::"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/top_cdc.sv" (library work)
+@N|stack limit increased to max
+Verilog syntax check successful!
+Selecting top level module tb_top_cdc
+@W: CG730 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/tb_top_cdc.sv":3:7:3:16|Top-level module tb_top_cdc has no ports
+
+@N: CG364 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/fsm_1.sv":1:7:1:11|Synthesizing module fsm_1 in library work.
+Running optimization stage 1 on fsm_1 .......
+Finished optimization stage 1 on fsm_1 (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+@N: CG364 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/fsm_2.sv":1:7:1:11|Synthesizing module fsm_2 in library work.
+Running optimization stage 1 on fsm_2 .......
+Finished optimization stage 1 on fsm_2 (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+@N: CG364 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/fsm_3.sv":1:7:1:11|Synthesizing module fsm_3 in library work.
+Running optimization stage 1 on fsm_3 .......
+Finished optimization stage 1 on fsm_3 (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+@N: CG364 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/top_cdc.sv":1:7:1:13|Synthesizing module top_cdc in library work.
+@N: CG364 :"/home/synopsys/Synopsys/Synplify/fpga/W-2024.09/lib/vlog/hypermods.v":9:7:9:22|Synthesizing module syn_hyper_source in library __hyper__lib__.
+
+	w=32'b00000000000000000000000000000001
+	tag=376'b0101111101011111011110000110110101110010010111110111010001100001011001110101111101011111001100010101111100110000010111110110011001100100001110010110001000110001001110000011100000111000001100000011010100110111001101100011010001100011011000010110001001100110001100000011100100110010001101000110000100110111001100000011100101100011011001000110010000110011001101010110001101100101
+   Generated name = syn_hyper_source_Z37221710
+Running optimization stage 1 on syn_hyper_source_Z37221710 .......
+Finished optimization stage 1 on syn_hyper_source_Z37221710 (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+@N: CG364 :"/home/synopsys/Synopsys/Synplify/fpga/W-2024.09/lib/vlog/hypermods.v":9:7:9:22|Synthesizing module syn_hyper_source in library __hyper__lib__.
+
+	w=32'b00000000000000000000000000000001
+	tag=376'b0101111101011111011110000110110101110010010111110111010001100001011001110101111101011111001100100101111100110000010111110110011001100100001110010110001000110001001110000011100000111000001100000011010100110111001101100011010001100011011000010110001001100110001100000011100100110010001101000110000100110111001100000011100101100011011001000110010000110011001101010110001101100101
+   Generated name = syn_hyper_source_Z6953240
+Running optimization stage 1 on syn_hyper_source_Z6953240 .......
+Finished optimization stage 1 on syn_hyper_source_Z6953240 (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+Running optimization stage 1 on top_cdc_xmr0 .......
+Finished optimization stage 1 on top_cdc_xmr0 (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+@N: CG364 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/tb_top_cdc.sv":3:7:3:16|Synthesizing module tb_top_cdc in library work.
+@N: CG364 :"/home/synopsys/Synopsys/Synplify/fpga/W-2024.09/lib/vlog/hypermods.v":16:7:16:23|Synthesizing module syn_hyper_connect in library __hyper__lib__.
+
+	w=32'b00000000000000000000000000000001
+	tag=376'b0101111101011111011110000110110101110010010111110111010001100001011001110101111101011111001100010101111100110000010111110110011001100100001110010110001000110001001110000011100000111000001100000011010100110111001101100011010001100011011000010110001001100110001100000011100100110010001101000110000100110111001100000011100101100011011001000110010000110011001101010110001101100101
+	dflt=32'b00000000000000000000000000000101
+	mustconnect=1'b1
+   Generated name = syn_hyper_connect_Z4871470
+Running optimization stage 1 on syn_hyper_connect_Z4871470 .......
+Finished optimization stage 1 on syn_hyper_connect_Z4871470 (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+@N: CG364 :"/home/synopsys/Synopsys/Synplify/fpga/W-2024.09/lib/vlog/hypermods.v":16:7:16:23|Synthesizing module syn_hyper_connect in library __hyper__lib__.
+
+	w=32'b00000000000000000000000000000001
+	tag=376'b0101111101011111011110000110110101110010010111110111010001100001011001110101111101011111001100100101111100110000010111110110011001100100001110010110001000110001001110000011100000111000001100000011010100110111001101100011010001100011011000010110001001100110001100000011100100110010001101000110000100110111001100000011100101100011011001000110010000110011001101010110001101100101
+	dflt=32'b00000000000000000000000000000101
+	mustconnect=1'b1
+   Generated name = syn_hyper_connect_Z41707320
+Running optimization stage 1 on syn_hyper_connect_Z41707320 .......
+Finished optimization stage 1 on syn_hyper_connect_Z41707320 (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+@W: CG532 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/tb_top_cdc.sv":29:4:29:10|Within an initial block, only Verilog force statements and memory initialization statements and initialization of entire variable are recognized, and all other content is ignored. Simulation mismatch may occur
+@W: CG532 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/tb_top_cdc.sv":34:4:34:10|Within an initial block, only Verilog force statements and memory initialization statements and initialization of entire variable are recognized, and all other content is ignored. Simulation mismatch may occur
+@W: CG532 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/tb_top_cdc.sv":40:4:40:10|Within an initial block, only Verilog force statements and memory initialization statements and initialization of entire variable are recognized, and all other content is ignored. Simulation mismatch may occur
+@W: CG532 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/tb_top_cdc.sv":77:4:77:10|Within an initial block, only Verilog force statements and memory initialization statements and initialization of entire variable are recognized, and all other content is ignored. Simulation mismatch may occur
+Running optimization stage 1 on tb_top_cdc .......
+Finished optimization stage 1 on tb_top_cdc (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+Running optimization stage 2 on syn_hyper_connect_Z41707320 .......
+Finished optimization stage 2 on syn_hyper_connect_Z41707320 (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+Running optimization stage 2 on syn_hyper_connect_Z4871470 .......
+Finished optimization stage 2 on syn_hyper_connect_Z4871470 (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+Running optimization stage 2 on tb_top_cdc .......
+Finished optimization stage 2 on tb_top_cdc (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+Running optimization stage 2 on syn_hyper_source_Z6953240 .......
+Finished optimization stage 2 on syn_hyper_source_Z6953240 (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+Running optimization stage 2 on syn_hyper_source_Z37221710 .......
+Finished optimization stage 2 on syn_hyper_source_Z37221710 (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+Running optimization stage 2 on top_cdc_xmr0 .......
+Finished optimization stage 2 on top_cdc_xmr0 (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+Running optimization stage 2 on fsm_3 .......
+Finished optimization stage 2 on fsm_3 (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+Running optimization stage 2 on fsm_2 .......
+@N: CL201 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/fsm_2.sv":76:4:76:12|Trying to extract state machine for register e_state.
+Extracted state machine for register e_state
+State machine has 5 reachable states with original encodings of:
+   000
+   001
+   010
+   011
+   100
+Finished optimization stage 2 on fsm_2 (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+Running optimization stage 2 on fsm_1 .......
+@N: CL201 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/fsm_1.sv":54:4:54:12|Trying to extract state machine for register p_state.
+Extracted state machine for register p_state
+State machine has 5 reachable states with original encodings of:
+   000
+   001
+   010
+   011
+   100
+Finished optimization stage 2 on fsm_1 (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+
+For a summary of runtime per design unit, please see file:
+==========================================================
+@L: /home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/rev_1/synwork/layer0.duruntime
+
+
+
+At c_ver Exit (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 257MB peak: 257MB)
+
+Process took 0h:00m:01s realtime, 0h:00m:01s cputime
+
+Process completed successfully.
+# Fri Nov 20 12:58:34 2026
+
+###########################################################]
+###########################################################[
+
+Copyright (C) 1994-2024 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify (R) Base
+Build: W-2024.09
+Install: /home/synopsys/Synopsys/Synplify/fpga/W-2024.09
+OS: AlmaLinux 8.10 (Cerulean Leopard)
+Hostname: iccenter.jadavpuruniversity.in
+max virtual memory: unlimited (bytes)
+max user processes: 30182
+max stack size: 8388608 (bytes)
+
+
+Implementation : rev_1
+Synopsys Synopsys Netlist Linker, Version comp202409synp1, Build 37R, Built Sep 24 2024 10:18:29, @5650708
+
+@N|Running in 64-bit mode
+@N: NF107 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/tb_top_cdc.sv":3:7:3:16|Selected library: work cell: tb_top_cdc view verilog as top level
+@N: NF107 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/tb_top_cdc.sv":3:7:3:16|Selected library: work cell: tb_top_cdc view verilog as top level
+
+At syn_nfilter Exit (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 260MB peak: 260MB)
+
+Process took 0h:00m:01s realtime, 0h:00m:01s cputime
+
+Process completed successfully.
+# Fri Nov 20 12:58:34 2026
+
+###########################################################]
+
+For a summary of runtime and memory usage for all design units, please see file:
+==========================================================
+@L: /home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/rev_1/synwork/top_cdc_comp.rt.csv
+
+@END
+
+At c_hdl Exit (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 109MB peak: 109MB)
+
+Process took 0h:00m:01s realtime, 0h:00m:01s cputime
+
+Process completed successfully.
+# Fri Nov 20 12:58:34 2026
+
+###########################################################]
+###########################################################[
+
+Copyright (C) 1994-2024 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify (R) Base
+Build: W-2024.09
+Install: /home/synopsys/Synopsys/Synplify/fpga/W-2024.09
+OS: AlmaLinux 8.10 (Cerulean Leopard)
+Hostname: iccenter.jadavpuruniversity.in
+max virtual memory: unlimited (bytes)
+max user processes: 30182
+max stack size: 8388608 (bytes)
+
+
+Implementation : rev_1
+Synopsys Synopsys Netlist Linker, Version comp202409synp1, Build 37R, Built Sep 24 2024 10:18:29, @5650708
+
+@N|Running in 64-bit mode
+@N: NF107 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/tb_top_cdc.sv":3:7:3:16|Selected library: work cell: tb_top_cdc view verilog as top level
+@N: NF107 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/tb_top_cdc.sv":3:7:3:16|Selected library: work cell: tb_top_cdc view verilog as top level
+
+At syn_nfilter Exit (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 261MB peak: 261MB)
+
+Process took 0h:00m:01s realtime, 0h:00m:01s cputime
+
+Process completed successfully.
+# Fri Nov 20 12:58:35 2026
+
+###########################################################]
+Premap Report
+
+# Fri Nov 20 12:58:36 2026
+
+
+Copyright (C) 1994-2024 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify (R) Base
+Build: W-2024.09
+Install: /home/synopsys/Synopsys/Synplify/fpga/W-2024.09
+OS: AlmaLinux 8.10 (Cerulean Leopard)
+Hostname: iccenter.jadavpuruniversity.in
+max virtual memory: unlimited (bytes)
+max user processes: 30182
+max stack size: 8388608 (bytes)
+
+
+Implementation : rev_1
+Synopsys Achronix Technology Pre-mapping, Version map202409synp1, Build 37R, Built Sep 24 2024 10:18:42, @5650708
+
+
+Mapper Startup Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 373MB peak: 373MB)
+
+
+Done reading skeleton netlist (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 388MB peak: 389MB)
+
+@A: MF827 |No constraint file specified.
+@L: /home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/rev_1/top_cdc_scck.rpt 
+See clock summary report "/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/rev_1/top_cdc_scck.rpt"
+@N: MF916 |Option synthesis_strategy=base is enabled. 
+@N: MF248 |Running in 64-bit mode.
+@N: MF666 |Clock conversion enabled. (Command "set_option -fix_gated_and_generated_clocks 1" in the project file.)
+
+Design Input Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 389MB peak: 390MB)
+
+
+Mapper Initialization Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 389MB peak: 390MB)
+
+Resources available on the part ac7t1500es0f53 :
+blockrams = 2560 
+logicrams = 2560 
+dsps = 2560 
+registers = 691200 
+
+Start loading timing files (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 389MB peak: 390MB)
+
+
+Finished loading timing files (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 389MB peak: 390MB)
+
+@N: BN115 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/tb_top_cdc.sv":16:12:16:14|Removing instance DUT (in view: work.tb_top_cdc(verilog)) because it does not drive other instances.
+NConnInternalConnection caching is on
+
+Making connections to hyper_source modules
+
+Making connections to hyper_source modules
+
+Starting HSTDM IP insertion (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 518MB peak: 518MB)
+
+
+Finished HSTDM IP insertion (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 518MB peak: 518MB)
+
+
+Making connections to hyper_source modules
+
+Started DisTri Cleanup (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 518MB peak: 518MB)
+
+
+Finished DisTri Cleanup (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 518MB peak: 518MB)
+
+
+Starting clock optimization phase (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 518MB peak: 518MB)
+
+
+mixed edge conversion for GCC is OFF
+
+Finished clock optimization phase (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 518MB peak: 518MB)
+
+
+Starting clock optimization report phase (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 518MB peak: 518MB)
+
+
+Finished clock optimization report phase (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 518MB peak: 518MB)
+
+
+Making connections to hyper_source modules
+
+Finished netlist restructuring (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 518MB peak: 518MB)
+
+
+
+Clock Summary
+******************
+
+          Start     Requested     Requested     Clock     Clock     Clock
+Level     Clock     Frequency     Period        Type      Group     Load 
+-------------------------------------------------------------------------
+=========================================================================
+
+
+
+Clock Load Summary
+***********************
+
+          Clock     Source     Clock Pin       Non-clock Pin     Non-clock Pin
+Clock     Load      Pin        Seq Example     Seq Example       Comb Example 
+------------------------------------------------------------------------------
+==============================================================================
+
+ICG Latch Removal Summary:
+Number of ICG latches removed: 0
+Number of ICG latches not removed:	0
+
+
+@S |Clock Optimization Summary
+
+
+
+#### START OF PREMAP CLOCK OPTIMIZATION REPORT #####[
+
+0 non-gated/non-generated clock tree(s) driving 0 clock pin(s) of sequential element(s)
+0 gated/generated clock tree(s) driving 0 clock pin(s) of sequential element(s)
+0 instances converted, 0 sequential instances remain driven by gated/generated clocks
+
+
+
+##### END OF CLOCK OPTIMIZATION REPORT ######
+
+@N: FX1143 |Skipping assigning INTERNAL_VREF to iobanks, because the table of mapping from pin to iobank is not initialized.
+Finished Pre Mapping Phase.
+@N: BN225 |Writing default property annotation file /home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/rev_1/top_cdc.sap.
+
+Starting constraint checker (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:02s; Memory used current: 518MB peak: 518MB)
+
+
+Finished constraint checker preprocessing (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:02s; Memory used current: 518MB peak: 518MB)
+
+
+Finished constraint checker (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:02s; Memory used current: 518MB peak: 518MB)
+
+Pre-mapping successful!
+
+At Mapper Exit (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:02s; Memory used current: 429MB peak: 518MB)
+
+Process took 0h:00m:02s realtime, 0h:00m:02s cputime
+# Fri Nov 20 12:58:38 2026
+
+###########################################################]
+Map & Optimize Report
+
+# Fri Nov 20 12:58:39 2026
+
+
+Copyright (C) 1994-2024 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify (R) Base
+Build: W-2024.09
+Install: /home/synopsys/Synopsys/Synplify/fpga/W-2024.09
+OS: AlmaLinux 8.10 (Cerulean Leopard)
+Hostname: iccenter.jadavpuruniversity.in
+max virtual memory: unlimited (bytes)
+max user processes: 30182
+max stack size: 8388608 (bytes)
+
+
+Implementation : rev_1
+Synopsys Achronix Technology Mapper, Version map202409synp1, Build 37R, Built Sep 24 2024 10:18:42, @5650708
+
+
+Mapper Startup Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 373MB peak: 373MB)
+
+@N: MF916 |Option synthesis_strategy=base is enabled. 
+@N: MF248 |Running in 64-bit mode.
+@N: MF666 |Clock conversion enabled. (Command "set_option -fix_gated_and_generated_clocks 1" in the project file.)
+
+Design Input Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 387MB peak: 389MB)
+
+
+Mapper Initialization Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 387MB peak: 389MB)
+
+Resources available on the part ac7t1500es0f53 :
+blockrams = 2560 
+logicrams = 2560 
+dsps = 2560 
+registers = 691200 
+
+Start loading timing files (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 387MB peak: 389MB)
+
+
+Finished loading timing files (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 389MB peak: 389MB)
+
+
+
+Starting Optimization and Mapping (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 515MB peak: 515MB)
+
+
+Available hyper_sources - for debug and ip models
+	None Found
+
+
+Making connections to hyper_source modules
+@E: BN701 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/tb_top_cdc.sv":84:26:84:26|syn_hyper_connect __xmr_use__1_ with tag __xmr_tag__2_0_fd9b188805764cabf0924a709cdd35ce has no syn_hyper_source. The default value is improper. Expecting binary value of 1 bits.
+@E: BN701 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/tb_top_cdc.sv":81:25:81:25|syn_hyper_connect __xmr_use__3_ with tag __xmr_tag__1_0_fd9b188805764cabf0924a709cdd35ce has no syn_hyper_source. The default value is improper. Expecting binary value of 1 bits.
+@E: BN402 |Errors encountered while making syn_hyper (or XMR/Identify) connections. See related messages for details
+Process took 0h:00m:01s realtime, 0h:00m:01s cputime
+# Fri Nov 20 12:58:40 2026
+
+###########################################################]

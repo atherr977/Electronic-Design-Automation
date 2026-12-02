@@ -1,0 +1,110 @@
+(SAIFILE
+(SAIFVERSION "2.0")
+(DIRECTION "backward")
+(DESIGN "priority_arbiter_4input")
+(DATE "Mon Oct 12 15:08:45 2026")
+(VENDOR "Synopsys, Inc")
+(PROGRAM_NAME "Power Compiler write_saif")
+(PROGRAM_VERSION "V-2023.12-SP3")
+(DIVIDER / )
+(TIMESCALE 1 ns)
+(DURATION 1000.00)
+(INSTANCE priority_arbiter_4input
+   (NET
+      (\*Logic1\*  
+         (T0 0) (T1 1000) (TC 0) 
+      )
+      (\*Logic0\*  
+         (T0 1000) (T1 0) (TC 0) 
+      )
+      (clk  
+         (T0 500) (T1 500) (TC 2000) 
+      )
+      (rst_n  
+         (T0 500) (T1 500) (TC 100) 
+      )
+      (req\[3\]  
+         (T0 500) (T1 500) (TC 100) 
+      )
+      (req\[2\]  
+         (T0 500) (T1 500) (TC 100) 
+      )
+      (req\[1\]  
+         (T0 500) (T1 500) (TC 100) 
+      )
+      (req\[0\]  
+         (T0 500) (T1 500) (TC 100) 
+      )
+      (grant\[3\]  
+         (T0 969.4519) (T1 30.548096) (TC 25.146484) 
+      )
+      (grant\[2\]  
+         (T0 938.40027) (T1 61.599731) (TC 40.130615) 
+      )
+      (grant\[1\]  
+         (T0 881.30188) (T1 118.69812) (TC 64.666748) 
+      )
+      (grant\[0\]  
+         (T0 761.58142) (T1 238.41858) (TC 91.461182) 
+      )
+      (next_grant\[3\]  
+         (T0 935.83679) (T1 64.163208) (TC 48.00415) 
+      )
+      (next_grant\[2\]  
+         (T0 870.08667) (T1 129.91333) (TC 72.753906) 
+      )
+      (next_grant\[1\]  
+         (T0 751.92261) (T1 248.07739) (TC 95.916748) 
+      )
+      (N0  
+         (T0 500) (T1 500) (TC 100) 
+      )
+      (N1  
+         (T0 500) (T1 500) (TC 100) 
+      )
+      (N2  
+         (T0 744.49158) (T1 255.50842) (TC 98.693848) 
+      )
+      (N3  
+         (T0 500) (T1 500) (TC 100) 
+      )
+      (N4  
+         (T0 742.59949) (T1 257.40051) (TC 97.869873) 
+      )
+      (N5  
+         (T0 867.87415) (T1 132.12585) (TC 73.699951) 
+      )
+      (N6  
+         (T0 500) (T1 500) (TC 100) 
+      )
+   )
+   (INSTANCE grant_reg\[3\]
+      (PORT
+         (QN  
+            (T0 30.548096) (T1 969.4519) (TC 25.634766) 
+         )
+      )
+   )
+   (INSTANCE grant_reg\[2\]
+      (PORT
+         (QN  
+            (T0 61.599731) (T1 938.40027) (TC 40.618896) 
+         )
+      )
+   )
+   (INSTANCE grant_reg\[1\]
+      (PORT
+         (QN  
+            (T0 118.69812) (T1 881.30188) (TC 65.093994) 
+         )
+      )
+   )
+   (INSTANCE grant_reg\[0\]
+      (PORT
+         (QN  
+            (T0 238.41858) (T1 761.58142) (TC 91.766357) 
+         )
+      )
+   )
+)
+)

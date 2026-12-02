@@ -1,0 +1,13 @@
+#--  Synopsys, Inc.
+#--  Version W-2024.09
+#--  Project file /home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/proj_1.prd
+#--  Written on Fri Nov 20 13:11:41 2026
+
+#
+### Watch Implementation type ###
+#
+watch_impl -all
+#
+### Watch Implementation properties ###
+#
+watch_prop -clear

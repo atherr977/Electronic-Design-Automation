@@ -1,0 +1,9 @@
+Runtime Summary:
+================
+
+	The following design units have negligible CPU times:
+	=====================================================
+		* Library: work, DesignUnit: tb_reg_controller_8bit
+			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
+		* Library: work, DesignUnit: reg_controller_8bit
+			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time

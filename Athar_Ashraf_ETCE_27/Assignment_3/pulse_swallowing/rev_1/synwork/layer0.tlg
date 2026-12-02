@@ -1,0 +1,55 @@
+Selecting top level module tb_top_cdc
+@W: CG730 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/tb_top_cdc.sv":3:7:3:16|Top-level module tb_top_cdc has no ports
+
+@N: CG364 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/fsm_1.sv":3:7:3:11|Synthesizing module fsm_1 in library work.
+Running optimization stage 1 on fsm_1 .......
+Finished optimization stage 1 on fsm_1 (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+@N: CG364 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/fsm_2.sv":3:7:3:11|Synthesizing module fsm_2 in library work.
+Running optimization stage 1 on fsm_2 .......
+Finished optimization stage 1 on fsm_2 (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+@N: CG364 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/fsm_3.sv":3:7:3:11|Synthesizing module fsm_3 in library work.
+Running optimization stage 1 on fsm_3 .......
+Finished optimization stage 1 on fsm_3 (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+@N: CG364 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/top_cdc.sv":3:7:3:13|Synthesizing module top_cdc in library work.
+Running optimization stage 1 on top_cdc .......
+Finished optimization stage 1 on top_cdc (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+@N: CG364 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/tb_top_cdc.sv":3:7:3:16|Synthesizing module tb_top_cdc in library work.
+@W: CG532 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/tb_top_cdc.sv":29:4:29:10|Within an initial block, only Verilog force statements and memory initialization statements and initialization of entire variable are recognized, and all other content is ignored. Simulation mismatch may occur
+@W: CG532 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/tb_top_cdc.sv":34:4:34:10|Within an initial block, only Verilog force statements and memory initialization statements and initialization of entire variable are recognized, and all other content is ignored. Simulation mismatch may occur
+@W: CG532 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/tb_top_cdc.sv":40:4:40:10|Within an initial block, only Verilog force statements and memory initialization statements and initialization of entire variable are recognized, and all other content is ignored. Simulation mismatch may occur
+@W: CG532 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/tb_top_cdc.sv":77:4:77:10|Within an initial block, only Verilog force statements and memory initialization statements and initialization of entire variable are recognized, and all other content is ignored. Simulation mismatch may occur
+Running optimization stage 1 on tb_top_cdc .......
+@W: CL168 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/tb_top_cdc.sv":16:12:16:14|Removing instance DUT because it does not drive other instances. To preserve this instance, use the syn_noprune synthesis directive.
+Finished optimization stage 1 on tb_top_cdc (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+Running optimization stage 2 on tb_top_cdc .......
+Finished optimization stage 2 on tb_top_cdc (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+Running optimization stage 2 on top_cdc .......
+Finished optimization stage 2 on top_cdc (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+Running optimization stage 2 on fsm_3 .......
+Finished optimization stage 2 on fsm_3 (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+Running optimization stage 2 on fsm_2 .......
+@N: CL201 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/fsm_2.sv":78:4:78:12|Trying to extract state machine for register e_state.
+Extracted state machine for register e_state
+State machine has 5 reachable states with original encodings of:
+   000
+   001
+   010
+   011
+   100
+Finished optimization stage 2 on fsm_2 (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+Running optimization stage 2 on fsm_1 .......
+@N: CL201 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/fsm_1.sv":56:4:56:12|Trying to extract state machine for register p_state.
+Extracted state machine for register p_state
+State machine has 5 reachable states with original encodings of:
+   000
+   001
+   010
+   011
+   100
+Finished optimization stage 2 on fsm_1 (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+
+For a summary of runtime per design unit, please see file:
+==========================================================
+@L: /home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/rev_1/synwork/layer0.duruntime
+
+

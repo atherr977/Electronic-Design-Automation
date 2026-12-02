@@ -1,0 +1,9 @@
+#List of actual used RTLs.
+
+File                                                                                           Type     IN_PROJECT/INCLUDED/LIBRARY
+
+"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/handshake/tb_top_cdc_handshake.sv"     verilog                      IN PROJECT
+"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/handshake/top_cdc_handshake.sv"        verilog                      IN PROJECT
+"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/handshake/fsm_3_handshake.sv"          verilog                      IN PROJECT
+"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/handshake/fsm_2_handshake.sv"          verilog                      IN PROJECT
+"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/handshake/fsm_1_handshake.sv"          verilog                      IN PROJECT

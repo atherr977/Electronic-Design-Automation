@@ -1,0 +1,1 @@
+ -link  -multisrs  /home/synopsys/Adrish_MunshiETCE27/Assignment_2/reg_controller/rev_1/synwork/tb_reg_controller_8bit_comp.srs  -osyn  /home/synopsys/Adrish_MunshiETCE27/Assignment_2/reg_controller/rev_1/synwork/tb_reg_controller_8bit_mult.srs  -log  /home/synopsys/Adrish_MunshiETCE27/Assignment_2/reg_controller/rev_1/synlog/tb_reg_controller_8bit_multi_srs_gen.srr 

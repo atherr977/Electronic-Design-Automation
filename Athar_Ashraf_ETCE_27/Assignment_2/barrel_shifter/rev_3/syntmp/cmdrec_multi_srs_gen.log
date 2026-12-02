@@ -1,0 +1,8 @@
+/home/synopsys/Synopsys/Synplify/fpga/W-2024.09/bin/syn_nfilter  -link  -multisrs  /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/barrel_shifter/rev_3/synwork/barrel_shifter_4bit_comp.srs  -osyn  /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/barrel_shifter/rev_3/synwork/barrel_shifter_4bit_mult.srs  -log  /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/barrel_shifter/rev_3/synlog/barrel_shifter_4bit_multi_srs_gen.srr 
+relcom:../../../../../Synopsys/Synplify/fpga/W-2024.09/bin/syn_nfilter -link -multisrs ../synwork/barrel_shifter_4bit_comp.srs -osyn ../synwork/barrel_shifter_4bit_mult.srs -log ../synlog/barrel_shifter_4bit_multi_srs_gen.srr
+rc:0 success:1 runtime:0
+file:../synwork/barrel_shifter_4bit_comp.srs|io:i|time:1795780598|size:1325|exec:0|csum:912C2DA5CE2D6567BFE5AE1507C97213
+file:../synwork/barrel_shifter_4bit_mult.srs|io:o|time:1795780599|size:1023|exec:0|csum:
+file:../synlog/barrel_shifter_4bit_multi_srs_gen.srr|io:o|time:1795780599|size:1551|exec:0|csum:
+file:../../../../../Synopsys/Synplify/fpga/W-2024.09/linux_a_64/syn_nfilter|io:i|time:1727210318|size:13520520|exec:1|csum:09A08F7F973909427ED2F0E30EBD5F3D
+file:../../../../../Synopsys/Synplify/fpga/W-2024.09/bin/syn_nfilter|io:i|time:1727209897|size:368|exec:1|csum:004E4455B64BA10AD6A92FB2301610E0

@@ -1,0 +1,1 @@
+ -link  -multisrs  /home/synopsys/Adrish_MunshiETCE27/Assignment_2/clock_gating/rev_3/synwork/tb_priority_arbiter_4input_comp.srs  -osyn  /home/synopsys/Adrish_MunshiETCE27/Assignment_2/clock_gating/rev_3/synwork/tb_priority_arbiter_4input_mult.srs  -log  /home/synopsys/Adrish_MunshiETCE27/Assignment_2/clock_gating/rev_3/synlog/tb_priority_arbiter_4input_multi_srs_gen.srr 

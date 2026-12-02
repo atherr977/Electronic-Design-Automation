@@ -1,0 +1,1 @@
+-link -encrypt -top NoName -osyn /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/rev_4/synwork/fsm_1_handshake_comp.srs /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/rev_4/synwork/layer0.srs  -jobname linker  

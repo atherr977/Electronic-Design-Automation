@@ -1,0 +1,58 @@
+ 
+****************************************
+Report : power
+        -analysis_effort high
+Design : top_cdc
+Version: V-2023.12-SP3
+Date   : Fri Nov 27 17:20:36 2026
+****************************************
+
+
+Library(s) Used:
+
+    NangateOpenCellLibrary (File: /home/synopsis/Adrish_Munshi_ETCE_27/Assignment_3/pulse_swallowing/NangateOpenCellLibrary_fast.db)
+
+
+Operating Conditions: fast   Library: NangateOpenCellLibrary
+Wire Load Model Mode: top
+
+Design        Wire Load Model            Library
+------------------------------------------------
+top_cdc                5K_hvratio_1_1    NangateOpenCellLibrary
+
+
+Global Operating Voltage = 1.25 
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000ff
+    Time Units = 1ns
+    Dynamic Power Units = 1uW    (derived from V,C,T units)
+    Leakage Power Units = 1nW
+
+
+Attributes
+----------
+i - Including register clock pin internal power
+
+
+  Cell Internal Power  =  21.4341 uW   (93%)
+  Net Switching Power  =   1.5935 uW    (7%)
+                         ---------
+Total Dynamic Power    =  23.0275 uW  (100%)
+
+Cell Leakage Power     =  12.7600 uW
+
+
+                 Internal         Switching           Leakage            Total
+Power Group      Power            Power               Power              Power   (   %    )  Attrs
+--------------------------------------------------------------------------------------------------
+io_pad             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+memory             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+black_box          0.0000            0.0000            0.0000            0.0000  (   0.00%)
+clock_network     23.5738            0.0000            0.0000           23.5738  (  65.87%)  i
+register       -2.8236e+00            0.5231        6.3061e+03            4.0056 (  11.19%)
+sequential         0.0000            0.0000            0.0000            0.0000  (   0.00%)
+combinational      0.6839            1.0704        6.4539e+03            8.2082  (  22.94%)
+--------------------------------------------------------------------------------------------------
+Total             21.4341 uW         1.5935 uW     1.2760e+04 nW        35.7876 uW
+1

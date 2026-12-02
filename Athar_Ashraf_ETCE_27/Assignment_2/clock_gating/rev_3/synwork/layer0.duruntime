@@ -1,0 +1,9 @@
+Runtime Summary:
+================
+
+	The following design units have negligible CPU times:
+	=====================================================
+		* Library: work, DesignUnit: tb_priority_arbiter_4input
+			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
+		* Library: work, DesignUnit: priority_arbiter_4input
+			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time

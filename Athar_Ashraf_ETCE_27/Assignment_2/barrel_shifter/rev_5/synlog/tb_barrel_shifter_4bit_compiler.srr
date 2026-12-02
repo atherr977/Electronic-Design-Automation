@@ -1,0 +1,132 @@
+
+Copyright (C) 1994-2024 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify (R) Base
+Build: W-2024.09
+Install: /home/synopsys/Synopsys/Synplify/fpga/W-2024.09
+OS: AlmaLinux 8.10 (Cerulean Leopard)
+Hostname: iccenter.jadavpuruniversity.in
+max virtual memory: unlimited (bytes)
+max user processes: 30182
+max stack size: 8388608 (bytes)
+
+
+Implementation : rev_5
+Synopsys HDL Compiler, Version comp202409synp1, Build 37R, Built Sep 24 2024 10:18:29, @5650708
+
+@N|Running in 64-bit mode
+###########################################################[
+
+Copyright (C) 1994-2024 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify (R) Base
+Build: W-2024.09
+Install: /home/synopsys/Synopsys/Synplify/fpga/W-2024.09
+OS: AlmaLinux 8.10 (Cerulean Leopard)
+Hostname: iccenter.jadavpuruniversity.in
+max virtual memory: unlimited (bytes)
+max user processes: 30182
+max stack size: 8388608 (bytes)
+
+
+Implementation : rev_5
+Synopsys Verilog Compiler, Version comp202409synp1, Build 37R, Built Sep 24 2024 10:18:29, @5650708
+
+@N|Running in 64-bit mode
+@N: CG1349 :	| Running Verilog Compiler in System Verilog mode
+
+@N: CG1350 :	| Running Verilog Compiler in Multiple File Compilation Unit mode
+
+@I::"/home/synopsys/Synopsys/Synplify/fpga/W-2024.09/lib/generic/speedster7t.v" (library work)
+@I::"/home/synopsys/Synopsys/Synplify/fpga/W-2024.09/lib/vlog/hypermods.v" (library __hyper__lib__)
+@I::"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/barrel_shifter/barrel_shifter_4bit.v" (library work)
+@I::"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/barrel_shifter/tb_barrel_shifter_4bit.v" (library work)
+@N|stack limit increased to max
+Verilog syntax check successful!
+Selecting top level module tb_barrel_shifter_4bit
+@W: CG730 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/barrel_shifter/tb_barrel_shifter_4bit.v":14:7:14:28|Top-level module tb_barrel_shifter_4bit has no ports
+
+@N: CG364 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/barrel_shifter/barrel_shifter_4bit.v":3:7:3:25|Synthesizing module barrel_shifter_4bit in library work.
+Running optimization stage 1 on barrel_shifter_4bit .......
+Finished optimization stage 1 on barrel_shifter_4bit (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+@N: CG364 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/barrel_shifter/tb_barrel_shifter_4bit.v":14:7:14:28|Synthesizing module tb_barrel_shifter_4bit in library work.
+@W: CG532 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/barrel_shifter/tb_barrel_shifter_4bit.v":92:4:92:10|Within an initial block, only Verilog force statements and memory initialization statements and initialization of entire variable are recognized, and all other content is ignored. Simulation mismatch may occur
+@W: CG133 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/barrel_shifter/tb_barrel_shifter_4bit.v":17:15:17:21|Object data_in is declared but not assigned. Either assign a value or remove the declaration.
+@W: CG133 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/barrel_shifter/tb_barrel_shifter_4bit.v":18:15:18:23|Object shift_amt is declared but not assigned. Either assign a value or remove the declaration.
+@W: CG133 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/barrel_shifter/tb_barrel_shifter_4bit.v":19:15:19:18|Object mode is declared but not assigned. Either assign a value or remove the declaration.
+@W: CG133 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/barrel_shifter/tb_barrel_shifter_4bit.v":90:16:90:23|Object str_mode is declared but not assigned. Either assign a value or remove the declaration.
+Running optimization stage 1 on tb_barrel_shifter_4bit .......
+@W: CL168 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/barrel_shifter/tb_barrel_shifter_4bit.v":27:24:27:26|Removing instance dut because it does not drive other instances. To preserve this instance, use the syn_noprune synthesis directive.
+Finished optimization stage 1 on tb_barrel_shifter_4bit (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+Running optimization stage 2 on tb_barrel_shifter_4bit .......
+Finished optimization stage 2 on tb_barrel_shifter_4bit (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+Running optimization stage 2 on barrel_shifter_4bit .......
+Finished optimization stage 2 on barrel_shifter_4bit (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+
+For a summary of runtime per design unit, please see file:
+==========================================================
+@L: /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/barrel_shifter/rev_5/synwork/layer0.duruntime
+
+
+
+At c_ver Exit (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 257MB peak: 257MB)
+
+Process took 0h:00m:01s realtime, 0h:00m:01s cputime
+
+Process completed successfully.
+# Tue Dec  1 12:59:25 2026
+
+###########################################################]
+###########################################################[
+
+Copyright (C) 1994-2024 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify (R) Base
+Build: W-2024.09
+Install: /home/synopsys/Synopsys/Synplify/fpga/W-2024.09
+OS: AlmaLinux 8.10 (Cerulean Leopard)
+Hostname: iccenter.jadavpuruniversity.in
+max virtual memory: unlimited (bytes)
+max user processes: 30182
+max stack size: 8388608 (bytes)
+
+
+Implementation : rev_5
+Synopsys Synopsys Netlist Linker, Version comp202409synp1, Build 37R, Built Sep 24 2024 10:18:29, @5650708
+
+@N|Running in 64-bit mode
+@N: NF107 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/barrel_shifter/tb_barrel_shifter_4bit.v":14:7:14:28|Selected library: work cell: tb_barrel_shifter_4bit view verilog as top level
+@N: NF107 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/barrel_shifter/tb_barrel_shifter_4bit.v":14:7:14:28|Selected library: work cell: tb_barrel_shifter_4bit view verilog as top level
+
+At syn_nfilter Exit (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 260MB peak: 260MB)
+
+Process took 0h:00m:01s realtime, 0h:00m:01s cputime
+
+Process completed successfully.
+# Tue Dec  1 12:59:25 2026
+
+###########################################################]
+
+For a summary of runtime and memory usage for all design units, please see file:
+==========================================================
+@L: /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/barrel_shifter/rev_5/synwork/tb_barrel_shifter_4bit_comp.rt.csv
+
+@END
+
+At c_hdl Exit (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 109MB peak: 109MB)
+
+Process took 0h:00m:01s realtime, 0h:00m:01s cputime
+
+Process completed successfully.
+# Tue Dec  1 12:59:25 2026
+
+###########################################################]

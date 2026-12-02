@@ -1,0 +1,37 @@
+Loading db file '/home/synopsys/Adrish_MunshiETCE27/Assignment_2/NangateOpenCellLibrary_fast.db'
+Error: File is not a DB file. (DB-1)
+Error: The file '/home/synopsys/Adrish_MunshiETCE27/Assignment_2/NangateOpenCellLibrary_fast.db' is not a DB file.
+Loading db file '/home/synopsys/Adrish_MunshiETCE27/Assignment_2/NangateOpenCellLibrary_fast.db'
+Error: File is not a DB file. (DB-1)
+Error: The file '/home/synopsys/Adrish_MunshiETCE27/Assignment_2/NangateOpenCellLibrary_fast.db' is not a DB file.
+Information: Updating design information... (UID-85)
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : clock_gating
+Version: V-2023.12-SP3
+Date   : Mon Oct 12 16:12:22 2026
+****************************************
+
+Operating Conditions: nom_pvt   Library: gtech
+Wire Load Model Mode: top
+
+  Startpoint: clk (clock source 'clk')
+  Endpoint: gated_clk (output port)
+  Path Group: (none)
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clk (in)                                 0.00       0.00 r
+  C19/Z (GTECH_AND2)                       0.00       0.00 r
+  gated_clk (out)                          0.00       0.00 r
+  data arrival time                                   0.00
+  -----------------------------------------------------------
+  (Path is unconstrained)
+
+
+1

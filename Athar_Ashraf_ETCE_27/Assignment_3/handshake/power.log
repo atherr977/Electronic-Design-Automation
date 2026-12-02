@@ -1,0 +1,58 @@
+ 
+****************************************
+Report : power
+        -analysis_effort high
+Design : top_cdc_handshake
+Version: V-2023.12-SP3
+Date   : Fri Nov 27 17:10:30 2026
+****************************************
+
+
+Library(s) Used:
+
+    NangateOpenCellLibrary (File: /home/synopsis/Adrish_Munshi_ETCE_27/Assignment_3/handshake/NangateOpenCellLibrary_fast.db)
+
+
+Operating Conditions: fast   Library: NangateOpenCellLibrary
+Wire Load Model Mode: top
+
+Design        Wire Load Model            Library
+------------------------------------------------
+top_cdc_handshake      5K_hvratio_1_1    NangateOpenCellLibrary
+
+
+Global Operating Voltage = 1.25 
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000ff
+    Time Units = 1ns
+    Dynamic Power Units = 1uW    (derived from V,C,T units)
+    Leakage Power Units = 1nW
+
+
+Attributes
+----------
+i - Including register clock pin internal power
+
+
+  Cell Internal Power  =  22.8701 uW   (95%)
+  Net Switching Power  =   1.1979 uW    (5%)
+                         ---------
+Total Dynamic Power    =  24.0680 uW  (100%)
+
+Cell Leakage Power     =  14.4503 uW
+
+
+                 Internal         Switching           Leakage            Total
+Power Group      Power            Power               Power              Power   (   %    )  Attrs
+--------------------------------------------------------------------------------------------------
+io_pad             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+memory             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+black_box          0.0000            0.0000            0.0000            0.0000  (   0.00%)
+clock_network     23.0349            0.0000            0.0000           23.0349  (  59.80%)  i
+register       -1.1000e+00            0.3702        6.8912e+03            6.1614 (  16.00%)
+sequential         0.0000            0.0000            0.0000            0.0000  (   0.00%)
+combinational      0.9352            0.8277        7.5591e+03            9.3220  (  24.20%)
+--------------------------------------------------------------------------------------------------
+Total             22.8701 uW         1.1979 uW     1.4450e+04 nW        38.5183 uW
+1

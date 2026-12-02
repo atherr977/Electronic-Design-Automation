@@ -1,0 +1,106 @@
+<html><body><samp><pre>
+<!@TC:1795781262>
+Option definition override for: enable_hydra_infer_clocks_from_latch_data
+
+                               Synplify (R) Base 
+
+                 Version W-2024.09 for linux64 - Sep 24, 2024 
+
+                    Copyright (c) 1988 - 2024 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Starting:    /home/synopsys/Synopsys/Synplify/fpga/W-2024.09/linux_a_64/mbin/synplify
+Install:     /home/synopsys/Synopsys/Synplify/fpga/W-2024.09
+Hostname:    iccenter.jadavpuruniversity.in
+Date:        Fri Nov 27 17:35:24 2026
+Version:     W-2024.09
+
+Arguments:   -product synplify_base
+ProductType: synplify_base
+
+License checkout: synplifypremierdp
+License: synplifypremierdp from server 14.139.1.126 (Using premium license)
+Licensed Vendor: All FPGA
+License Option: ident
+
+
+
+
+
+
+% project -load /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/reg_controller/proj_2.prj
+% project -close /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/reg_controller/proj_2.prj
+% project -new /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/proj_1.prj
+/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/proj_1.prj
+% add_file -verilog /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/tb_top_cdc_handshake.sv
+% add_file -verilog /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/top_cdc_handshake.sv
+% add_file -verilog /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/fsm_1_handshake.sv
+% add_file -verilog /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/fsm_3_handshake.sv
+% add_file -verilog /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/fsm_2_handshake.sv
+% project -run  
+log file: "/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/rev_1/fsm_2_handshake.srr"
+Running: rev_1 in foreground
+
+Running proj_1|rev_1
+
+Running Flow: compile (Compile) on proj_1|rev_1
+# Fri Nov 27 17:37:42 2026
+
+Running Flow: compile_flow (Compile Process) on proj_1|rev_1
+# Fri Nov 27 17:37:42 2026
+
+Running: compiler (Compile Input) on proj_1|rev_1
+# Fri Nov 27 17:37:42 2026
+Process ID: 4995
+Copied /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/rev_1/synwork/fsm_2_handshake_comp.srs to /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/rev_1/fsm_2_handshake.srs
+
+compiler completed
+# Fri Nov 27 17:37:44 2026
+
+Return Code: 0
+Run Time:00h:00m:01s
+
+Running: multi_srs_gen (Multi-srs Generator) on proj_1|rev_1
+# Fri Nov 27 17:37:44 2026
+Process ID: 5052
+
+multi_srs_gen completed
+# Fri Nov 27 17:37:44 2026
+
+Return Code: 0
+Run Time:00h:00m:00s
+Copied /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/rev_1/synwork/fsm_2_handshake_mult.srs to /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/rev_1/fsm_2_handshake.srs
+Complete: Compile Process on proj_1|rev_1
+
+Running: premap (Premap) on proj_1|rev_1
+# Fri Nov 27 17:37:44 2026
+Process ID: 5071
+
+premap completed
+# Fri Nov 27 17:37:47 2026
+
+Return Code: 0
+Run Time:00h:00m:03s
+Complete: Compile on proj_1|rev_1
+
+Running Flow: map (Map) on proj_1|rev_1
+# Fri Nov 27 17:37:47 2026
+
+Running: fpga_mapper (Map & Optimize) on proj_1|rev_1
+# Fri Nov 27 17:37:47 2026
+Process ID: 5089
+
+</pre></samp></body></html>

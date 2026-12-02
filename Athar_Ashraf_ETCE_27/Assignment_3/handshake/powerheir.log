@@ -1,0 +1,50 @@
+Loading db file '/home/synopsis/Adrish_Munshi_ETCE_27/Assignment_3/handshake/NangateOpenCellLibrary_fast.db'
+Information: Propagating switching activity (high effort zero delay simulation). (PWR-6)
+Warning: Design has unannotated primary inputs. (PWR-414)
+Warning: Design has unannotated sequential cell outputs. (PWR-415)
+ 
+****************************************
+Report : power
+        -hier
+        -analysis_effort high
+Design : top_cdc_handshake
+Version: V-2023.12-SP3
+Date   : Fri Nov 27 17:10:30 2026
+****************************************
+
+
+Library(s) Used:
+
+    NangateOpenCellLibrary (File: /home/synopsis/Adrish_Munshi_ETCE_27/Assignment_3/handshake/NangateOpenCellLibrary_fast.db)
+
+
+Operating Conditions: fast   Library: NangateOpenCellLibrary
+Wire Load Model Mode: top
+
+Design        Wire Load Model            Library
+------------------------------------------------
+top_cdc_handshake      5K_hvratio_1_1    NangateOpenCellLibrary
+
+
+Global Operating Voltage = 1.25 
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000ff
+    Time Units = 1ns
+    Dynamic Power Units = 1uW    (derived from V,C,T units)
+    Leakage Power Units = 1nW
+
+
+--------------------------------------------------------------------------------
+                                       Switch   Int      Leak     Total
+Hierarchy                              Power    Power    Power    Power    %
+--------------------------------------------------------------------------------
+top_cdc_handshake                         1.198   22.870 1.45e+04   38.518 100.0
+  U3 (fsm_3_handshake)                 5.01e-02    8.412 5.09e+03   13.552  35.2
+    add_76 (fsm_3_handshake_DW01_inc_0)
+                                       2.08e-03 5.89e-03 1.04e+03    1.051   2.7
+  U2 (fsm_2_handshake)                    0.136    1.457 1.45e+03    3.042   7.9
+  U1 (fsm_1_handshake)                    1.012   13.001 7.91e+03   21.924  56.9
+    add_127 (fsm_1_handshake_DW01_inc_0_DW01_inc_1)
+                                       1.10e-02 3.76e-02 1.07e+03    1.114   2.9
+1

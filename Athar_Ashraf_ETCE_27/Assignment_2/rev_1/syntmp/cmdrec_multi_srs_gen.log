@@ -1,0 +1,8 @@
+/home/synopsys/Synopsys/ToolInstall/Synplify/fpga/V-2023.09-SP1/bin/syn_nfilter  -link  -multisrs  /home/synopsys/Adrish_MunshiETCE27/Assignment_2/rev_1/synwork/tb_barrel_shifter_4bit_comp.srs  -osyn  /home/synopsys/Adrish_MunshiETCE27/Assignment_2/rev_1/synwork/tb_barrel_shifter_4bit_mult.srs  -log  /home/synopsys/Adrish_MunshiETCE27/Assignment_2/rev_1/synlog/tb_barrel_shifter_4bit_multi_srs_gen.srr 
+relcom:../../../../Synopsys/ToolInstall/Synplify/fpga/V-2023.09-SP1/bin/syn_nfilter -link -multisrs ../synwork/tb_barrel_shifter_4bit_comp.srs -osyn ../synwork/tb_barrel_shifter_4bit_mult.srs -log ../synlog/tb_barrel_shifter_4bit_multi_srs_gen.srr
+rc:0 success:1 runtime:0
+file:../synwork/tb_barrel_shifter_4bit_comp.srs|io:i|time:1791192492|size:1539|exec:0|csum:077AA269174B41F503682AFAA5241A99
+file:../synwork/tb_barrel_shifter_4bit_mult.srs|io:o|time:1791192493|size:1020|exec:0|csum:
+file:../synlog/tb_barrel_shifter_4bit_multi_srs_gen.srr|io:o|time:1791192493|size:1648|exec:0|csum:
+file:../../../../Synopsys/ToolInstall/Synplify/fpga/V-2023.09-SP1/linux_a_64/syn_nfilter|io:i|time:1717410889|size:18297968|exec:1|csum:529EDBFCDE8C7059F407F94F89534E9E
+file:../../../../Synopsys/ToolInstall/Synplify/fpga/V-2023.09-SP1/bin/syn_nfilter|io:i|time:1717410282|size:368|exec:1|csum:004E4455B64BA10AD6A92FB2301610E0

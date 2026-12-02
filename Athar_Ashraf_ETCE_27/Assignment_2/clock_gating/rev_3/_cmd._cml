@@ -1,0 +1,1 @@
+-link -encrypt -top NoName -osyn /home/synopsys/Adrish_MunshiETCE27/Assignment_2/clock_gating/rev_3/synwork/tb_priority_arbiter_4input_comp.srs /home/synopsys/Adrish_MunshiETCE27/Assignment_2/clock_gating/rev_3/synwork/layer0.srs  -jobname linker  

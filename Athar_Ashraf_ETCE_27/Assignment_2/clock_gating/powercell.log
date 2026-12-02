@@ -1,0 +1,50 @@
+Warning: Main library 'gtech' does not specify the following unit required for power: 'Leakage Power'. (PWR-424)
+Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
+Warning: Design has unannotated primary inputs. (PWR-414)
+Warning: Design has unannotated sequential cell outputs. (PWR-415)
+ 
+****************************************
+Report : power
+        -cell
+        -analysis_effort low
+        -sort_mode cell_internal_power
+Design : clock_gating
+Version: V-2023.12-SP3
+Date   : Mon Oct 12 16:12:22 2026
+****************************************
+
+
+Library(s) Used:
+
+    gtech (File: /home/synopsys/Synopsys/ToolInstall/DC/syn/V-2023.12-SP3/libraries/syn/gtech.db)
+
+
+Operating Conditions: nom_pvt   Library: gtech
+Wire Load Model Mode: top
+
+
+Global Operating Voltage = 5    
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 0.100000ff
+    Time Units = 1ns
+    Dynamic Power Units = 100nW    (derived from V,C,T units)
+    Leakage Power Units = Unitless
+
+
+
+  Attributes
+  ----------
+      h  -  Hierarchical cell
+
+                        Cell      Driven Net  Tot Dynamic      Cell
+                        Internal  Switching   Power            Leakage
+Cell                    Power     Power       (% Cell/Tot)     Power      Attrs
+--------------------------------------------------------------------------------
+C16                        0.0000    0.0000      0.000 (N/A)      0.0000   
+C19                        0.0000    0.0000      0.000 (N/A)      0.0000   
+I_0                        0.0000    0.0000      0.000 (N/A)      0.0000   
+en_latched_reg             0.0000    0.0000      0.000 (N/A)      0.0000   
+--------------------------------------------------------------------------------
+Totals (4 cells)           0.000nW   0.000nW     0.000nW (N/A)    0.000
+1

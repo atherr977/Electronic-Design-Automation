@@ -1,0 +1,45 @@
+Clock difference too large between client and license server system.
+Feature:       synplifypremierdp
+License path:  27020@14.139.1.126:
+FlexNet Licensing error:-34,234
+
+
+Please choose another license.
+
+                               Synplify (R) Base 
+
+               Version V-2023.09-SP1 for linux64 - Jun 03, 2024 
+
+                    Copyright (c) 1988 - 2024 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Starting:    /home/synopsys/Synopsys/ToolInstall/Synplify/fpga/V-2023.09-SP1/linux_a_64/mbin/synplify
+Install:     /home/synopsys/Synopsys/ToolInstall/Synplify/fpga/V-2023.09-SP1
+Hostname:    iccenter.jadavpuruniversity.in
+Date:        Fri Jan  1 00:03:40 2010
+Version:     V-2023.09-SP1
+
+Arguments:   -product synplify_base
+ProductType: synplify_base
+
+
+Host ID:  7054d219abb8
+Please contact support at https://solvnetplus.synopsys.com/ManageCase?ccf=1
+
+
+
+
+

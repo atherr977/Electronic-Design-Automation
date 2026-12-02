@@ -1,0 +1,182 @@
+#Build: Synplify (R) Base W-2024.09, Build 37R, Sep 24 2024
+#install: /home/synopsys/Synopsys/Synplify/fpga/W-2024.09
+#OS: Linux 
+#Hostname: iccenter.jadavpuruniversity.in
+
+# Fri Nov 20 13:21:12 2026
+
+#Implementation: rev_2
+
+
+Copyright (C) 1994-2024 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify (R) Base
+Build: W-2024.09
+Install: /home/synopsys/Synopsys/Synplify/fpga/W-2024.09
+OS: AlmaLinux 8.10 (Cerulean Leopard)
+Hostname: iccenter.jadavpuruniversity.in
+max virtual memory: unlimited (bytes)
+max user processes: 30182
+max stack size: 8388608 (bytes)
+
+
+Implementation : rev_2
+Synopsys HDL Compiler, Version comp202409synp1, Build 37R, Built Sep 24 2024 10:18:29, @5650708
+
+@N|Running in 64-bit mode
+###########################################################[
+
+Copyright (C) 1994-2024 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify (R) Base
+Build: W-2024.09
+Install: /home/synopsys/Synopsys/Synplify/fpga/W-2024.09
+OS: AlmaLinux 8.10 (Cerulean Leopard)
+Hostname: iccenter.jadavpuruniversity.in
+max virtual memory: unlimited (bytes)
+max user processes: 30182
+max stack size: 8388608 (bytes)
+
+
+Implementation : rev_2
+Synopsys Verilog Compiler, Version comp202409synp1, Build 37R, Built Sep 24 2024 10:18:29, @5650708
+
+@N|Running in 64-bit mode
+@N: CG1349 :	| Running Verilog Compiler in System Verilog mode
+
+@N: CG1350 :	| Running Verilog Compiler in Multiple File Compilation Unit mode
+
+@I::"/home/synopsys/Synopsys/Synplify/fpga/W-2024.09/lib/generic/speedster7t.v" (library work)
+@I::"/home/synopsys/Synopsys/Synplify/fpga/W-2024.09/lib/vlog/hypermods.v" (library __hyper__lib__)
+@I::"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/handshake/fsm_1_handshake.sv" (library work)
+@I::"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/handshake/fsm_2_handshake.sv" (library work)
+@I::"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/handshake/fsm_3_handshake.sv" (library work)
+@I::"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/handshake/tb_top_cdc_handshake.sv" (library work)
+@I::"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/handshake/top_cdc_handshake.sv" (library work)
+@N|stack limit increased to max
+Verilog syntax check successful!
+Selecting top level module tb_top_cdc_handshake
+@W: CG730 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/handshake/tb_top_cdc_handshake.sv":3:7:3:26|Top-level module tb_top_cdc_handshake has no ports
+
+@N: CG364 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/handshake/fsm_1_handshake.sv":1:7:1:21|Synthesizing module fsm_1_handshake in library work.
+@N: CG179 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/handshake/fsm_1_handshake.sv":66:37:66:49|Removing redundant assignment.
+@N: CG179 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/handshake/fsm_1_handshake.sv":115:31:115:37|Removing redundant assignment.
+Running optimization stage 1 on fsm_1_handshake .......
+Finished optimization stage 1 on fsm_1_handshake (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+@E: CG389 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/handshake/top_cdc_handshake.sv":29:18:29:19|Reference to undefined module Bfsm_2_handshake
+@N: CG364 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/handshake/fsm_3_handshake.sv":1:7:1:21|Synthesizing module fsm_3_handshake in library work.
+Running optimization stage 1 on fsm_3_handshake .......
+Finished optimization stage 1 on fsm_3_handshake (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+@N: CG364 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/handshake/top_cdc_handshake.sv":1:7:1:23|Synthesizing module top_cdc_handshake in library work.
+@N: CG364 :"/home/synopsys/Synopsys/Synplify/fpga/W-2024.09/lib/vlog/hypermods.v":9:7:9:22|Synthesizing module syn_hyper_source in library __hyper__lib__.
+
+	w=32'b00000000000000000000000000000001
+	tag=376'b0101111101011111011110000110110101110010010111110111010001100001011001110101111101011111001100010101111100110000010111110011010100111000011000100011000100110001001101110011100100110111001110010011100000110100001100010110010101100010001100010011011100111000001101100011100001100001001100010110011001100101011000010011010000110000001100010110000101100100011001100011100100110110
+   Generated name = syn_hyper_source_Z48864160
+Running optimization stage 1 on syn_hyper_source_Z48864160 .......
+Finished optimization stage 1 on syn_hyper_source_Z48864160 (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+@N: CG364 :"/home/synopsys/Synopsys/Synplify/fpga/W-2024.09/lib/vlog/hypermods.v":9:7:9:22|Synthesizing module syn_hyper_source in library __hyper__lib__.
+
+	w=32'b00000000000000000000000000000001
+	tag=376'b0101111101011111011110000110110101110010010111110111010001100001011001110101111101011111001100100101111100110000010111110011010100111000011000100011000100110001001101110011100100110111001110010011100000110100001100010110010101100010001100010011011100111000001101100011100001100001001100010110011001100101011000010011010000110000001100010110000101100100011001100011100100110110
+   Generated name = syn_hyper_source_Z18595690
+Running optimization stage 1 on syn_hyper_source_Z18595690 .......
+Finished optimization stage 1 on syn_hyper_source_Z18595690 (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+@N: CG364 :"/home/synopsys/Synopsys/Synplify/fpga/W-2024.09/lib/vlog/hypermods.v":9:7:9:22|Synthesizing module syn_hyper_source in library __hyper__lib__.
+
+	w=32'b00000000000000000000000000000001
+	tag=376'b0101111101011111011110000110110101110010010111110111010001100001011001110101111101011111001100110101111100110000010111110011010100111000011000100011000100110001001101110011100100110111001110010011100000110100001100010110010101100010001100010011011100111000001101100011100001100001001100010110011001100101011000010011010000110000001100010110000101100100011001100011100100110110
+   Generated name = syn_hyper_source_Z72213300
+Running optimization stage 1 on syn_hyper_source_Z72213300 .......
+Finished optimization stage 1 on syn_hyper_source_Z72213300 (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+@W: CG141 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/handshake/top_cdc_handshake.sv":29:18:29:19|Creating black box for Bfsm_2_handshake
+	Making port clkB an input
+	Making port rstB_n an input
+Making port cmd_req a bidir
+	Making port ack an input
+@W: CG133 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/handshake/top_cdc_handshake.sv":13:7:13:9|Object ack is declared but not assigned. Either assign a value or remove the declaration.
+Running optimization stage 1 on top_cdc_handshake_xmr0 .......
+Finished optimization stage 1 on top_cdc_handshake_xmr0 (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+@N: CG364 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/handshake/tb_top_cdc_handshake.sv":3:7:3:26|Synthesizing module tb_top_cdc_handshake in library work.
+@N: CG364 :"/home/synopsys/Synopsys/Synplify/fpga/W-2024.09/lib/vlog/hypermods.v":16:7:16:23|Synthesizing module syn_hyper_connect in library __hyper__lib__.
+
+	w=32'b00000000000000000000000000000001
+	tag=376'b0101111101011111011110000110110101110010010111110111010001100001011001110101111101011111001100010101111100110000010111110011010100111000011000100011000100110001001101110011100100110111001110010011100000110100001100010110010101100010001100010011011100111000001101100011100001100001001100010110011001100101011000010011010000110000001100010110000101100100011001100011100100110110
+	dflt=32'b00000000000000000000000000000101
+	mustconnect=1'b1
+   Generated name = syn_hyper_connect_Z3849920
+Running optimization stage 1 on syn_hyper_connect_Z3849920 .......
+Finished optimization stage 1 on syn_hyper_connect_Z3849920 (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+@N: CG364 :"/home/synopsys/Synopsys/Synplify/fpga/W-2024.09/lib/vlog/hypermods.v":16:7:16:23|Synthesizing module syn_hyper_connect in library __hyper__lib__.
+
+	w=32'b00000000000000000000000000000001
+	tag=376'b0101111101011111011110000110110101110010010111110111010001100001011001110101111101011111001100100101111100110000010111110011010100111000011000100011000100110001001101110011100100110111001110010011100000110100001100010110010101100010001100010011011100111000001101100011100001100001001100010110011001100101011000010011010000110000001100010110000101100100011001100011100100110110
+	dflt=32'b00000000000000000000000000000101
+	mustconnect=1'b1
+   Generated name = syn_hyper_connect_Z40685770
+Running optimization stage 1 on syn_hyper_connect_Z40685770 .......
+Finished optimization stage 1 on syn_hyper_connect_Z40685770 (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+@N: CG364 :"/home/synopsys/Synopsys/Synplify/fpga/W-2024.09/lib/vlog/hypermods.v":16:7:16:23|Synthesizing module syn_hyper_connect in library __hyper__lib__.
+
+	w=32'b00000000000000000000000000000001
+	tag=376'b0101111101011111011110000110110101110010010111110111010001100001011001110101111101011111001100110101111100110000010111110011010100111000011000100011000100110001001101110011100100110111001110010011100000110100001100010110010101100010001100010011011100111000001101100011100001100001001100010110011001100101011000010011010000110000001100010110000101100100011001100011100100110110
+	dflt=32'b00000000000000000000000000000101
+	mustconnect=1'b1
+   Generated name = syn_hyper_connect_Z77521620
+Running optimization stage 1 on syn_hyper_connect_Z77521620 .......
+Finished optimization stage 1 on syn_hyper_connect_Z77521620 (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+@W: CG532 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/handshake/tb_top_cdc_handshake.sv":34:4:34:10|Within an initial block, only Verilog force statements and memory initialization statements and initialization of entire variable are recognized, and all other content is ignored. Simulation mismatch may occur
+@W: CG532 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/handshake/tb_top_cdc_handshake.sv":42:4:42:10|Within an initial block, only Verilog force statements and memory initialization statements and initialization of entire variable are recognized, and all other content is ignored. Simulation mismatch may occur
+@W: CG532 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/handshake/tb_top_cdc_handshake.sv":51:4:51:10|Within an initial block, only Verilog force statements and memory initialization statements and initialization of entire variable are recognized, and all other content is ignored. Simulation mismatch may occur
+@W: CG532 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/handshake/tb_top_cdc_handshake.sv":106:4:106:10|Within an initial block, only Verilog force statements and memory initialization statements and initialization of entire variable are recognized, and all other content is ignored. Simulation mismatch may occur
+@W: CG532 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/handshake/tb_top_cdc_handshake.sv":122:4:122:10|Within an initial block, only Verilog force statements and memory initialization statements and initialization of entire variable are recognized, and all other content is ignored. Simulation mismatch may occur
+Running optimization stage 1 on tb_top_cdc_handshake .......
+Finished optimization stage 1 on tb_top_cdc_handshake (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+Running optimization stage 2 on syn_hyper_connect_Z77521620 .......
+Finished optimization stage 2 on syn_hyper_connect_Z77521620 (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+Running optimization stage 2 on syn_hyper_connect_Z40685770 .......
+Finished optimization stage 2 on syn_hyper_connect_Z40685770 (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+Running optimization stage 2 on syn_hyper_connect_Z3849920 .......
+Finished optimization stage 2 on syn_hyper_connect_Z3849920 (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+Running optimization stage 2 on tb_top_cdc_handshake .......
+Finished optimization stage 2 on tb_top_cdc_handshake (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+Running optimization stage 2 on syn_hyper_source_Z72213300 .......
+Finished optimization stage 2 on syn_hyper_source_Z72213300 (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+Running optimization stage 2 on syn_hyper_source_Z18595690 .......
+Finished optimization stage 2 on syn_hyper_source_Z18595690 (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+Running optimization stage 2 on syn_hyper_source_Z48864160 .......
+Finished optimization stage 2 on syn_hyper_source_Z48864160 (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+Running optimization stage 2 on top_cdc_handshake_xmr0 .......
+@A: CL153 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/handshake/top_cdc_handshake.sv":13:7:13:9|*Unassigned bits of ack are referenced and tied to 0 -- simulation mismatch possible.
+Finished optimization stage 2 on top_cdc_handshake_xmr0 (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+Running optimization stage 2 on fsm_3_handshake .......
+Finished optimization stage 2 on fsm_3_handshake (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+Running optimization stage 2 on fsm_1_handshake .......
+@N: CL201 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/handshake/fsm_1_handshake.sv":93:4:93:12|Trying to extract state machine for register p_state.
+Extracted state machine for register p_state
+State machine has 3 reachable states with original encodings of:
+   00
+   01
+   10
+Finished optimization stage 2 on fsm_1_handshake (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+
+For a summary of runtime per design unit, please see file:
+==========================================================
+@L: /home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/handshake/rev_2/synwork/layer0.duruntime
+
+
+Process took 0h:00m:01s realtime, 0h:00m:01s cputime
+# Fri Nov 20 13:21:13 2026
+
+###########################################################]
+@END
+Process took 0h:00m:01s realtime, 0h:00m:01s cputime
+# Fri Nov 20 13:21:13 2026
+
+###########################################################]

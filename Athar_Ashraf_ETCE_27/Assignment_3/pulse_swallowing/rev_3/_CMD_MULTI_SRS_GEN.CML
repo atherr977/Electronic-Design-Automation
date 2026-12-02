@@ -1,0 +1,1 @@
+ -link  -multisrs  /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/pulse_swallowing/rev_3/synwork/top_cdc_comp.srs  -osyn  /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/pulse_swallowing/rev_3/synwork/top_cdc_mult.srs  -log  /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/pulse_swallowing/rev_3/synlog/top_cdc_multi_srs_gen.srr 

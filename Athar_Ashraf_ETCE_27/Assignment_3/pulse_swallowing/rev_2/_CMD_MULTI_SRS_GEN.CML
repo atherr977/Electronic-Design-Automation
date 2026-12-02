@@ -1,0 +1,1 @@
+ -link  -multisrs  /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/pulse_swallowing/rev_2/synwork/fsm_3_comp.srs  -osyn  /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/pulse_swallowing/rev_2/synwork/fsm_3_mult.srs  -log  /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/pulse_swallowing/rev_2/synlog/fsm_3_multi_srs_gen.srr 

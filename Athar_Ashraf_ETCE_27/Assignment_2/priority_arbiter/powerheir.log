@@ -1,0 +1,39 @@
+Warning: Main library 'gtech' does not specify the following unit required for power: 'Leakage Power'. (PWR-424)
+Information: Propagating switching activity (high effort zero delay simulation). (PWR-6)
+Warning: Design has unannotated primary inputs. (PWR-414)
+Warning: Design has unannotated sequential cell outputs. (PWR-415)
+ 
+****************************************
+Report : power
+        -hier
+        -analysis_effort high
+Design : priority_arbiter_4input
+Version: V-2023.12-SP3
+Date   : Mon Oct 12 15:08:45 2026
+****************************************
+
+
+Library(s) Used:
+
+    gtech (File: /home/synopsys/Synopsys/ToolInstall/DC/syn/V-2023.12-SP3/libraries/syn/gtech.db)
+
+
+Operating Conditions: nom_pvt   Library: gtech
+Wire Load Model Mode: top
+
+
+Global Operating Voltage = 5    
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 0.100000ff
+    Time Units = 1ns
+    Dynamic Power Units = 100nW    (derived from V,C,T units)
+    Leakage Power Units = Unitless
+
+
+--------------------------------------------------------------------------------
+                                       Switch   Int      Leak     Total
+Hierarchy                              Power    Power    Power    Power    %
+--------------------------------------------------------------------------------
+priority_arbiter_4input                   0.000    0.000    0.000    0.000   N/A
+1

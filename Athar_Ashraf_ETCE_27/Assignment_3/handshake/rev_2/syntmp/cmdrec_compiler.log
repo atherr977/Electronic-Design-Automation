@@ -1,0 +1,18 @@
+/home/synopsys/Synopsys/Synplify/fpga/W-2024.09/bin/c_hdl  -osyn  /home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/handshake/rev_2/synwork/proj_2_comp.srs  -hdllog  /home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/handshake/rev_2/synlog/proj_2_compiler.srr  -encrypt  -mp  4  -verification_mode 0  -verilog  -prodtype  synplify_base  -primux -infer_seqShift -fixsmult -sdff_counter  -dspmac -nram -divnmod -pqdpadd -nostructver  -achronix   -I /home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/handshake/  -I /home/synopsys/Synopsys/Synplify/fpga/W-2024.09/lib   -sysv  -devicelib  /home/synopsys/Synopsys/Synplify/fpga/W-2024.09/lib/generic/speedster7t.v  -encrypt  -pro  -dmgen  /home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/handshake/rev_2/dm  -ui -fid2 -ram -sharing on -ll 2000 -autosm  -D_MULTIPLE_FILE_COMPILATION_UNIT_  -lib work -fsysv /home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/handshake/fsm_1_handshake.sv -lib work -fsysv /home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/handshake/fsm_2_handshake.sv -lib work -fsysv /home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/handshake/fsm_3_handshake.sv -lib work -fsysv /home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/handshake/tb_top_cdc_handshake.sv -lib work -fsysv /home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/handshake/top_cdc_handshake.sv  -jobname  "compiler" 
+relcom:../../../../../Synopsys/Synplify/fpga/W-2024.09/bin/c_hdl -osyn ../synwork/proj_2_comp.srs -hdllog ../synlog/proj_2_compiler.srr -encrypt -mp 4 -verification_mode 0 -verilog -prodtype synplify_base -primux -infer_seqShift -fixsmult -sdff_counter -dspmac -nram -divnmod -pqdpadd -nostructver -achronix -I ../../ -I ../../../../../Synopsys/Synplify/fpga/W-2024.09/lib -sysv -devicelib ../../../../../Synopsys/Synplify/fpga/W-2024.09/lib/generic/speedster7t.v -encrypt -pro -dmgen ../dm -ui -fid2 -ram -sharing on -ll 2000 -autosm -D_MULTIPLE_FILE_COMPILATION_UNIT_ -lib work -fsysv ../../fsm_1_handshake.sv -lib work -fsysv ../../fsm_2_handshake.sv -lib work -fsysv ../../fsm_3_handshake.sv -lib work -fsysv ../../tb_top_cdc_handshake.sv -lib work -fsysv ../../top_cdc_handshake.sv -jobname "compiler"
+rc:0 success:1 runtime:1
+file:../synwork/proj_2_comp.srs|io:o|time:1795166620|size:1435|exec:0|csum:
+file:../synlog/proj_2_compiler.srr|io:o|time:1795166620|size:11132|exec:0|csum:
+file:../../../../../Synopsys/Synplify/fpga/W-2024.09/lib/generic/speedster7t.v|io:i|time:1727210059|size:123232|exec:0|csum:DBA63B245A2C9C2F727858D38BD41208
+file:./-fsysv|io:i|time:0|size:-1|exec:0|csum:
+file:../../fsm_1_handshake.sv|io:i|time:1795166575|size:3490|exec:0|csum:4B40B598A356DF198B80DBDC609EE587
+file:./-fsysv|io:i|time:0|size:-1|exec:0|csum:
+file:../../fsm_2_handshake.sv|io:i|time:1795166585|size:1856|exec:0|csum:E3FAFF1EF3DAD55C014BF516788F6796
+file:./-fsysv|io:i|time:0|size:-1|exec:0|csum:
+file:../../fsm_3_handshake.sv|io:i|time:1795166604|size:1695|exec:0|csum:CBAF1497912C9558F1095A66AE1325C9
+file:./-fsysv|io:i|time:0|size:-1|exec:0|csum:
+file:../../tb_top_cdc_handshake.sv|io:i|time:1795165632|size:2928|exec:0|csum:2F02CE52614D2FF8E2B185CD1BBD9584
+file:./-fsysv|io:i|time:0|size:-1|exec:0|csum:
+file:../../top_cdc_handshake.sv|io:i|time:1795166612|size:781|exec:0|csum:26A8B04A530635C8E50E6E5F51FED11D
+file:../../../../../Synopsys/Synplify/fpga/W-2024.09/linux_a_64/c_hdl|io:i|time:1727210363|size:10062768|exec:1|csum:D8C18196497DA42969B0760128145590
+file:../../../../../Synopsys/Synplify/fpga/W-2024.09/bin/c_hdl|io:i|time:1727209897|size:367|exec:1|csum:E52A0D56112AD6C22F02B648B6F508CE

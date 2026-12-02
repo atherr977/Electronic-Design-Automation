@@ -1,0 +1,11 @@
+@N|Running in 64-bit mode
+@N|Running in 64-bit mode
+@N: CG1349 :	| Running Verilog Compiler in System Verilog mode
+@N: CG1350 :	| Running Verilog Compiler in Multiple File Compilation Unit mode
+@N|stack limit increased to max
+@N: CG364 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/clock_gating/clock_gating.v":22:7:22:18|Synthesizing module clock_gating in library work.
+@N: CG364 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/clock_gating/tb_clock_gating.v":15:7:15:21|Synthesizing module tb_clock_gating in library work.
+@N|Running in 64-bit mode
+@N: NF107 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/clock_gating/tb_clock_gating.v":15:7:15:21|Selected library: work cell: tb_clock_gating view verilog as top level
+@N: NF107 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/clock_gating/tb_clock_gating.v":15:7:15:21|Selected library: work cell: tb_clock_gating view verilog as top level
+

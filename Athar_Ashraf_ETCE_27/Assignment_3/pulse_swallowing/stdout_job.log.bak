@@ -1,0 +1,93 @@
+{
+"Synplify (R) Base Job Log" : {
+	"Date" : "17:42:11    27-Nov-2026",
+	"Working Directory" : "/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake",
+	"CDPL Log file" : "-",
+	"Install" : "/home/synopsys/Synopsys/Synplify/fpga/W-2024.09"
+},
+"rev_2" :{
+   "Job Flow" : "Sequential",
+   "Start Time" : "17:41:59",
+   "Runtime" : "12s",
+   "Executable Run Time" : "11s",
+   "synthesis" : {
+      "Job Flow" : "Sequential",
+      "Start Time" : "17:41:59",
+      "Runtime" : "12s",
+      "Executable Run Time" : "11s",
+      "compile" : {
+         "Job Flow" : "Sequential",
+         "Start Time" : "17:41:59",
+         "Runtime" : "05s",
+         "Executable Run Time" : "04s",
+         "compile_flow" : {
+            "Job Flow" : "Sequential",
+            "Start Time" : "17:41:59",
+            "Runtime" : "02s",
+            "Executable Run Time" : "01s",
+            "compiler" : {
+               "executable" : "bin/c_hdl",
+               "Run Directory" : "/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/pulse_swallowing/rev_2",
+               "Run State" : "Complete",
+               "Return Code" : "0",
+               "Run Success" : "yes",
+               "Run Start Time" : "17:41:59",
+               "Run Time" : "02s",
+               "Exe Run Time" : "01s",
+               "max_parallel_jobs" : "4",
+               "Memory Usage" : "111.172000",
+               "CDPL" : "off",
+               "Up-to-date (run skipped)" : "no"
+            },
+            "multi_srs_gen" : {
+               "executable" : "bin/syn_nfilter",
+               "Run Directory" : "/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/pulse_swallowing/rev_2",
+               "Run State" : "Complete",
+               "Return Code" : "0",
+               "Run Success" : "yes",
+               "Run Start Time" : "17:42:01",
+               "Run Time" : "00s",
+               "Exe Run Time" : "00s",
+               "Memory Usage" : "129.184000",
+               "CDPL" : "off",
+               "Up-to-date (run skipped)" : "no"
+            }
+         },
+         "premap" : {
+            "executable" : "bin/m_generic",
+            "Run Directory" : "/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/pulse_swallowing/rev_2",
+            "Run State" : "Complete",
+            "Return Code" : "0",
+            "Run Success" : "yes",
+            "Run Start Time" : "17:42:01",
+            "Run Time" : "03s",
+            "Exe Run Time" : "03s",
+            "max_parallel_jobs" : "4",
+            "Memory Usage" : "529.700000",
+            "CDPL" : "off",
+            "Up-to-date (run skipped)" : "no"
+         }
+      },
+      "map" : {
+         "Job Flow" : "Sequential",
+         "Start Time" : "17:42:04",
+         "Runtime" : "07s",
+         "Executable Run Time" : "07s",
+         "fpga_mapper" : {
+            "executable" : "bin/m_generic",
+            "Run Directory" : "/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/pulse_swallowing/rev_2",
+            "Run State" : "Complete",
+            "Return Code" : "0",
+            "Run Success" : "yes",
+            "Run Start Time" : "17:42:04",
+            "Run Time" : "07s",
+            "Exe Run Time" : "07s",
+            "max_parallel_jobs" : "4",
+            "Memory Usage" : "465.992000",
+            "CDPL" : "off",
+            "Up-to-date (run skipped)" : "no"
+         }
+      }
+   }
+}
+}

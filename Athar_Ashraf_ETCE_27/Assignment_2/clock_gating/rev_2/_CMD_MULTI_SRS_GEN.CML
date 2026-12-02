@@ -1,0 +1,1 @@
+ -link  -multisrs  /home/synopsys/Adrish_MunshiETCE27/Assignment_2/clock_gating/rev_2/synwork/OR_Gate_comp.srs  -osyn  /home/synopsys/Adrish_MunshiETCE27/Assignment_2/clock_gating/rev_2/synwork/OR_Gate_mult.srs  -log  /home/synopsys/Adrish_MunshiETCE27/Assignment_2/clock_gating/rev_2/synlog/OR_Gate_multi_srs_gen.srr 

@@ -1,0 +1,31 @@
+//
+// Written by Synplify Base 
+// Product Version "W-2024.09"
+// Program "Synplify Base", Mapper "map202409synp1, Build 37R"
+// Fri Nov 27 17:26:47 2026
+// Part : AC7t1500ES0F53C1
+// Project path : /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/barrel_shifter/proj_1.prj
+// Implementation : rev_3
+//
+// Source file index table:
+// Object locations will have the form <file>:<line>
+// file 0 "\/home/synopsys/Synopsys/Synplify/fpga/W-2024.09/lib/generic/speedster7t.v "
+// file 1 "\/home/synopsys/Synopsys/Synplify/fpga/W-2024.09/lib/vlog/hypermods.v "
+// file 2 "\/home/synopsys/Synopsys/Synplify/fpga/W-2024.09/lib/vlog/umr_capim.v "
+// file 3 "\/home/synopsys/Synopsys/Synplify/fpga/W-2024.09/lib/vlog/scemi_objects.v "
+// file 4 "\/home/synopsys/Synopsys/Synplify/fpga/W-2024.09/lib/vlog/scemi_pipes.svh "
+// file 5 "\/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/barrel_shifter/tb_barrel_shifter_4bit.v "
+// file 6 "\/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/barrel_shifter/barrel_shifter_4bit.v "
+// file 7 "\/home/synopsys/Synopsys/Synplify/fpga/W-2024.09/lib/nlconst.dat "
+
+`timescale 100 ps/100 ps
+module tb_barrel_shifter_4bit (
+
+)
+;
+wire GND ;
+wire VCC ;
+  assign GND = 1'b0;
+  assign VCC = 1'b1;
+endmodule /* tb_barrel_shifter_4bit */
+

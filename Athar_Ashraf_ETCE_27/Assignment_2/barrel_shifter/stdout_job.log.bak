@@ -1,0 +1,93 @@
+{
+"Synplify (R) Base Job Log" : {
+	"Date" : "12:12:57    01-Dec-2026",
+	"Working Directory" : "/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/pulse_swallowing",
+	"CDPL Log file" : "-",
+	"Install" : "/home/synopsys/Synopsys/Synplify/fpga/W-2024.09"
+},
+"rev_4" :{
+   "Job Flow" : "Sequential",
+   "Start Time" : "12:12:45",
+   "Runtime" : "12s",
+   "Executable Run Time" : "11s",
+   "synthesis" : {
+      "Job Flow" : "Sequential",
+      "Start Time" : "12:12:45",
+      "Runtime" : "12s",
+      "Executable Run Time" : "11s",
+      "compile" : {
+         "Job Flow" : "Sequential",
+         "Start Time" : "12:12:45",
+         "Runtime" : "05s",
+         "Executable Run Time" : "04s",
+         "compile_flow" : {
+            "Job Flow" : "Sequential",
+            "Start Time" : "12:12:45",
+            "Runtime" : "02s",
+            "Executable Run Time" : "01s",
+            "compiler" : {
+               "executable" : "bin/c_hdl",
+               "Run Directory" : "/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/barrel_shifter/rev_4",
+               "Run State" : "Complete",
+               "Return Code" : "0",
+               "Run Success" : "yes",
+               "Run Start Time" : "12:12:45",
+               "Run Time" : "01s",
+               "Exe Run Time" : "00s",
+               "max_parallel_jobs" : "4",
+               "Memory Usage" : "111.108000",
+               "CDPL" : "off",
+               "Up-to-date (run skipped)" : "no"
+            },
+            "multi_srs_gen" : {
+               "executable" : "bin/syn_nfilter",
+               "Run Directory" : "/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/barrel_shifter/rev_4",
+               "Run State" : "Complete",
+               "Return Code" : "0",
+               "Run Success" : "yes",
+               "Run Start Time" : "12:12:46",
+               "Run Time" : "01s",
+               "Exe Run Time" : "01s",
+               "Memory Usage" : "201.300000",
+               "CDPL" : "off",
+               "Up-to-date (run skipped)" : "no"
+            }
+         },
+         "premap" : {
+            "executable" : "bin/m_generic",
+            "Run Directory" : "/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/barrel_shifter/rev_4",
+            "Run State" : "Complete",
+            "Return Code" : "0",
+            "Run Success" : "yes",
+            "Run Start Time" : "12:12:47",
+            "Run Time" : "03s",
+            "Exe Run Time" : "03s",
+            "max_parallel_jobs" : "4",
+            "Memory Usage" : "529.712000",
+            "CDPL" : "off",
+            "Up-to-date (run skipped)" : "no"
+         }
+      },
+      "map" : {
+         "Job Flow" : "Sequential",
+         "Start Time" : "12:12:50",
+         "Runtime" : "07s",
+         "Executable Run Time" : "07s",
+         "fpga_mapper" : {
+            "executable" : "bin/m_generic",
+            "Run Directory" : "/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/barrel_shifter/rev_4",
+            "Run State" : "Complete",
+            "Return Code" : "0",
+            "Run Success" : "yes",
+            "Run Start Time" : "12:12:50",
+            "Run Time" : "07s",
+            "Exe Run Time" : "07s",
+            "max_parallel_jobs" : "4",
+            "Memory Usage" : "556.592000",
+            "CDPL" : "off",
+            "Up-to-date (run skipped)" : "no"
+         }
+      }
+   }
+}
+}

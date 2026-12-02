@@ -1,0 +1,9 @@
+{"vcs1":{"timestamp_begin":1796107638.799820408, "rt":7.24, "ut":0.12, "st":0.14}}
+{"vcselab":{"timestamp_begin":1796107646.104553940, "rt":2.62, "ut":0.11, "st":0.02}}
+{"link":{"timestamp_begin":1796107648.756681182, "rt":1.13, "ut":0.10, "st":0.06}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1796107638.171988553}
+{"VCS_COMP_START_TIME": 1796107638.171988553}
+{"VCS_COMP_END_TIME": 1796108024.699111936}
+{"VCS_USER_OPTIONS": "-sverilog -full64 barrel_shifter_4bit.v tb_barrel_shifter_4bit.v -gui -kdb -R"}
+{"vcs1": {"peak_mem": 493324}}
+{"vcselab": {"peak_mem": 178708}}

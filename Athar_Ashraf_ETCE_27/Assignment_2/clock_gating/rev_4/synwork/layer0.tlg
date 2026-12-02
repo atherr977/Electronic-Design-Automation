@@ -1,0 +1,24 @@
+Selecting top level module tb_clock_gating
+@W: CG730 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/clock_gating/tb_clock_gating.v":15:7:15:21|Top-level module tb_clock_gating has no ports
+
+@N: CG364 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/clock_gating/clock_gating.v":22:7:22:18|Synthesizing module clock_gating in library work.
+Running optimization stage 1 on clock_gating .......
+@W: CL118 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/clock_gating/clock_gating.v":42:8:42:9|Latch generated from always block for signal en_latched; possible missing assignment in an if or case statement.
+Finished optimization stage 1 on clock_gating (CPU Time 0h:00m:00s, Memory Used current: 256MB peak: 256MB)
+@N: CG364 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/clock_gating/tb_clock_gating.v":15:7:15:21|Synthesizing module tb_clock_gating in library work.
+@W: CG294 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/clock_gating/tb_clock_gating.v":48:4:48:9|always block should contain at least one event control
+@W: CG532 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/clock_gating/tb_clock_gating.v":50:4:50:10|Within an initial block, only Verilog force statements and memory initialization statements and initialization of entire variable are recognized, and all other content is ignored. Simulation mismatch may occur
+Running optimization stage 1 on tb_clock_gating .......
+@W: CL168 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/clock_gating/tb_clock_gating.v":29:17:29:19|Removing instance dut because it does not drive other instances. To preserve this instance, use the syn_noprune synthesis directive.
+@W: CL169 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/clock_gating/tb_clock_gating.v":40:4:40:9|Pruning unused register counter_gated[3:0]. Make sure that there are no unused intermediate registers.
+Finished optimization stage 1 on tb_clock_gating (CPU Time 0h:00m:00s, Memory Used current: 256MB peak: 256MB)
+Running optimization stage 2 on tb_clock_gating .......
+Finished optimization stage 2 on tb_clock_gating (CPU Time 0h:00m:00s, Memory Used current: 256MB peak: 257MB)
+Running optimization stage 2 on clock_gating .......
+Finished optimization stage 2 on clock_gating (CPU Time 0h:00m:00s, Memory Used current: 256MB peak: 257MB)
+
+For a summary of runtime per design unit, please see file:
+==========================================================
+@L: /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/clock_gating/rev_4/synwork/layer0.duruntime
+
+

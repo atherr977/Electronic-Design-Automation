@@ -1,0 +1,119 @@
+0
+41
++cli+4
++itf+/home/synopsys/Synopsys/VCS/vcs/W-2024.09/linux64/lib/vcsdp.tab
++memcbk
++vcsd
++vpi
+-Mamsrun=
+-Masflags=
+-Mcc=gcc
+-Mcfl= -pipe -fPIC -O -I/home/synopsys/Synopsys/VCS/vcs/W-2024.09/include
+-Mcplusplus=g++
+-Mcrt0=
+-Mcrtn=
+-Mcsrc=
+-Mexternalobj=
+-Mldflags= -rdynamic
+-Mobjects= /home/synopsys/Synopsys/VCS/vcs/W-2024.09/linux64/lib/libvirsim.so /home/synopsys/Synopsys/VCS/vcs/W-2024.09/linux64/lib/liberrorinf.so /home/synopsys/Synopsys/VCS/vcs/W-2024.09/linux64/lib/libsnpsmalloc.so /home/synopsys/Synopsys/VCS/vcs/W-2024.09/linux64/lib/libvfs.so
+-Mout=simv
+-Msaverestoreobj=/home/synopsys/Synopsys/VCS/vcs/W-2024.09/linux64/lib/vcs_save_restore_new.o
+-Msyslibs=-ldl
+-Mvcsaceobjs=
+-Mxcflags= -pipe -fPIC -I/home/synopsys/Synopsys/VCS/vcs/W-2024.09/include
+-Mxllcflags=
+-Xufe=2steps
+-Xufe=2steps
+-Xufe=2steps
+-Xufe=2steps
+-Xvcs_run_simv=1
+-debug=3
+-full64
+-gen_obj
+-gui
+-kdb
+-kdb=common_elab
+-kdb=common_elab
+-kdb=common_elab
+-picarchive
+-sverilog
+-ucli
+/home/synopsys/Synopsys/VCS/vcs/W-2024.09/linux64/bin/vcs1
+reg_controller_8bit.v
+tb_reg_controller_8bit.v
+62
+which_declare=declare -f
+XMODIFIERS=@im=ibus
+XDG_VTNR=2
+XDG_SESSION_TYPE=wayland
+XDG_SESSION_ID=2
+XDG_SESSION_DESKTOP=gnome
+XDG_SEAT=seat0
+XDG_RUNTIME_DIR=/run/user/1000
+XDG_MENU_PREFIX=gnome-
+XDG_DATA_DIRS=/home/synopsys/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/
+XDG_CURRENT_DESKTOP=GNOME
+XAUTHORITY=/run/user/1000/.mutter-Xwaylandauth.YZ1DZ3
+WAYLAND_DISPLAY=wayland-0
+VTE_VERSION=5204
+VMR_MODE_FLAG=64
+VERDI_HOME=/home/synopsys/Synopsys/Verdi/verdi/W-2024.09-1
+VCS_PYTHON3=/home/synopsys/Synopsys/VCS/vcs/W-2024.09/linux64/bin/Python3/bin/python3
+VCS_PATHMAP_PRELOAD_DONE=1
+VCS_MX_HOME_INTERNAL=1
+VCS_MODE_FLAG=64
+VCS_HOME=/home/synopsys/Synopsys/VCS/vcs/W-2024.09
+VCS_EXEC_DONE=1
+VCS_DEPTH=0
+VCS_ARG_ADDED_FOR_TMP=1
+VCS_ARCH=linux64
+USERNAME=synopsys
+UNAME=/bin/uname
+TOOL_HOME=/home/synopsys/Synopsys/VCS/vcs/W-2024.09/linux64
+SSH_AUTH_SOCK=/run/user/1000/keyring/ssh
+SSH_ASKPASS=/usr/libexec/openssh/gnome-ssh-askpass
+SNPS_VERDI_INTERNAL_LP_XML_NEW_FLOW=1
+SNPS_VCS_VHDL_WRAPPER_KDB=1
+SNPS_VCS_PYTHON3=/home/synopsys/Synopsys/VCS/vcs/W-2024.09/linux64/bin/Python3/bin/python3
+SNPS_VCS_CLANG_PATH=/home/synopsys/Synopsys/VCS/vcs/W-2024.09/linux64/clang
+SNPS_INTERNAL_VCS_LINUX_OS=linux
+SESSION_MANAGER=local/unix:@/tmp/.ICE-unix/2537,unix/unix:/tmp/.ICE-unix/2537
+SCRNAME=vcs
+SCRIPT_NAME=vcs
+QT_IM_MODULE=ibus
+OVA_UUM=0
+NOVAS_HOME=/home/synopsys/Synopsys/Verdi/verdi/W-2024.09-1
+MANAGERPID=2488
+LIBRARY_PATH=/home/synopsys/lib64:/home/synopsys/lib64:
+LESSOPEN=||/usr/bin/lesspipe.sh %s
+LC_ALL=C
+JOURNAL_STREAM=9:40759
+INVOCATION_ID=3a1dc2dde3af46ca9ed9101cda8c2a71
+HISTCONTROL=ignoredups
+GNOME_TERMINAL_SERVICE=:1.96
+GNOME_TERMINAL_SCREEN=/org/gnome/Terminal/screen/94c393cf_93f7_4daf_8eda_e6bdeeaf98f6
+GNOME_DESKTOP_SESSION_ID=this-is-deprecated
+GDM_LANG=en_US.UTF-8
+GDMSESSION=gnome
+DESKTOP_SESSION=gnome
+DEBUGINFOD_URLS=https://debuginfod.centos.org/ 
+DBUS_STARTER_BUS_TYPE=session
+DBUS_STARTER_ADDRESS=unix:path=/run/user/1000/bus,guid=5fec54bfb84432af8fec6a746b0e6ad0
+DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus,guid=5fec54bfb84432af8fec6a746b0e6ad0
+C_INCLUDE_PATH=/home/synopsys/include:/home/synopsys/Synopsys/Verdi/verdi/W-2024.09-1/share/verdi_gcc/usr/include:/home/synopsys/include:/home/synopsys/Synopsys/Verdi/verdi/W-2024.09-1/share/verdi_gcc/usr/include:
+CPLUS_INCLUDE_PATH=/home/synopsys/include:/home/synopsys/Synopsys/Verdi/verdi/W-2024.09-1/share/verdi_gcc/usr/include:/home/synopsys/include:/home/synopsys/Synopsys/Verdi/verdi/W-2024.09-1/share/verdi_gcc/usr/include:
+COLORTERM=truecolor
+BASH_FUNC_which%%=() {  ( alias;_ eval ${which_declare} ) | /usr/bin/which --tty-only --read-alias --read-functions --show-tilde --show-dot $@_}
+0
+0
+3
+1791211934 tb_reg_controller_8bit.v
+1791211934 reg_controller_8bit.v
+1725332768 /home/synopsys/Synopsys/VCS/vcs/W-2024.09/linux64/lib/vcsdp.tab
+4
+1725336088 /home/synopsys/Synopsys/VCS/vcs/W-2024.09/linux64/lib/libvirsim.so
+1725334290 /home/synopsys/Synopsys/VCS/vcs/W-2024.09/linux64/lib/liberrorinf.so
+1725334282 /home/synopsys/Synopsys/VCS/vcs/W-2024.09/linux64/lib/libsnpsmalloc.so
+1725334269 /home/synopsys/Synopsys/VCS/vcs/W-2024.09/linux64/lib/libvfs.so
+1796110427 simv.daidir
+-1 partitionlib

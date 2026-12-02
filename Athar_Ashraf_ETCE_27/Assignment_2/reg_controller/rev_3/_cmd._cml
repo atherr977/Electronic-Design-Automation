@@ -1,0 +1,1 @@
+-link -encrypt -top NoName -osyn /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/reg_controller/rev_3/synwork/tb_reg_controller_8bit_comp.srs /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/reg_controller/rev_3/synwork/layer0.srs  -jobname linker  

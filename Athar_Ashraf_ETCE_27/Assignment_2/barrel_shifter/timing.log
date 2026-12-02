@@ -1,0 +1,65 @@
+Loading db file '/home/synopsys/Adrish_MunshiETCE27/Assignment_2/NangateOpenCellLibrary_fast.db'
+Error: File is not a DB file. (DB-1)
+Error: The file '/home/synopsys/Adrish_MunshiETCE27/Assignment_2/NangateOpenCellLibrary_fast.db' is not a DB file.
+Warning: Can't read link_library file '/home/synopsys/Adrish_MunshiETCE27/Assignment_2/NangateOpenCellLibrary_fast.db'. (UID-3)
+Loading db file '/home/synopsys/Adrish_MunshiETCE27/Assignment_2/NangateOpenCellLibrary_fast.db'
+Error: File is not a DB file. (DB-1)
+Error: The file '/home/synopsys/Adrish_MunshiETCE27/Assignment_2/NangateOpenCellLibrary_fast.db' is not a DB file.
+Error: Could not read the following target libraries:
+/home/synopsys/Adrish_MunshiETCE27/Assignment_2/NangateOpenCellLibrary_fast.db 
+ (UIO-3)
+Information: Checking out the license 'DesignWare'. (SEC-104)
+Loading db file '/home/synopsys/Adrish_MunshiETCE27/Assignment_2/NangateOpenCellLibrary_fast.db'
+Error: File is not a DB file. (DB-1)
+Error: The file '/home/synopsys/Adrish_MunshiETCE27/Assignment_2/NangateOpenCellLibrary_fast.db' is not a DB file.
+Loading db file '/home/synopsys/Adrish_MunshiETCE27/Assignment_2/NangateOpenCellLibrary_fast.db'
+Error: File is not a DB file. (DB-1)
+Error: The file '/home/synopsys/Adrish_MunshiETCE27/Assignment_2/NangateOpenCellLibrary_fast.db' is not a DB file.
+Loading db file '/home/synopsys/Adrish_MunshiETCE27/Assignment_2/NangateOpenCellLibrary_fast.db'
+Error: File is not a DB file. (DB-1)
+Error: The file '/home/synopsys/Adrish_MunshiETCE27/Assignment_2/NangateOpenCellLibrary_fast.db' is not a DB file.
+Loading db file '/home/synopsys/Adrish_MunshiETCE27/Assignment_2/NangateOpenCellLibrary_fast.db'
+Error: File is not a DB file. (DB-1)
+Error: The file '/home/synopsys/Adrish_MunshiETCE27/Assignment_2/NangateOpenCellLibrary_fast.db' is not a DB file.
+Information: Updating graph... (UID-83)
+Loading db file '/home/synopsys/Adrish_MunshiETCE27/Assignment_2/NangateOpenCellLibrary_fast.db'
+Error: File is not a DB file. (DB-1)
+Error: The file '/home/synopsys/Adrish_MunshiETCE27/Assignment_2/NangateOpenCellLibrary_fast.db' is not a DB file.
+Loading db file '/home/synopsys/Adrish_MunshiETCE27/Assignment_2/NangateOpenCellLibrary_fast.db'
+Error: File is not a DB file. (DB-1)
+Error: The file '/home/synopsys/Adrish_MunshiETCE27/Assignment_2/NangateOpenCellLibrary_fast.db' is not a DB file.
+Information: Updating design information... (UID-85)
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : barrel_shifter_4bit
+Version: V-2023.12-SP3
+Date   : Mon Oct 12 16:13:10 2026
+****************************************
+
+Operating Conditions: nom_pvt   Library: dw_foundation.sldb
+Wire Load Model Mode: top
+
+  Startpoint: mode[1] (input port)
+  Endpoint: data_out[3]
+            (output port)
+  Path Group: (none)
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  input external delay                     0.00       0.00 r
+  mode[1] (in)                             0.00       0.00 r
+  C13/Z (GTECH_AND2)                       0.00       0.00 r
+  B_7/Z (GTECH_BUF)                        0.00       0.00 r
+  C119/Z_3 (*SELECT_OP_4.4_4.1_4)          0.00       0.00 r
+  data_out[3] (out)                        0.00       0.00 r
+  data arrival time                                   0.00
+  -----------------------------------------------------------
+  (Path is unconstrained)
+
+
+1

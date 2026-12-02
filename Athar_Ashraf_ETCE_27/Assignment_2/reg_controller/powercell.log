@@ -1,0 +1,78 @@
+Loading db file '/home/synopsys/Adrish_MunshiETCE27/Assignment_2/NangateOpenCellLibrary_fast.db'
+Error: File is not a DB file. (DB-1)
+Error: The file '/home/synopsys/Adrish_MunshiETCE27/Assignment_2/NangateOpenCellLibrary_fast.db' is not a DB file.
+Loading db file '/home/synopsys/Adrish_MunshiETCE27/Assignment_2/NangateOpenCellLibrary_fast.db'
+Error: File is not a DB file. (DB-1)
+Error: The file '/home/synopsys/Adrish_MunshiETCE27/Assignment_2/NangateOpenCellLibrary_fast.db' is not a DB file.
+Loading db file '/home/synopsys/Adrish_MunshiETCE27/Assignment_2/NangateOpenCellLibrary_fast.db'
+Error: File is not a DB file. (DB-1)
+Error: The file '/home/synopsys/Adrish_MunshiETCE27/Assignment_2/NangateOpenCellLibrary_fast.db' is not a DB file.
+Warning: Main library 'dw_foundation.sldb' does not specify the following units required for power: 'Leakage Power, Capacitance, Voltage, Time'. (PWR-424)
+Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
+Warning: There is no defined clock in the design. (PWR-80)
+Warning: Design has unannotated primary inputs. (PWR-414)
+Warning: Design has unannotated sequential cell outputs. (PWR-415)
+ 
+****************************************
+Report : power
+        -cell
+        -analysis_effort low
+        -sort_mode cell_internal_power
+Design : reg_controller_8bit
+Version: V-2023.12-SP3
+Date   : Mon Oct 12 16:21:08 2026
+****************************************
+
+
+Library(s) Used:
+
+    gtech (File: /home/synopsys/Synopsys/ToolInstall/DC/syn/V-2023.12-SP3/libraries/syn/gtech.db)
+
+
+Operating Conditions: nom_pvt   Library: dw_foundation.sldb
+Wire Load Model Mode: top
+
+
+Global Operating Voltage = 5    
+Power-specific unit information :
+    Voltage Units = Unitless
+    Capacitance Units = Unitless
+    Time Units = Unitless
+    Dynamic Power Units = Unitless    (derived from V,C,T units)
+    Leakage Power Units = Unitless
+
+
+
+  Attributes
+  ----------
+      h  -  Hierarchical cell
+
+                        Cell      Driven Net  Tot Dynamic      Cell
+                        Internal  Switching   Power            Leakage
+Cell                    Power     Power       (% Cell/Tot)     Power      Attrs
+--------------------------------------------------------------------------------
+A_reg[0]                   0.0000    0.0000      0.000 (N/A)      0.0000   
+A_reg[1]                   0.0000    0.0000      0.000 (N/A)      0.0000   
+A_reg[2]                   0.0000    0.0000      0.000 (N/A)      0.0000   
+A_reg[3]                   0.0000    0.0000      0.000 (N/A)      0.0000   
+A_reg[4]                   0.0000    0.0000      0.000 (N/A)      0.0000   
+A_reg[5]                   0.0000    0.0000      0.000 (N/A)      0.0000   
+A_reg[6]                   0.0000    0.0000      0.000 (N/A)      0.0000   
+A_reg[7]                   0.0000    0.0000      0.000 (N/A)      0.0000   
+B_0                        0.0000    0.0000      0.000 (N/A)      0.0000   
+B_1                        0.0000    0.0000      0.000 (N/A)      0.0000   
+B_reg[0]                   0.0000    0.0000      0.000 (N/A)      0.0000   
+B_reg[1]                   0.0000    0.0000      0.000 (N/A)      0.0000   
+B_reg[2]                   0.0000    0.0000      0.000 (N/A)      0.0000   
+B_reg[3]                   0.0000    0.0000      0.000 (N/A)      0.0000   
+B_reg[4]                   0.0000    0.0000      0.000 (N/A)      0.0000   
+B_reg[5]                   0.0000    0.0000      0.000 (N/A)      0.0000   
+B_reg[6]                   0.0000    0.0000      0.000 (N/A)      0.0000   
+B_reg[7]                   0.0000    0.0000      0.000 (N/A)      0.0000   
+C95                        0.0000    0.0000      0.000 (N/A)      0.0000   
+I_0                        0.0000    0.0000      0.000 (N/A)      0.0000   
+I_1                        0.0000    0.0000      0.000 (N/A)      0.0000   
+I_2                        0.0000    0.0000      0.000 (N/A)      0.0000   
+--------------------------------------------------------------------------------
+Totals (22 cells)          0.000     0.000       0.000 (N/A)      0.000
+1

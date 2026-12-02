@@ -1,0 +1,94 @@
+Information: Updating design information... (UID-85)
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : top_cdc_handshake
+Version: V-2023.12-SP3
+Date   : Fri Nov 27 17:10:30 2026
+****************************************
+
+Operating Conditions: fast   Library: NangateOpenCellLibrary
+Wire Load Model Mode: top
+
+  Startpoint: U1/producer_pulse_count_reg[0]
+              (rising edge-triggered flip-flop clocked by clkA)
+  Endpoint: U1/producer_pulse_count_reg[7]
+            (rising edge-triggered flip-flop clocked by clkA)
+  Path Group: clkA
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  top_cdc_handshake  5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                                          Incr       Path
+  ---------------------------------------------------------------------------------
+  clock clkA (rise edge)                                         0.00       0.00
+  clock network delay (ideal)                                    0.00       0.00
+  U1/producer_pulse_count_reg[0]/CK (DFFR_X1)                    0.00       0.00 r
+  U1/producer_pulse_count_reg[0]/Q (DFFR_X1)                     0.06       0.06 r
+  U1/add_127/A[0] (fsm_1_handshake_DW01_inc_0_DW01_inc_1)        0.00       0.06 r
+  U1/add_127/U1_1_1/CO (HA_X1)                                   0.05       0.12 r
+  U1/add_127/U1_1_2/CO (HA_X1)                                   0.05       0.16 r
+  U1/add_127/U1_1_3/CO (HA_X1)                                   0.05       0.21 r
+  U1/add_127/U1_1_4/CO (HA_X1)                                   0.05       0.26 r
+  U1/add_127/U1_1_5/CO (HA_X1)                                   0.05       0.31 r
+  U1/add_127/U1_1_6/CO (HA_X1)                                   0.04       0.35 r
+  U1/add_127/U1/Z (XOR2_X1)                                      0.04       0.39 r
+  U1/add_127/SUM[7] (fsm_1_handshake_DW01_inc_0_DW01_inc_1)      0.00       0.39 r
+  U1/U8/ZN (INV_X1)                                              0.02       0.41 f
+  U1/U7/ZN (OAI22_X1)                                            0.03       0.44 r
+  U1/producer_pulse_count_reg[7]/D (DFFR_X1)                     0.01       0.45 r
+  data arrival time                                                         0.45
+
+  clock clkA (rise edge)                                        10.00      10.00
+  clock network delay (ideal)                                    0.00      10.00
+  U1/producer_pulse_count_reg[7]/CK (DFFR_X1)                    0.00      10.00 r
+  library setup time                                            -0.03       9.97
+  data required time                                                        9.97
+  ---------------------------------------------------------------------------------
+  data required time                                                        9.97
+  data arrival time                                                        -0.45
+  ---------------------------------------------------------------------------------
+  slack (MET)                                                               9.52
+
+
+  Startpoint: U2/e_state_reg[0]
+              (rising edge-triggered flip-flop clocked by clkB)
+  Endpoint: U2/e_state_reg[2]
+            (rising edge-triggered flip-flop clocked by clkB)
+  Path Group: clkB
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  top_cdc_handshake  5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clkB (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  U2/e_state_reg[0]/CK (DFFR_X1)           0.00       0.00 r
+  U2/e_state_reg[0]/Q (DFFR_X1)            0.06       0.06 r
+  U2/U5/ZN (XNOR2_X1)                      0.05       0.11 r
+  U2/U6/ZN (NAND3_X1)                      0.03       0.14 f
+  U2/U4/ZN (OAI22_X1)                      0.03       0.17 r
+  U2/e_state_reg[2]/D (DFFR_X1)            0.01       0.18 r
+  data arrival time                                   0.18
+
+  clock clkB (rise edge)                  23.00      23.00
+  clock network delay (ideal)              0.00      23.00
+  U2/e_state_reg[2]/CK (DFFR_X1)           0.00      23.00 r
+  library setup time                      -0.03      22.97
+  data required time                                 22.97
+  -----------------------------------------------------------
+  data required time                                 22.97
+  data arrival time                                  -0.18
+  -----------------------------------------------------------
+  slack (MET)                                        22.79
+
+
+1

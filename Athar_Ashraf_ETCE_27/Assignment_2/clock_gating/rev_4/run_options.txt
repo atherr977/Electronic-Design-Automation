@@ -1,0 +1,77 @@
+#--  Synopsys, Inc.
+#--  Version W-2024.09
+#--  Project file /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/clock_gating/rev_4/run_options.txt
+#--  Written on Fri Nov 27 17:29:23 2026
+
+
+#project files
+add_file -verilog "clock_gating.v"
+add_file -verilog "tb_clock_gating.v"
+
+
+#implementation: "rev_4"
+impl -add rev_4 -type fpga
+
+#
+#implementation attributes
+
+set_option -vlog_std sysv
+set_option -project_relative_includes 1
+
+#device options
+set_option -technology ACHRONIXSPEEDSTER7T
+set_option -part AC7t1500ES0
+set_option -package F53
+set_option -speed_grade C1
+set_option -part_companion ""
+
+#compilation/mapping options
+
+# hdl_compiler_options
+set_option -hdl_strict_syntax 0
+
+# mapper_without_write_options
+set_option -frequency auto
+set_option -srs_instrumentation 1
+
+# mapper_options
+set_option -write_verilog 0
+set_option -write_structural_verilog 0
+set_option -write_vhdl 0
+
+# cdc_analysis_option
+set_option -min_cdc_sync_flops 2
+set_option -unsafe_cdc_netlist_property 0
+
+# Achronix Speedster7t
+set_option -maxfan 200
+set_option -rw_check_on_ram 0
+set_option -disable_io_insertion 1
+set_option -retime_registers_forward 0
+set_option -pipe 1
+set_option -infer_seqShift 1
+set_option -retiming 1
+set_option -update_models_cp 0
+set_option -run_prop_extract 1
+set_option -fix_gated_and_generated_clocks 1
+set_option -infer_mlp72 1
+set_option -const_mult_threshold 3
+set_option -mem_init_file 0
+
+# NFilter
+set_option -no_sequential_opt 0
+
+# sequential_optimization_options
+set_option -symbolic_fsm_compiler 1
+
+# Compiler Options
+set_option -compiler_compatible 0
+set_option -resource_sharing 1
+set_option -multi_file_compilation_unit 1
+
+#automatic place and route (vendor) options
+set_option -write_apr_constraint 1
+
+#set result format/file last
+project -result_file "rev_4/tb_clock_gating.vm"
+impl -active "rev_4"

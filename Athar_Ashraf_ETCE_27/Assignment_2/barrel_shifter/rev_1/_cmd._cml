@@ -1,0 +1,1 @@
+-link -encrypt -top NoName -osyn /home/synopsys/Adrish_MunshiETCE27/Assignment_2/barrel_shifter/rev_1/synwork/tb_barrel_shifter_4bit_comp.srs /home/synopsys/Adrish_MunshiETCE27/Assignment_2/barrel_shifter/rev_1/synwork/layer0.srs  -jobname linker  

@@ -1,0 +1,56 @@
+Selecting top level module tb_top_cdc_handshake
+@W: CG730 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/tb_top_cdc_handshake.sv":3:7:3:26|Top-level module tb_top_cdc_handshake has no ports
+
+@N: CG364 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/fsm_1_handshake.sv":3:7:3:21|Synthesizing module fsm_1_handshake in library work.
+@N: CG179 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/fsm_1_handshake.sv":68:37:68:49|Removing redundant assignment.
+@N: CG179 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/fsm_1_handshake.sv":117:31:117:37|Removing redundant assignment.
+Running optimization stage 1 on fsm_1_handshake .......
+Finished optimization stage 1 on fsm_1_handshake (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+@N: CG364 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/fsm_2_handshake.sv":3:7:3:21|Synthesizing module fsm_2_handshake in library work.
+Running optimization stage 1 on fsm_2_handshake .......
+Finished optimization stage 1 on fsm_2_handshake (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+@N: CG364 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/fsm_3_handshake.sv":3:7:3:21|Synthesizing module fsm_3_handshake in library work.
+Running optimization stage 1 on fsm_3_handshake .......
+Finished optimization stage 1 on fsm_3_handshake (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+@N: CG364 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/top_cdc_handshake.sv":3:7:3:23|Synthesizing module top_cdc_handshake in library work.
+Running optimization stage 1 on top_cdc_handshake .......
+Finished optimization stage 1 on top_cdc_handshake (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+@N: CG364 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/tb_top_cdc_handshake.sv":3:7:3:26|Synthesizing module tb_top_cdc_handshake in library work.
+@W: CG532 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/tb_top_cdc_handshake.sv":34:4:34:10|Within an initial block, only Verilog force statements and memory initialization statements and initialization of entire variable are recognized, and all other content is ignored. Simulation mismatch may occur
+@W: CG532 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/tb_top_cdc_handshake.sv":42:4:42:10|Within an initial block, only Verilog force statements and memory initialization statements and initialization of entire variable are recognized, and all other content is ignored. Simulation mismatch may occur
+@W: CG532 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/tb_top_cdc_handshake.sv":51:4:51:10|Within an initial block, only Verilog force statements and memory initialization statements and initialization of entire variable are recognized, and all other content is ignored. Simulation mismatch may occur
+@W: CG532 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/tb_top_cdc_handshake.sv":106:4:106:10|Within an initial block, only Verilog force statements and memory initialization statements and initialization of entire variable are recognized, and all other content is ignored. Simulation mismatch may occur
+@W: CG532 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/tb_top_cdc_handshake.sv":120:4:120:10|Within an initial block, only Verilog force statements and memory initialization statements and initialization of entire variable are recognized, and all other content is ignored. Simulation mismatch may occur
+Running optimization stage 1 on tb_top_cdc_handshake .......
+@W: CL168 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/tb_top_cdc_handshake.sv":20:22:20:24|Removing instance DUT because it does not drive other instances. To preserve this instance, use the syn_noprune synthesis directive.
+Finished optimization stage 1 on tb_top_cdc_handshake (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+Running optimization stage 2 on tb_top_cdc_handshake .......
+Finished optimization stage 2 on tb_top_cdc_handshake (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+Running optimization stage 2 on top_cdc_handshake .......
+Finished optimization stage 2 on top_cdc_handshake (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+Running optimization stage 2 on fsm_3_handshake .......
+Finished optimization stage 2 on fsm_3_handshake (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+Running optimization stage 2 on fsm_2_handshake .......
+@N: CL201 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/fsm_2_handshake.sv":64:4:64:12|Trying to extract state machine for register e_state.
+Extracted state machine for register e_state
+State machine has 5 reachable states with original encodings of:
+   000
+   001
+   010
+   011
+   100
+Finished optimization stage 2 on fsm_2_handshake (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+Running optimization stage 2 on fsm_1_handshake .......
+@N: CL201 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/fsm_1_handshake.sv":95:4:95:12|Trying to extract state machine for register p_state.
+Extracted state machine for register p_state
+State machine has 3 reachable states with original encodings of:
+   00
+   01
+   10
+Finished optimization stage 2 on fsm_1_handshake (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+
+For a summary of runtime per design unit, please see file:
+==========================================================
+@L: /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/rev_4/synwork/layer0.duruntime
+
+

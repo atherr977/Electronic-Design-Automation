@@ -1,0 +1,13 @@
+#--  Synopsys, Inc.
+#--  Version W-2024.09
+#--  Project file /home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/handshake/proj_2.prd
+#--  Written on Fri Nov 20 14:56:02 2026
+
+#
+### Watch Implementation type ###
+#
+watch_impl -all
+#
+### Watch Implementation properties ###
+#
+watch_prop -clear

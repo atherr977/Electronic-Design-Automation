@@ -1,0 +1,32 @@
+ 
+****************************************
+Report : area
+Design : top_cdc_handshake
+Version: V-2023.12-SP3
+Date   : Fri Nov 27 17:10:30 2026
+****************************************
+
+Library(s) Used:
+
+    NangateOpenCellLibrary (File: /home/synopsis/Adrish_Munshi_ETCE_27/Assignment_3/handshake/NangateOpenCellLibrary_fast.db)
+
+Number of ports:                           84
+Number of nets:                           214
+Number of cells:                          120
+Number of combinational cells:             79
+Number of sequential cells:                30
+Number of macros/black boxes:               0
+Number of buf/inv:                         25
+Number of references:                       3
+
+Combinational area:                 97.622002
+Buf/Inv area:                       13.300000
+Noncombinational area:             133.000004
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (Wire load has zero net area)
+
+Total cell area:                   230.622006
+Total area:                 undefined
+
+Information: This design contains unmapped logic. (RPT-7)
+1

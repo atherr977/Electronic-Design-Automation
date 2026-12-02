@@ -1,0 +1,22 @@
+Selecting top level module tb_priority_arbiter_4input
+@W: CG730 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/priority_arbiter/tb_priority_arbiter_4input.v":14:7:14:32|Top-level module tb_priority_arbiter_4input has no ports
+
+@N: CG364 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/priority_arbiter/priority_arbiter_4input.v":22:7:22:29|Synthesizing module priority_arbiter_4input in library work.
+Running optimization stage 1 on priority_arbiter_4input .......
+Finished optimization stage 1 on priority_arbiter_4input (CPU Time 0h:00m:00s, Memory Used current: 256MB peak: 257MB)
+@N: CG364 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/priority_arbiter/tb_priority_arbiter_4input.v":14:7:14:32|Synthesizing module tb_priority_arbiter_4input in library work.
+@W: CG294 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/priority_arbiter/tb_priority_arbiter_4input.v":35:4:35:9|always block should contain at least one event control
+@W: CG532 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/priority_arbiter/tb_priority_arbiter_4input.v":73:4:73:10|Within an initial block, only Verilog force statements and memory initialization statements and initialization of entire variable are recognized, and all other content is ignored. Simulation mismatch may occur
+Running optimization stage 1 on tb_priority_arbiter_4input .......
+@W: CL168 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/priority_arbiter/tb_priority_arbiter_4input.v":27:28:27:30|Removing instance dut because it does not drive other instances. To preserve this instance, use the syn_noprune synthesis directive.
+Finished optimization stage 1 on tb_priority_arbiter_4input (CPU Time 0h:00m:00s, Memory Used current: 256MB peak: 257MB)
+Running optimization stage 2 on tb_priority_arbiter_4input .......
+Finished optimization stage 2 on tb_priority_arbiter_4input (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+Running optimization stage 2 on priority_arbiter_4input .......
+Finished optimization stage 2 on priority_arbiter_4input (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+
+For a summary of runtime per design unit, please see file:
+==========================================================
+@L: /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/priority_arbiter/rev_2/synwork/layer0.duruntime
+
+

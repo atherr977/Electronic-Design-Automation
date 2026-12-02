@@ -1,0 +1,1 @@
+ -link  -multisrs  /home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/handshake/rev_2/synwork/proj_2_comp.srs  -osyn  /home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/handshake/rev_2/synwork/proj_2_mult.srs  -log  /home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/handshake/rev_2/synlog/proj_2_multi_srs_gen.srr 

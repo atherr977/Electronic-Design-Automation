@@ -1,0 +1,178 @@
+{
+"Synplify (R) Base Job Log" : {
+	"Date" : "12:26:09    01-Dec-2026",
+	"Working Directory" : "/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/clock_gating",
+	"CDPL Log file" : "-",
+	"Install" : "/home/synopsys/Synopsys/Synplify/fpga/W-2024.09"
+},
+"rev_6" :{
+   "Job Flow" : "Sequential",
+   "Start Time" : "12:25:28",
+   "Runtime" : "12s",
+   "Executable Run Time" : "11s",
+   "synthesis" : {
+      "Job Flow" : "Sequential",
+      "Start Time" : "12:25:28",
+      "Runtime" : "12s",
+      "Executable Run Time" : "11s",
+      "compile" : {
+         "Job Flow" : "Sequential",
+         "Start Time" : "12:25:28",
+         "Runtime" : "05s",
+         "Executable Run Time" : "04s",
+         "compile_flow" : {
+            "Job Flow" : "Sequential",
+            "Start Time" : "12:25:28",
+            "Runtime" : "02s",
+            "Executable Run Time" : "01s",
+            "compiler" : {
+               "executable" : "bin/c_hdl",
+               "Run Directory" : "rev_6",
+               "Run State" : "Complete",
+               "Return Code" : "0",
+               "Run Success" : "yes",
+               "Run Start Time" : "12:25:28",
+               "Run Time" : "02s",
+               "Exe Run Time" : "01s",
+               "max_parallel_jobs" : "4",
+               "Memory Usage" : "111.172000",
+               "CDPL" : "off",
+               "Up-to-date (run skipped)" : "no"
+            },
+            "multi_srs_gen" : {
+               "executable" : "bin/syn_nfilter",
+               "Run Directory" : "rev_6",
+               "Run State" : "Complete",
+               "Return Code" : "0",
+               "Run Success" : "yes",
+               "Run Start Time" : "12:25:30",
+               "Run Time" : "00s",
+               "Exe Run Time" : "00s",
+               "Memory Usage" : "195.248000",
+               "CDPL" : "off",
+               "Up-to-date (run skipped)" : "no"
+            }
+         },
+         "premap" : {
+            "executable" : "bin/m_generic",
+            "Run Directory" : "rev_6",
+            "Run State" : "Complete",
+            "Return Code" : "0",
+            "Run Success" : "yes",
+            "Run Start Time" : "12:25:30",
+            "Run Time" : "03s",
+            "Exe Run Time" : "03s",
+            "max_parallel_jobs" : "4",
+            "Memory Usage" : "529.696000",
+            "CDPL" : "off",
+            "Up-to-date (run skipped)" : "no"
+         }
+      },
+      "map" : {
+         "Job Flow" : "Sequential",
+         "Start Time" : "12:25:33",
+         "Runtime" : "07s",
+         "Executable Run Time" : "07s",
+         "fpga_mapper" : {
+            "executable" : "bin/m_generic",
+            "Run Directory" : "rev_6",
+            "Run State" : "Complete",
+            "Return Code" : "0",
+            "Run Success" : "yes",
+            "Run Start Time" : "12:25:33",
+            "Run Time" : "07s",
+            "Exe Run Time" : "07s",
+            "max_parallel_jobs" : "4",
+            "Memory Usage" : "556.564000",
+            "CDPL" : "off",
+            "Up-to-date (run skipped)" : "no"
+         }
+      }
+   }
+},
+"rev_6" :{
+   "Job Flow" : "Sequential",
+   "Start Time" : "12:25:28",
+   "Runtime" : "41s",
+   "Executable Run Time" : "10s",
+   "synthesis" : {
+      "Job Flow" : "Sequential",
+      "Start Time" : "12:25:28",
+      "Runtime" : "41s",
+      "Executable Run Time" : "10s",
+      "compile" : {
+         "Job Flow" : "Sequential",
+         "Start Time" : "12:25:28",
+         "Runtime" : "41s",
+         "Executable Run Time" : "03s",
+         "compile_flow" : {
+            "Job Flow" : "Sequential",
+            "Start Time" : "12:25:28",
+            "Runtime" : "40s",
+            "Executable Run Time" : "00s",
+            "compiler" : {
+               "executable" : "bin/c_hdl",
+               "Run Directory" : "rev_6",
+               "Run State" : "Complete",
+               "Return Code" : "0",
+               "Run Success" : "yes",
+               "Run Start Time" : "12:26:08",
+               "Run Time" : "00s",
+               "Exe Run Time" : "00s",
+               "max_parallel_jobs" : "4",
+               "Memory Usage" : "111.180000",
+               "CDPL" : "off",
+               "Up-to-date (run skipped)" : "no"
+            },
+            "multi_srs_gen" : {
+               "executable" : "bin/syn_nfilter",
+               "Run Directory" : "rev_6",
+               "Run State" : "Complete",
+               "Return Code" : "0",
+               "Run Success" : "yes",
+               "Run Start Time" : "12:26:08",
+               "Run Time" : "00s",
+               "Exe Run Time" : "00s",
+               "Memory Usage" : "195.248000",
+               "CDPL" : "off",
+               "Up-to-date (run skipped)" : "yes"
+            }
+         },
+         "premap" : {
+            "executable" : "bin/m_generic",
+            "Run Directory" : "rev_6",
+            "Run State" : "Complete",
+            "Return Code" : "0",
+            "Run Success" : "yes",
+            "Run Start Time" : "12:26:08",
+            "Run Time" : "00s",
+            "Exe Run Time" : "03s",
+            "max_parallel_jobs" : "4",
+            "Memory Usage" : "529.696000",
+            "CDPL" : "off",
+            "Up-to-date (run skipped)" : "yes"
+         }
+      },
+      "map" : {
+         "Job Flow" : "Sequential",
+         "Start Time" : "12:25:33",
+         "Runtime" : "36s",
+         "Executable Run Time" : "07s",
+         "fpga_mapper" : {
+            "executable" : "bin/m_generic",
+            "Run Directory" : "rev_6",
+            "Run State" : "Complete",
+            "Return Code" : "0",
+            "Run Success" : "yes",
+            "Run Start Time" : "12:26:09",
+            "Run Time" : "00s",
+            "Exe Run Time" : "07s",
+            "max_parallel_jobs" : "4",
+            "Memory Usage" : "556.564000",
+            "CDPL" : "off",
+            "Up-to-date (run skipped)" : "yes"
+         }
+      }
+   }
+}
+}

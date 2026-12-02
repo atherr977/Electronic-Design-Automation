@@ -1,0 +1,8 @@
+/home/synopsys/Synopsys/Synplify/fpga/W-2024.09/bin/syn_nfilter  -link  -multisrs  /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/reg_controller/rev_3/synwork/tb_reg_controller_8bit_comp.srs  -osyn  /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/reg_controller/rev_3/synwork/tb_reg_controller_8bit_mult.srs  -log  /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/reg_controller/rev_3/synlog/tb_reg_controller_8bit_multi_srs_gen.srr 
+relcom:../../../../../Synopsys/Synplify/fpga/W-2024.09/bin/syn_nfilter -link -multisrs ../synwork/tb_reg_controller_8bit_comp.srs -osyn ../synwork/tb_reg_controller_8bit_mult.srs -log ../synlog/tb_reg_controller_8bit_multi_srs_gen.srr
+rc:0 success:1 runtime:0
+file:../synwork/tb_reg_controller_8bit_comp.srs|io:i|time:1796109034|size:1302|exec:0|csum:F494BA3F7497878A2A3106340813C0D4
+file:../synwork/tb_reg_controller_8bit_mult.srs|io:o|time:1796109035|size:1005|exec:0|csum:
+file:../synlog/tb_reg_controller_8bit_multi_srs_gen.srr|io:o|time:1796109035|size:1551|exec:0|csum:
+file:../../../../../Synopsys/Synplify/fpga/W-2024.09/linux_a_64/syn_nfilter|io:i|time:1727210318|size:13520520|exec:1|csum:09A08F7F973909427ED2F0E30EBD5F3D
+file:../../../../../Synopsys/Synplify/fpga/W-2024.09/bin/syn_nfilter|io:i|time:1727209897|size:368|exec:1|csum:004E4455B64BA10AD6A92FB2301610E0

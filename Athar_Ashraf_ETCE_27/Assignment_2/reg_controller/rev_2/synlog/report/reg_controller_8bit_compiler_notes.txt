@@ -1,0 +1,13 @@
+@N|Running in 64-bit mode
+@N|Running in 64-bit mode
+@N: CG1349 :	| Running Verilog Compiler in System Verilog mode
+@N: CG1350 :	| Running Verilog Compiler in Multiple File Compilation Unit mode
+@N|stack limit increased to max
+@N: CG364 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/reg_controller/reg_controller_8bit.v":15:7:15:25|Synthesizing module reg_controller_8bit in library work.
+@N: CG179 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/reg_controller/reg_controller_8bit.v":36:17:36:17|Removing redundant assignment.
+@N: CG179 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/reg_controller/reg_controller_8bit.v":37:17:37:17|Removing redundant assignment.
+@N: CG364 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/reg_controller/tb_reg_controller_8bit.v":14:7:14:28|Synthesizing module tb_reg_controller_8bit in library work.
+@N|Running in 64-bit mode
+@N: NF107 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/reg_controller/tb_reg_controller_8bit.v":14:7:14:28|Selected library: work cell: tb_reg_controller_8bit view verilog as top level
+@N: NF107 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/reg_controller/tb_reg_controller_8bit.v":14:7:14:28|Selected library: work cell: tb_reg_controller_8bit view verilog as top level
+

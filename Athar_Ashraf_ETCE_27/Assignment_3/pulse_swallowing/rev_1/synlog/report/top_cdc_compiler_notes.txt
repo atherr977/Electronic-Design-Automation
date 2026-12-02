@@ -1,0 +1,16 @@
+@N|Running in 64-bit mode
+@N|Running in 64-bit mode
+@N: CG1349 :	| Running Verilog Compiler in System Verilog mode
+@N: CG1350 :	| Running Verilog Compiler in Multiple File Compilation Unit mode
+@N|stack limit increased to max
+@N: CG364 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/fsm_1.sv":3:7:3:11|Synthesizing module fsm_1 in library work.
+@N: CG364 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/fsm_2.sv":3:7:3:11|Synthesizing module fsm_2 in library work.
+@N: CG364 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/fsm_3.sv":3:7:3:11|Synthesizing module fsm_3 in library work.
+@N: CG364 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/top_cdc.sv":3:7:3:13|Synthesizing module top_cdc in library work.
+@N: CG364 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/tb_top_cdc.sv":3:7:3:16|Synthesizing module tb_top_cdc in library work.
+@N: CL201 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/fsm_2.sv":78:4:78:12|Trying to extract state machine for register e_state.
+@N: CL201 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/fsm_1.sv":56:4:56:12|Trying to extract state machine for register p_state.
+@N|Running in 64-bit mode
+@N: NF107 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/tb_top_cdc.sv":3:7:3:16|Selected library: work cell: tb_top_cdc view verilog as top level
+@N: NF107 :"/home/synopsys/Adrish_Munshi_ETCE_2027/Assignment_3/pulse_swallowing/tb_top_cdc.sv":3:7:3:16|Selected library: work cell: tb_top_cdc view verilog as top level
+

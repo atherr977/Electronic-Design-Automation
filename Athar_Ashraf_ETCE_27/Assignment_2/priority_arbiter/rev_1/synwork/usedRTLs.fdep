@@ -1,0 +1,6 @@
+#List of actual used RTLs.
+
+File                                                                                                    Type     IN_PROJECT/INCLUDED/LIBRARY
+
+"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/priority_arbiter/tb_priority_arbiter_4input.v"     verilog                      IN PROJECT
+"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/priority_arbiter/priority_arbiter_4input.v"        verilog                      IN PROJECT

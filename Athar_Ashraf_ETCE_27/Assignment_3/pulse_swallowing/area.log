@@ -1,0 +1,32 @@
+ 
+****************************************
+Report : area
+Design : top_cdc
+Version: V-2023.12-SP3
+Date   : Fri Nov 27 17:20:35 2026
+****************************************
+
+Library(s) Used:
+
+    NangateOpenCellLibrary (File: /home/synopsis/Adrish_Munshi_ETCE_27/Assignment_3/pulse_swallowing/NangateOpenCellLibrary_fast.db)
+
+Number of ports:                           84
+Number of nets:                           189
+Number of cells:                          105
+Number of combinational cells:             67
+Number of sequential cells:                29
+Number of macros/black boxes:               0
+Number of buf/inv:                         21
+Number of references:                       3
+
+Combinational area:                 84.322002
+Buf/Inv area:                       11.172000
+Noncombinational area:             122.360004
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (Wire load has zero net area)
+
+Total cell area:                   206.682006
+Total area:                 undefined
+
+Information: This design contains unmapped logic. (RPT-7)
+1

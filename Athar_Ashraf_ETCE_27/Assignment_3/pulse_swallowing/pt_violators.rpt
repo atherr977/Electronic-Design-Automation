@@ -1,0 +1,37 @@
+****************************************
+Report : constraint
+	-all_violators
+	-path slack_only
+Design : top_cdc
+Version: V-2023.12-SP3
+Date   : Fri Nov 27 17:21:46 2026
+****************************************
+
+
+
+   min_delay/hold ('clkA' group)
+
+   Endpoint                                                  Slack
+   -----------------------------------------------------------------
+   U3/exec_count_reg[0]/D                                    -0.03  (VIOLATED)
+   U3/exec_count_reg[1]/D                                    -0.03  (VIOLATED)
+   U3/exec_count_reg[2]/D                                    -0.03  (VIOLATED)
+   U3/exec_count_reg[3]/D                                    -0.03  (VIOLATED)
+   U3/exec_count_reg[4]/D                                    -0.03  (VIOLATED)
+   U3/exec_count_reg[5]/D                                    -0.03  (VIOLATED)
+   U3/exec_count_reg[6]/D                                    -0.03  (VIOLATED)
+   U3/exec_count_reg[7]/D                                    -0.03  (VIOLATED)
+   U1/p_state_reg[2]/D                                       -0.02  (VIOLATED)
+   U1/p_state_reg[0]/D                                       -0.02  (VIOLATED)
+   U1/p_state_reg[1]/D                                       -0.01  (VIOLATED)
+
+   min_delay/hold ('clkB' group)
+
+   Endpoint                                                  Slack
+   -----------------------------------------------------------------
+   U2/e_state_reg[1]/D                                       -0.01  (VIOLATED)
+   U2/e_state_reg[2]/D                                       -0.01  (VIOLATED)
+   U2/e_state_reg[0]/D                                       -0.01  (VIOLATED)
+
+
+1

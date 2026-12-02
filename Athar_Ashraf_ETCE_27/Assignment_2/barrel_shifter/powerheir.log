@@ -1,0 +1,44 @@
+Warning: Main library 'dw_foundation.sldb' does not specify the following units required for power: 'Leakage Power, Capacitance, Voltage, Time'. (PWR-424)
+Information: Propagating switching activity (high effort zero delay simulation). (PWR-6)
+Warning: There is no defined clock in the design. (PWR-80)
+Warning: Design has unannotated primary inputs. (PWR-414)
+ 
+****************************************
+Report : power
+        -hier
+        -analysis_effort high
+Design : barrel_shifter_4bit
+Version: V-2023.12-SP3
+Date   : Mon Oct 12 16:13:10 2026
+****************************************
+
+
+Library(s) Used:
+
+    gtech (File: /home/synopsys/Synopsys/ToolInstall/DC/syn/V-2023.12-SP3/libraries/syn/gtech.db)
+
+
+Operating Conditions: nom_pvt   Library: dw_foundation.sldb
+Wire Load Model Mode: top
+
+
+Global Operating Voltage = 5    
+Power-specific unit information :
+    Voltage Units = Unitless
+    Capacitance Units = Unitless
+    Time Units = Unitless
+    Dynamic Power Units = Unitless    (derived from V,C,T units)
+    Leakage Power Units = Unitless
+
+
+--------------------------------------------------------------------------------
+                                       Switch   Int      Leak     Total
+Hierarchy                              Power    Power    Power    Power    %
+--------------------------------------------------------------------------------
+barrel_shifter_4bit                       0.000    0.000    0.000      N/A   N/A
+  C119 (*SELECT_OP_4.4_4.1_4)             0.000    0.000    0.000      N/A   N/A
+  C118 (*SELECT_OP_4.3_4.1_3)             0.000    0.000    0.000      N/A   N/A
+  C117 (*SELECT_OP_4.3_4.1_3)             0.000    0.000    0.000      N/A   N/A
+  C116 (*SELECT_OP_4.4_4.1_4)             0.000    0.000    0.000      N/A   N/A
+  C115 (*SELECT_OP_4.4_4.1_4)             0.000    0.000    0.000      N/A   N/A
+1

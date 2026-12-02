@@ -1,0 +1,590 @@
+#Build: Synplify (R) Base W-2024.09, Build 37R, Sep 24 2024
+#install: /home/synopsys/Synopsys/Synplify/fpga/W-2024.09
+#OS: Linux 
+#Hostname: iccenter.jadavpuruniversity.in
+
+# Fri Nov 27 17:37:42 2026
+
+#Implementation: rev_1
+
+
+Copyright (C) 1994-2024 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify (R) Base
+Build: W-2024.09
+Install: /home/synopsys/Synopsys/Synplify/fpga/W-2024.09
+OS: AlmaLinux 8.10 (Cerulean Leopard)
+Hostname: iccenter.jadavpuruniversity.in
+max virtual memory: unlimited (bytes)
+max user processes: 30182
+max stack size: 8388608 (bytes)
+
+
+Implementation : rev_1
+Synopsys HDL Compiler, Version comp202409synp1, Build 37R, Built Sep 24 2024 10:18:29, @5650708
+
+@N|Running in 64-bit mode
+###########################################################[
+
+Copyright (C) 1994-2024 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify (R) Base
+Build: W-2024.09
+Install: /home/synopsys/Synopsys/Synplify/fpga/W-2024.09
+OS: AlmaLinux 8.10 (Cerulean Leopard)
+Hostname: iccenter.jadavpuruniversity.in
+max virtual memory: unlimited (bytes)
+max user processes: 30182
+max stack size: 8388608 (bytes)
+
+
+Implementation : rev_1
+Synopsys Verilog Compiler, Version comp202409synp1, Build 37R, Built Sep 24 2024 10:18:29, @5650708
+
+@N|Running in 64-bit mode
+@N: CG1349 :	| Running Verilog Compiler in System Verilog mode
+
+@N: CG1350 :	| Running Verilog Compiler in Multiple File Compilation Unit mode
+
+@I::"/home/synopsys/Synopsys/Synplify/fpga/W-2024.09/lib/generic/speedster7t.v" (library work)
+@I::"/home/synopsys/Synopsys/Synplify/fpga/W-2024.09/lib/vlog/hypermods.v" (library __hyper__lib__)
+@I::"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/tb_top_cdc_handshake.sv" (library work)
+@I::"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/top_cdc_handshake.sv" (library work)
+@I::"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/fsm_1_handshake.sv" (library work)
+@I::"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/fsm_3_handshake.sv" (library work)
+@I::"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/fsm_2_handshake.sv" (library work)
+@N|stack limit increased to max
+Verilog syntax check successful!
+Selecting top level module tb_top_cdc_handshake
+@W: CG730 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/tb_top_cdc_handshake.sv":3:7:3:26|Top-level module tb_top_cdc_handshake has no ports
+
+@N: CG364 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/fsm_1_handshake.sv":3:7:3:21|Synthesizing module fsm_1_handshake in library work.
+@N: CG179 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/fsm_1_handshake.sv":68:37:68:49|Removing redundant assignment.
+@N: CG179 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/fsm_1_handshake.sv":117:31:117:37|Removing redundant assignment.
+Running optimization stage 1 on fsm_1_handshake .......
+Finished optimization stage 1 on fsm_1_handshake (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+@N: CG364 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/fsm_2_handshake.sv":3:7:3:21|Synthesizing module fsm_2_handshake in library work.
+Running optimization stage 1 on fsm_2_handshake .......
+Finished optimization stage 1 on fsm_2_handshake (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+@N: CG364 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/fsm_3_handshake.sv":3:7:3:21|Synthesizing module fsm_3_handshake in library work.
+Running optimization stage 1 on fsm_3_handshake .......
+Finished optimization stage 1 on fsm_3_handshake (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+@N: CG364 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/top_cdc_handshake.sv":3:7:3:23|Synthesizing module top_cdc_handshake in library work.
+Running optimization stage 1 on top_cdc_handshake .......
+Finished optimization stage 1 on top_cdc_handshake (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+@N: CG364 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/tb_top_cdc_handshake.sv":3:7:3:26|Synthesizing module tb_top_cdc_handshake in library work.
+@W: CG532 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/tb_top_cdc_handshake.sv":34:4:34:10|Within an initial block, only Verilog force statements and memory initialization statements and initialization of entire variable are recognized, and all other content is ignored. Simulation mismatch may occur
+@W: CG532 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/tb_top_cdc_handshake.sv":42:4:42:10|Within an initial block, only Verilog force statements and memory initialization statements and initialization of entire variable are recognized, and all other content is ignored. Simulation mismatch may occur
+@W: CG532 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/tb_top_cdc_handshake.sv":51:4:51:10|Within an initial block, only Verilog force statements and memory initialization statements and initialization of entire variable are recognized, and all other content is ignored. Simulation mismatch may occur
+@W: CG532 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/tb_top_cdc_handshake.sv":106:4:106:10|Within an initial block, only Verilog force statements and memory initialization statements and initialization of entire variable are recognized, and all other content is ignored. Simulation mismatch may occur
+@W: CG532 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/tb_top_cdc_handshake.sv":120:4:120:10|Within an initial block, only Verilog force statements and memory initialization statements and initialization of entire variable are recognized, and all other content is ignored. Simulation mismatch may occur
+Running optimization stage 1 on tb_top_cdc_handshake .......
+@W: CL168 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/tb_top_cdc_handshake.sv":20:22:20:24|Removing instance DUT because it does not drive other instances. To preserve this instance, use the syn_noprune synthesis directive.
+Finished optimization stage 1 on tb_top_cdc_handshake (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+Running optimization stage 2 on tb_top_cdc_handshake .......
+Finished optimization stage 2 on tb_top_cdc_handshake (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+Running optimization stage 2 on top_cdc_handshake .......
+Finished optimization stage 2 on top_cdc_handshake (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+Running optimization stage 2 on fsm_3_handshake .......
+Finished optimization stage 2 on fsm_3_handshake (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+Running optimization stage 2 on fsm_2_handshake .......
+@N: CL201 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/fsm_2_handshake.sv":64:4:64:12|Trying to extract state machine for register e_state.
+Extracted state machine for register e_state
+State machine has 5 reachable states with original encodings of:
+   000
+   001
+   010
+   011
+   100
+Finished optimization stage 2 on fsm_2_handshake (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+Running optimization stage 2 on fsm_1_handshake .......
+@N: CL201 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/fsm_1_handshake.sv":95:4:95:12|Trying to extract state machine for register p_state.
+Extracted state machine for register p_state
+State machine has 3 reachable states with original encodings of:
+   00
+   01
+   10
+Finished optimization stage 2 on fsm_1_handshake (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+
+For a summary of runtime per design unit, please see file:
+==========================================================
+@L: /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/rev_1/synwork/layer0.duruntime
+
+
+
+At c_ver Exit (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 257MB peak: 257MB)
+
+Process took 0h:00m:01s realtime, 0h:00m:01s cputime
+
+Process completed successfully.
+# Fri Nov 27 17:37:43 2026
+
+###########################################################]
+###########################################################[
+
+Copyright (C) 1994-2024 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify (R) Base
+Build: W-2024.09
+Install: /home/synopsys/Synopsys/Synplify/fpga/W-2024.09
+OS: AlmaLinux 8.10 (Cerulean Leopard)
+Hostname: iccenter.jadavpuruniversity.in
+max virtual memory: unlimited (bytes)
+max user processes: 30182
+max stack size: 8388608 (bytes)
+
+
+Implementation : rev_1
+Synopsys Synopsys Netlist Linker, Version comp202409synp1, Build 37R, Built Sep 24 2024 10:18:29, @5650708
+
+@N|Running in 64-bit mode
+@N: NF107 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/tb_top_cdc_handshake.sv":3:7:3:26|Selected library: work cell: tb_top_cdc_handshake view verilog as top level
+@N: NF107 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/tb_top_cdc_handshake.sv":3:7:3:26|Selected library: work cell: tb_top_cdc_handshake view verilog as top level
+
+At syn_nfilter Exit (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 260MB peak: 260MB)
+
+Process took 0h:00m:01s realtime, 0h:00m:01s cputime
+
+Process completed successfully.
+# Fri Nov 27 17:37:43 2026
+
+###########################################################]
+
+For a summary of runtime and memory usage for all design units, please see file:
+==========================================================
+@L: /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/rev_1/synwork/fsm_2_handshake_comp.rt.csv
+
+@END
+
+At c_hdl Exit (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 109MB peak: 109MB)
+
+Process took 0h:00m:01s realtime, 0h:00m:01s cputime
+
+Process completed successfully.
+# Fri Nov 27 17:37:43 2026
+
+###########################################################]
+###########################################################[
+
+Copyright (C) 1994-2024 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify (R) Base
+Build: W-2024.09
+Install: /home/synopsys/Synopsys/Synplify/fpga/W-2024.09
+OS: AlmaLinux 8.10 (Cerulean Leopard)
+Hostname: iccenter.jadavpuruniversity.in
+max virtual memory: unlimited (bytes)
+max user processes: 30182
+max stack size: 8388608 (bytes)
+
+
+Implementation : rev_1
+Synopsys Synopsys Netlist Linker, Version comp202409synp1, Build 37R, Built Sep 24 2024 10:18:29, @5650708
+
+@N|Running in 64-bit mode
+@N: NF107 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/tb_top_cdc_handshake.sv":3:7:3:26|Selected library: work cell: tb_top_cdc_handshake view verilog as top level
+@N: NF107 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/tb_top_cdc_handshake.sv":3:7:3:26|Selected library: work cell: tb_top_cdc_handshake view verilog as top level
+
+At syn_nfilter Exit (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 260MB peak: 260MB)
+
+Process took 0h:00m:01s realtime, 0h:00m:01s cputime
+
+Process completed successfully.
+# Fri Nov 27 17:37:44 2026
+
+###########################################################]
+Premap Report
+
+# Fri Nov 27 17:37:44 2026
+
+
+Copyright (C) 1994-2024 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify (R) Base
+Build: W-2024.09
+Install: /home/synopsys/Synopsys/Synplify/fpga/W-2024.09
+OS: AlmaLinux 8.10 (Cerulean Leopard)
+Hostname: iccenter.jadavpuruniversity.in
+max virtual memory: unlimited (bytes)
+max user processes: 30182
+max stack size: 8388608 (bytes)
+
+
+Implementation : rev_1
+Synopsys Achronix Technology Pre-mapping, Version map202409synp1, Build 37R, Built Sep 24 2024 10:18:42, @5650708
+
+
+Mapper Startup Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 373MB peak: 373MB)
+
+
+Done reading skeleton netlist (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 388MB peak: 389MB)
+
+@A: MF827 |No constraint file specified.
+@L: /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/rev_1/fsm_2_handshake_scck.rpt 
+See clock summary report "/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/rev_1/fsm_2_handshake_scck.rpt"
+@N: MF916 |Option synthesis_strategy=base is enabled. 
+@N: MF248 |Running in 64-bit mode.
+@N: MF666 |Clock conversion enabled. (Command "set_option -fix_gated_and_generated_clocks 1" in the project file.)
+
+Design Input Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 389MB peak: 390MB)
+
+
+Mapper Initialization Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 389MB peak: 390MB)
+
+Resources available on the part ac7t1500es0f53 :
+blockrams = 2560 
+logicrams = 2560 
+dsps = 2560 
+registers = 691200 
+
+Start loading timing files (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 389MB peak: 390MB)
+
+
+Finished loading timing files (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 389MB peak: 390MB)
+
+NConnInternalConnection caching is on
+
+Starting HSTDM IP insertion (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 517MB peak: 517MB)
+
+
+Finished HSTDM IP insertion (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 517MB peak: 517MB)
+
+
+Started DisTri Cleanup (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 517MB peak: 517MB)
+
+
+Finished DisTri Cleanup (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 517MB peak: 517MB)
+
+
+Starting clock optimization phase (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 517MB peak: 517MB)
+
+
+mixed edge conversion for GCC is OFF
+
+Finished clock optimization phase (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 517MB peak: 517MB)
+
+
+Starting clock optimization report phase (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 517MB peak: 517MB)
+
+
+Finished clock optimization report phase (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 517MB peak: 517MB)
+
+
+Finished netlist restructuring (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 517MB peak: 517MB)
+
+
+
+Clock Summary
+******************
+
+          Start     Requested     Requested     Clock     Clock     Clock
+Level     Clock     Frequency     Period        Type      Group     Load 
+-------------------------------------------------------------------------
+=========================================================================
+
+
+
+Clock Load Summary
+***********************
+
+          Clock     Source     Clock Pin       Non-clock Pin     Non-clock Pin
+Clock     Load      Pin        Seq Example     Seq Example       Comb Example 
+------------------------------------------------------------------------------
+==============================================================================
+
+ICG Latch Removal Summary:
+Number of ICG latches removed: 0
+Number of ICG latches not removed:	0
+
+
+@S |Clock Optimization Summary
+
+
+
+#### START OF PREMAP CLOCK OPTIMIZATION REPORT #####[
+
+0 non-gated/non-generated clock tree(s) driving 0 clock pin(s) of sequential element(s)
+0 gated/generated clock tree(s) driving 0 clock pin(s) of sequential element(s)
+0 instances converted, 0 sequential instances remain driven by gated/generated clocks
+
+
+
+##### END OF CLOCK OPTIMIZATION REPORT ######
+
+@N: FX1143 |Skipping assigning INTERNAL_VREF to iobanks, because the table of mapping from pin to iobank is not initialized.
+Finished Pre Mapping Phase.
+@N: BN225 |Writing default property annotation file /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/rev_1/fsm_2_handshake.sap.
+
+Starting constraint checker (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:02s; Memory used current: 517MB peak: 517MB)
+
+
+Finished constraint checker preprocessing (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:02s; Memory used current: 517MB peak: 517MB)
+
+
+Finished constraint checker (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:02s; Memory used current: 517MB peak: 517MB)
+
+Pre-mapping successful!
+
+At Mapper Exit (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:02s; Memory used current: 429MB peak: 517MB)
+
+Process took 0h:00m:02s realtime, 0h:00m:02s cputime
+# Fri Nov 27 17:37:47 2026
+
+###########################################################]
+Map & Optimize Report
+
+# Fri Nov 27 17:37:47 2026
+
+
+Copyright (C) 1994-2024 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify (R) Base
+Build: W-2024.09
+Install: /home/synopsys/Synopsys/Synplify/fpga/W-2024.09
+OS: AlmaLinux 8.10 (Cerulean Leopard)
+Hostname: iccenter.jadavpuruniversity.in
+max virtual memory: unlimited (bytes)
+max user processes: 30182
+max stack size: 8388608 (bytes)
+
+
+Implementation : rev_1
+Synopsys Achronix Technology Mapper, Version map202409synp1, Build 37R, Built Sep 24 2024 10:18:42, @5650708
+
+
+Mapper Startup Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 373MB peak: 373MB)
+
+@N: MF916 |Option synthesis_strategy=base is enabled. 
+@N: MF248 |Running in 64-bit mode.
+@N: MF666 |Clock conversion enabled. (Command "set_option -fix_gated_and_generated_clocks 1" in the project file.)
+
+Design Input Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 387MB peak: 389MB)
+
+
+Mapper Initialization Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 387MB peak: 389MB)
+
+Resources available on the part ac7t1500es0f53 :
+blockrams = 2560 
+logicrams = 2560 
+dsps = 2560 
+registers = 691200 
+
+Start loading timing files (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 387MB peak: 389MB)
+
+
+Finished loading timing files (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 389MB peak: 389MB)
+
+
+
+Starting Optimization and Mapping (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 515MB peak: 515MB)
+
+
+Available hyper_sources - for debug and ip models
+	None Found
+
+@N: MT206 |Auto Constrain mode is enabled
+
+Finished RTL optimizations (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 515MB peak: 515MB)
+
+
+Starting area decomp  (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 515MB peak: 515MB)
+
+
+Finished area decomp  (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 515MB peak: 515MB)
+
+
+Starting factoring (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 515MB peak: 515MB)
+
+
+Finished factoring (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 515MB peak: 515MB)
+
+NConnInternalConnection caching is on
+
+Finished generic timing optimizations - Pass 1 (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 540MB peak: 540MB)
+
+
+Starting Early Timing Optimization (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 540MB peak: 540MB)
+
+
+Finished Early Timing Optimization (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 540MB peak: 540MB)
+
+
+Finished generic timing optimizations - Pass 2 (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 540MB peak: 540MB)
+
+
+Finished preparing to map (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 540MB peak: 540MB)
+
+
+Finished technology mapping (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 540MB peak: 540MB)
+
+Pass		 CPU time		Worst Slack		Luts / Registers
+------------------------------------------------------------
+   1		0h:00m:01s		100000.00ns		   0 /         0
+@N: MF322 |Retiming summary: 0 registers retimed to 0 
+
+		#####  BEGIN RETIMING REPORT  #####
+
+Retiming summary : 0 registers retimed to 0
+
+Original and Pipelined registers replaced by retiming :
+		None
+
+New registers created by retiming :
+		None
+
+
+		#####   END RETIMING REPORT  #####
+
+
+Finished technology timing optimizations and critical path resynthesis (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 540MB peak: 540MB)
+
+@N: FX164 |The option to pack registers in the IOB has not been specified. Please set syn_useioff attribute.  
+
+Finished restoring hierarchy (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 540MB peak: 540MB)
+
+
+Starting CDBProcessSetClockGroups... (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 540MB peak: 540MB)
+
+
+Finished with CDBProcessSetClockGroups (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 540MB peak: 540MB)
+
+
+Start Writing Netlists (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 540MB peak: 540MB)
+
+Writing Analyst data base /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/rev_1/synwork/fsm_2_handshake_m.srm
+
+Finished Writing Netlist Databases (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:02s; Memory used current: 540MB peak: 540MB)
+
+Writing Verilog Simulation files
+
+Writing scf file... (Real Time elapsed 0h:00m:05s; CPU Time elapsed 0h:00m:05s; Memory used current: 622MB peak: 622MB)
+
+@N: BW103 |The default time unit for the Synopsys Constraint File (SDC or FDC) is 1ns.
+@N: BW107 |Synopsys Constraint File capacitance units using default value of 1pF 
+
+Finished Writing Verilog Simulation files (Real Time elapsed 0h:00m:05s; CPU Time elapsed 0h:00m:05s; Memory used current: 622MB peak: 622MB)
+
+
+Finished Writing Netlists (Real Time elapsed 0h:00m:05s; CPU Time elapsed 0h:00m:05s; Memory used current: 622MB peak: 622MB)
+
+
+Start final timing analysis (Real Time elapsed 0h:00m:06s; CPU Time elapsed 0h:00m:06s; Memory used current: 543MB peak: 622MB)
+
+
+
+##### START OF TIMING REPORT #####[
+# Timing report written on Fri Nov 27 17:37:54 2026
+#
+
+
+Top view:               tb_top_cdc_handshake
+Requested Frequency:    200.0 MHz
+Wire load mode:         top
+Paths requested:        5
+Constraint File(s):    
+@N: MT320 |This timing report is an estimate of place and route data. For final timing results, use the FPGA vendor place and route report.
+
+@N: MT322 |Clock constraints include only register-to-register paths associated with each individual clock.
+
+
+
+Performance Summary
+*******************
+
+
+Worst slack in design: NA
+
+
+
+
+
+
+Clock Relationships
+*******************
+
+Clocks            |    rise  to  rise   |    fall  to  fall   |    rise  to  fall   |    fall  to  rise 
+--------------------------------------------------------------------------------------------------------
+Starting  Ending  |  constraint  slack  |  constraint  slack  |  constraint  slack  |  constraint  slack
+--------------------------------------------------------------------------------------------------------
+========================================================================================================
+ Note: 'No paths' indicates there are no paths in the design for that pair of clock edges.
+       'Diff grp' indicates that paths exist but the starting clock and ending clock are in different clock groups.
+
+
+
+Interface Information 
+*********************
+
+No IO constraint found
+
+
+##### END OF TIMING REPORT #####]
+
+Timing exceptions that could not be applied
+
+Finished final timing analysis (Real Time elapsed 0h:00m:06s; CPU Time elapsed 0h:00m:06s; Memory used current: 543MB peak: 622MB)
+
+
+Finished timing report (Real Time elapsed 0h:00m:06s; CPU Time elapsed 0h:00m:06s; Memory used current: 543MB peak: 622MB)
+
+---------------------------------------
+Resource Usage Report for tb_top_cdc_handshake 
+
+Mapping to part: ac7t1500es0f53c1
+Cell usage:
+
+
+Finished synthesis (peak memory: 517 MB) 
+
+Resource usage inside Blackboxes:
+Block RAM : 0 use
+Logic RAM : 0 use
+DSP64 : 0 use
+ALU8 : 0 use
+LUT6 : 0 use
+DFF : 0 use
+
+
+RAM/ROM usage summary
+Total BRAM :   0 + 0 = 0 of 2560 (0.00%)
+
+Total LRAM :   0 + 0 = 0 of 2560 (0.00%)
+
+
+DSP usage summary: 
+Total DSP:  0 + 0 = 0 of 2560 (0.00%)
+
+ALU usage summary: 
+Total ALU8:   0 + 0 = 0 of 172800 (0.00%)
+
+Mapping Summary:
+No. of Resources used of Total No. of Resource Available: 
+Total LUT6:   0  + 0 = 0 of 691200 (0.00%) 
+Total DFF :   0 + 0 = 0 of 1382400 (0.00%)
+
+Mapper successful!
+
+At Mapper Exit (Real Time elapsed 0h:00m:06s; CPU Time elapsed 0h:00m:06s; Memory used current: 455MB peak: 622MB)
+
+Process took 0h:00m:06s realtime, 0h:00m:06s cputime
+# Fri Nov 27 17:37:54 2026
+
+###########################################################]

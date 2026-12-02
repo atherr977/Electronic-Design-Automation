@@ -1,0 +1,11 @@
+@N|Running in 64-bit mode
+@N|Running in 64-bit mode
+@N: CG1349 :	| Running Verilog Compiler in System Verilog mode
+@N: CG1350 :	| Running Verilog Compiler in Multiple File Compilation Unit mode
+@N|stack limit increased to max
+@N: CG364 :"/home/synopsys/Adrish_MunshiETCE27/Assignment_2/barrel_shifter_4bit.v":3:7:3:25|Synthesizing module barrel_shifter_4bit in library work.
+@N: CG364 :"/home/synopsys/Adrish_MunshiETCE27/Assignment_2/tb_barrel_shifter_4bit.v":14:7:14:28|Synthesizing module tb_barrel_shifter_4bit in library work.
+@N|Running in 64-bit mode
+@N: NF107 :"/home/synopsys/Adrish_MunshiETCE27/Assignment_2/tb_barrel_shifter_4bit.v":14:7:14:28|Selected library: work cell: tb_barrel_shifter_4bit view verilog as top level
+@N: NF107 :"/home/synopsys/Adrish_MunshiETCE27/Assignment_2/tb_barrel_shifter_4bit.v":14:7:14:28|Selected library: work cell: tb_barrel_shifter_4bit view verilog as top level
+

@@ -1,0 +1,7 @@
+/home/synopsys/Synopsys/Synplify/fpga/W-2024.09/bin/c_hdl  -osyn  /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/rev_2/synwork/proj_1_comp.srs  -hdllog  /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/rev_2/synlog/proj_1_compiler.srr  -encrypt  -mp  4  -verification_mode 0  -jobname  "compiler" 
+relcom:../../../../Synopsys/Synplify/fpga/W-2024.09/bin/c_hdl -osyn ../synwork/proj_1_comp.srs -hdllog ../synlog/proj_1_compiler.srr -encrypt -mp 4 -verification_mode 0 -jobname "compiler"
+rc:0 success:1 runtime:0
+file:../synwork/proj_1_comp.srs|io:o|time:0|size:-1|exec:0|csum:
+file:../synlog/proj_1_compiler.srr|io:o|time:0|size:-1|exec:0|csum:
+file:../../../../Synopsys/Synplify/fpga/W-2024.09/linux_a_64/c_hdl|io:i|time:1727210363|size:10062768|exec:1|csum:D8C18196497DA42969B0760128145590
+file:../../../../Synopsys/Synplify/fpga/W-2024.09/bin/c_hdl|io:i|time:1727209897|size:367|exec:1|csum:E52A0D56112AD6C22F02B648B6F508CE

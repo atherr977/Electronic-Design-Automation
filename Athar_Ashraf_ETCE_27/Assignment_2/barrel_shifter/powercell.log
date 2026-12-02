@@ -1,0 +1,84 @@
+Loading db file '/home/synopsys/Adrish_MunshiETCE27/Assignment_2/NangateOpenCellLibrary_fast.db'
+Error: File is not a DB file. (DB-1)
+Error: The file '/home/synopsys/Adrish_MunshiETCE27/Assignment_2/NangateOpenCellLibrary_fast.db' is not a DB file.
+Loading db file '/home/synopsys/Adrish_MunshiETCE27/Assignment_2/NangateOpenCellLibrary_fast.db'
+Error: File is not a DB file. (DB-1)
+Error: The file '/home/synopsys/Adrish_MunshiETCE27/Assignment_2/NangateOpenCellLibrary_fast.db' is not a DB file.
+Loading db file '/home/synopsys/Adrish_MunshiETCE27/Assignment_2/NangateOpenCellLibrary_fast.db'
+Error: File is not a DB file. (DB-1)
+Error: The file '/home/synopsys/Adrish_MunshiETCE27/Assignment_2/NangateOpenCellLibrary_fast.db' is not a DB file.
+Warning: Main library 'dw_foundation.sldb' does not specify the following units required for power: 'Leakage Power, Capacitance, Voltage, Time'. (PWR-424)
+Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
+Warning: There is no defined clock in the design. (PWR-80)
+Warning: Design has unannotated primary inputs. (PWR-414)
+ 
+****************************************
+Report : power
+        -cell
+        -analysis_effort low
+        -sort_mode cell_internal_power
+Design : barrel_shifter_4bit
+Version: V-2023.12-SP3
+Date   : Mon Oct 12 16:13:10 2026
+****************************************
+
+
+Library(s) Used:
+
+    gtech (File: /home/synopsys/Synopsys/ToolInstall/DC/syn/V-2023.12-SP3/libraries/syn/gtech.db)
+
+
+Operating Conditions: nom_pvt   Library: dw_foundation.sldb
+Wire Load Model Mode: top
+
+
+Global Operating Voltage = 5    
+Power-specific unit information :
+    Voltage Units = Unitless
+    Capacitance Units = Unitless
+    Time Units = Unitless
+    Dynamic Power Units = Unitless    (derived from V,C,T units)
+    Leakage Power Units = Unitless
+
+
+
+  Attributes
+  ----------
+      h  -  Hierarchical cell
+
+                        Cell      Driven Net  Tot Dynamic      Cell
+                        Internal  Switching   Power            Leakage
+Cell                    Power     Power       (% Cell/Tot)     Power      Attrs
+--------------------------------------------------------------------------------
+B_0                        0.0000    0.0000      0.000 (N/A)      0.0000   
+B_1                        0.0000    0.0000      0.000 (N/A)      0.0000   
+B_2                        0.0000    0.0000      0.000 (N/A)      0.0000   
+B_3                        0.0000    0.0000      0.000 (N/A)      0.0000   
+B_4                        0.0000    0.0000      0.000 (N/A)      0.0000   
+B_5                        0.0000    0.0000      0.000 (N/A)      0.0000   
+B_6                        0.0000    0.0000      0.000 (N/A)      0.0000   
+B_7                        0.0000    0.0000      0.000 (N/A)      0.0000   
+C6                         0.0000    0.0000      0.000 (N/A)      0.0000   
+C8                         0.0000    0.0000      0.000 (N/A)      0.0000   
+C11                        0.0000    0.0000      0.000 (N/A)      0.0000   
+C13                        0.0000    0.0000      0.000 (N/A)      0.0000   
+C21                        0.0000    0.0000      0.000 (N/A)      0.0000   
+C23                        0.0000    0.0000      0.000 (N/A)      0.0000   
+C26                        0.0000    0.0000      0.000 (N/A)      0.0000   
+C28                        0.0000    0.0000      0.000 (N/A)      0.0000   
+C115                       0.0000    0.0000      0.000 (N/A)      0.0000   
+C116                       0.0000    0.0000      0.000 (N/A)      0.0000   
+C117                       0.0000    0.0000      0.000 (N/A)      0.0000   
+C118                       0.0000    0.0000      0.000 (N/A)      0.0000   
+C119                       0.0000    0.0000      0.000 (N/A)      0.0000   
+I_0                        0.0000    0.0000      0.000 (N/A)      0.0000   
+I_1                        0.0000    0.0000      0.000 (N/A)      0.0000   
+I_2                        0.0000    0.0000      0.000 (N/A)      0.0000   
+I_3                        0.0000    0.0000      0.000 (N/A)      0.0000   
+I_4                        0.0000    0.0000      0.000 (N/A)      0.0000   
+I_5                        0.0000    0.0000      0.000 (N/A)      0.0000   
+I_6                        0.0000    0.0000      0.000 (N/A)      0.0000   
+I_7                        0.0000    0.0000      0.000 (N/A)      0.0000   
+--------------------------------------------------------------------------------
+Totals (29 cells)          0.000     0.000       0.000 (N/A)      0.000
+1

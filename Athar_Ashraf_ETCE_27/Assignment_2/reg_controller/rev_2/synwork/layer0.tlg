@@ -1,0 +1,24 @@
+Selecting top level module tb_reg_controller_8bit
+@W: CG730 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/reg_controller/tb_reg_controller_8bit.v":14:7:14:28|Top-level module tb_reg_controller_8bit has no ports
+
+@N: CG364 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/reg_controller/reg_controller_8bit.v":15:7:15:25|Synthesizing module reg_controller_8bit in library work.
+@N: CG179 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/reg_controller/reg_controller_8bit.v":36:17:36:17|Removing redundant assignment.
+@N: CG179 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/reg_controller/reg_controller_8bit.v":37:17:37:17|Removing redundant assignment.
+Running optimization stage 1 on reg_controller_8bit .......
+Finished optimization stage 1 on reg_controller_8bit (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+@N: CG364 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/reg_controller/tb_reg_controller_8bit.v":14:7:14:28|Synthesizing module tb_reg_controller_8bit in library work.
+@W: CG294 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/reg_controller/tb_reg_controller_8bit.v":41:4:41:9|always block should contain at least one event control
+@W: CG532 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/reg_controller/tb_reg_controller_8bit.v":61:4:61:10|Within an initial block, only Verilog force statements and memory initialization statements and initialization of entire variable are recognized, and all other content is ignored. Simulation mismatch may occur
+Running optimization stage 1 on tb_reg_controller_8bit .......
+@W: CL168 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/reg_controller/tb_reg_controller_8bit.v":30:24:30:26|Removing instance dut because it does not drive other instances. To preserve this instance, use the syn_noprune synthesis directive.
+Finished optimization stage 1 on tb_reg_controller_8bit (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+Running optimization stage 2 on tb_reg_controller_8bit .......
+Finished optimization stage 2 on tb_reg_controller_8bit (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+Running optimization stage 2 on reg_controller_8bit .......
+Finished optimization stage 2 on reg_controller_8bit (CPU Time 0h:00m:00s, Memory Used current: 257MB peak: 257MB)
+
+For a summary of runtime per design unit, please see file:
+==========================================================
+@L: /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/reg_controller/rev_2/synwork/layer0.duruntime
+
+

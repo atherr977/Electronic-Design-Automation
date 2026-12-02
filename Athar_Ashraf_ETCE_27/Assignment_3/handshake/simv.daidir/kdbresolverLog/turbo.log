@@ -1,0 +1,3 @@
+Command Line: /home/synopsys/Synopsys/VCS/vcs/W-2024.09/linux64/bin/elabcom -simflow -KDBRESOLVER -simvdaidir simv.daidir -saveLevel -q -logdir simv.daidir/kdbresolverLog
+uname(Linux iccenter.jadavpuruniversity.in 4.18.0-553.el8_10.x86_64 #1 SMP Fri May 24 08:32:12 EDT 2024 x86_64)
+au time 0.407508 0.005382 0.012577 delta 94347264 94347264 total 367292416 367292416

@@ -1,0 +1,1 @@
+-link -encrypt -top NoName -osyn /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/clock_gating/rev_6/synwork/tb_clock_gating_comp.srs /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/clock_gating/rev_6/synwork/layer0.srs  -jobname linker  

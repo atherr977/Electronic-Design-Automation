@@ -1,0 +1,47 @@
+(SAIFILE
+(SAIFVERSION "2.0")
+(DIRECTION "backward")
+(DESIGN "clock_gating")
+(DATE "Mon Oct 12 16:12:23 2026")
+(VENDOR "Synopsys, Inc")
+(PROGRAM_NAME "Power Compiler write_saif")
+(PROGRAM_VERSION "V-2023.12-SP3")
+(DIVIDER / )
+(TIMESCALE 1 ns)
+(DURATION 1000.00)
+(INSTANCE clock_gating
+   (NET
+      (\*Logic0\*  
+         (T0 1000) (T1 0) (TC 0) 
+      )
+      (clk  
+         (T0 500) (T1 500) (TC 2000) 
+      )
+      (en  
+         (T0 500) (T1 500) (TC 100) 
+      )
+      (test_en  
+         (T0 500) (T1 500) (TC 100) 
+      )
+      (gated_clk  
+         (T0 628.95203) (T1 371.04797) (TC 1483.7646) 
+      )
+      (en_effective  
+         (T0 258.49915) (T1 741.50085) (TC 100.12817) 
+      )
+      (N0  
+         (T0 500) (T1 500) (TC 2000) 
+      )
+      (en_latched  
+         (T0 257.98035) (T1 742.01965) (TC 92.559814) 
+      )
+   )
+   (INSTANCE en_latched_reg
+      (PORT
+         (QN  
+            (T0 742.01965) (T1 257.98035) (TC 92.62085) 
+         )
+      )
+   )
+)
+)

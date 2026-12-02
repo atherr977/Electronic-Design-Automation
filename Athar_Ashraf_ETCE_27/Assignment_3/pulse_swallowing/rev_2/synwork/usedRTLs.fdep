@@ -1,0 +1,9 @@
+#List of actual used RTLs.
+
+File                                                                                     Type     IN_PROJECT/INCLUDED/LIBRARY
+
+"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/pulse_swallowing/tb_top_cdc.sv"     verilog                      IN PROJECT
+"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/pulse_swallowing/top_cdc.sv"        verilog                      IN PROJECT
+"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/pulse_swallowing/fsm_3.sv"          verilog                      IN PROJECT
+"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/pulse_swallowing/fsm_2.sv"          verilog                      IN PROJECT
+"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/pulse_swallowing/fsm_1.sv"          verilog                      IN PROJECT

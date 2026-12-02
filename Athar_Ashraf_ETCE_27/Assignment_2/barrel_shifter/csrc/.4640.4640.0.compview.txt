@@ -1,0 +1,5 @@
+{"vcs1":{"timestamp_begin":1791796795.588756073, "rt":54.88, "ut":0.09, "st":0.06}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1791796795.148312735}
+{"VCS_COMP_START_TIME": 1791796795.148312735}
+{"VCS_COMP_END_TIME": 1791796850.532778776}
+{"VCS_USER_OPTIONS": "-sverilog -full64 barrel_shifter_4bit.v tb_barrel_shifter_4bit.v -gui -kdb -"}

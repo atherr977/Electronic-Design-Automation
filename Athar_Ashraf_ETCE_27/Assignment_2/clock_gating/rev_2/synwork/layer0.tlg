@@ -1,0 +1,12 @@
+Selecting top level module OR
+@N: CG364 :"/home/synopsys/avi_Som/OR_Gate.v":1:7:1:8|Synthesizing module OR in library work.
+Running optimization stage 1 on OR .......
+Finished optimization stage 1 on OR (CPU Time 0h:00m:00s, Memory Used current: 206MB peak: 206MB)
+Running optimization stage 2 on OR .......
+Finished optimization stage 2 on OR (CPU Time 0h:00m:00s, Memory Used current: 206MB peak: 206MB)
+
+For a summary of runtime per design unit, please see file:
+==========================================================
+@L: /home/synopsys/Adrish_MunshiETCE27/Assignment_2/clock_gating/rev_2/synwork/layer0.duruntime
+
+

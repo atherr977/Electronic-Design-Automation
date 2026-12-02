@@ -1,0 +1,5 @@
+@W: CG730 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/reg_controller/tb_reg_controller_8bit.v":14:7:14:28|Top-level module tb_reg_controller_8bit has no ports
+@W: CG294 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/reg_controller/tb_reg_controller_8bit.v":41:4:41:9|always block should contain at least one event control
+@W: CG532 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/reg_controller/tb_reg_controller_8bit.v":61:4:61:10|Within an initial block, only Verilog force statements and memory initialization statements and initialization of entire variable are recognized, and all other content is ignored. Simulation mismatch may occur
+@W: CL168 :"/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/reg_controller/tb_reg_controller_8bit.v":30:24:30:26|Removing instance dut because it does not drive other instances. To preserve this instance, use the syn_noprune synthesis directive.
+

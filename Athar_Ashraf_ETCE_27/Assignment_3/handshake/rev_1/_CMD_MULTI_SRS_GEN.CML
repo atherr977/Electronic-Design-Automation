@@ -1,0 +1,1 @@
+ -link  -multisrs  /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/rev_1/synwork/fsm_2_handshake_comp.srs  -osyn  /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/rev_1/synwork/fsm_2_handshake_mult.srs  -log  /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_3/handshake/rev_1/synlog/fsm_2_handshake_multi_srs_gen.srr 

@@ -1,0 +1,25 @@
+Selecting top level module tb_barrel_shifter_4bit
+@W: CG730 :"/home/synopsys/Adrish_MunshiETCE27/Assignment_2/barrel_shifter/tb_barrel_shifter_4bit.v":14:7:14:28|Top-level module tb_barrel_shifter_4bit has no ports
+
+@N: CG364 :"/home/synopsys/Adrish_MunshiETCE27/Assignment_2/barrel_shifter/barrel_shifter_4bit.v":3:7:3:25|Synthesizing module barrel_shifter_4bit in library work.
+Running optimization stage 1 on barrel_shifter_4bit .......
+Finished optimization stage 1 on barrel_shifter_4bit (CPU Time 0h:00m:00s, Memory Used current: 206MB peak: 206MB)
+@N: CG364 :"/home/synopsys/Adrish_MunshiETCE27/Assignment_2/barrel_shifter/tb_barrel_shifter_4bit.v":14:7:14:28|Synthesizing module tb_barrel_shifter_4bit in library work.
+@W: CG532 :"/home/synopsys/Adrish_MunshiETCE27/Assignment_2/barrel_shifter/tb_barrel_shifter_4bit.v":92:4:92:10|Within an initial block, only Verilog force statements and memory initialization statements and initialization of entire variable are recognized, and all other content is ignored. Simulation mismatch may occur
+@W: CG133 :"/home/synopsys/Adrish_MunshiETCE27/Assignment_2/barrel_shifter/tb_barrel_shifter_4bit.v":17:15:17:21|Object data_in is declared but not assigned. Either assign a value or remove the declaration.
+@W: CG133 :"/home/synopsys/Adrish_MunshiETCE27/Assignment_2/barrel_shifter/tb_barrel_shifter_4bit.v":18:15:18:23|Object shift_amt is declared but not assigned. Either assign a value or remove the declaration.
+@W: CG133 :"/home/synopsys/Adrish_MunshiETCE27/Assignment_2/barrel_shifter/tb_barrel_shifter_4bit.v":19:15:19:18|Object mode is declared but not assigned. Either assign a value or remove the declaration.
+@W: CG133 :"/home/synopsys/Adrish_MunshiETCE27/Assignment_2/barrel_shifter/tb_barrel_shifter_4bit.v":90:16:90:23|Object str_mode is declared but not assigned. Either assign a value or remove the declaration.
+Running optimization stage 1 on tb_barrel_shifter_4bit .......
+@W: CL168 :"/home/synopsys/Adrish_MunshiETCE27/Assignment_2/barrel_shifter/tb_barrel_shifter_4bit.v":27:24:27:26|Removing instance dut because it does not drive other instances. To preserve this instance, use the syn_noprune synthesis directive.
+Finished optimization stage 1 on tb_barrel_shifter_4bit (CPU Time 0h:00m:00s, Memory Used current: 206MB peak: 206MB)
+Running optimization stage 2 on tb_barrel_shifter_4bit .......
+Finished optimization stage 2 on tb_barrel_shifter_4bit (CPU Time 0h:00m:00s, Memory Used current: 206MB peak: 206MB)
+Running optimization stage 2 on barrel_shifter_4bit .......
+Finished optimization stage 2 on barrel_shifter_4bit (CPU Time 0h:00m:00s, Memory Used current: 206MB peak: 206MB)
+
+For a summary of runtime per design unit, please see file:
+==========================================================
+@L: /home/synopsys/Adrish_MunshiETCE27/Assignment_2/barrel_shifter/rev_1/synwork/layer0.duruntime
+
+

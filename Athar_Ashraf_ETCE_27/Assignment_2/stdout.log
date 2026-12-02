@@ -1,0 +1,68 @@
+Option definition override for: enable_hydra_infer_clocks_from_latch_data
+
+                               Synplify (R) Base 
+
+                 Version W-2024.09 for linux64 - Sep 24, 2024 
+
+                    Copyright (c) 1988 - 2024 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Starting:    /home/synopsys/Synopsys/Synplify/fpga/W-2024.09/linux_a_64/mbin/synplify
+Install:     /home/synopsys/Synopsys/Synplify/fpga/W-2024.09
+Hostname:    iccenter.jadavpuruniversity.in
+Date:        Fri Nov 27 17:02:52 2026
+Version:     W-2024.09
+
+Arguments:   -product synplify_base
+ProductType: synplify_base
+
+License checkout: synplifypremierdp
+License: synplifypremierdp from server 14.139.1.126 (Using premium license)
+Licensed Vendor: All FPGA
+License Option: ident
+
+
+
+
+
+
+% project -new /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/proj_1.prj
+/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/proj_1.prj
+% project -run  
+log file: "/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/rev_2/proj_1.srr"
+Running: rev_2 in foreground
+
+Running proj_1|rev_2
+
+Running Flow: compile (Compile) on proj_1|rev_2
+# Fri Nov 27 17:03:53 2026
+
+Running Flow: compile_flow (Compile Process) on proj_1|rev_2
+# Fri Nov 27 17:03:53 2026
+
+Running: compiler (Compile Input) on proj_1|rev_2
+# Fri Nov 27 17:03:53 2026
+No hdl files to compile in project: "proj_1"
+@E: UI227 |Failed to initialize job: compiler
+2
+% project -new /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/proj_2.prj
+/home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/proj_2.prj
+% project -close /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/proj_2.prj
+% project -close /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/proj_1.prj
+% add_file -verilog /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/barrel_shifter/barrel_shifter_4bit.v
+% project -close /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/proj_1.prj
+exit status=2
+License checkin: synplifypremierdp
