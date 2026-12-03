@@ -1,17 +1,17 @@
 # Set target libraries
-set target_library /home/synopsys/Adrish_MunshiETCE27/Assignment_2/NangateOpenCellLibrary_fast.db
-set synthetic_library /home/synopsys/Adrish_MunshiETCE27/Assignment_2/dw_foundation.sldb
+set target_library /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/NangateOpenCellLibrary_fast.db
+set synthetic_library /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/dw_foundation.sldb
 set link_library "* $target_library $synthetic_library"
 
 # # Set report directory
- set reports_dir /home/synopsys/Adrish_MunshiETCE27/Assignment_2/reg_controller
+ set reports_dir /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/reg_controller
 #
 # # Set file names for the output netlists
  set synthesized_verilog_file $reports_dir/mac_syn_lib.sv
  set flattened_verilog_file $reports_dir/mac_syn_flat_lib.sv
 
 # Analyze the Verilog source files
-analyze -format verilog /home/synopsys/Adrish_MunshiETCE27/Assignment_2/reg_controller/reg_controller_8bit.v
+analyze -format verilog /home/synopsys/Athar_Ashraf_ETCE_27/Assignment_2/reg_controller/reg_controller_8bit.v
 # Elaborate the design
 elaborate reg_controller_8bit
 current_design reg_controller_8bit
